@@ -101,6 +101,25 @@ input.full{font:inherit;color:var(--ink);background:var(--card);border:2px solid
 .foot{text-align:center;color:var(--muted);font-size:15px;margin-top:22px}
 @media (prefers-reduced-motion:no-preference){.btn,.small,nav.tabs button{transition:background .15s,border-color .15s}}
 
+
+/* ---------- one long scroll + sticky tracker ---------- */
+.tbar{position:sticky;top:0;z-index:5;background:var(--paper);border-bottom:2px solid var(--line);margin:14px calc(-1*max(16px,env(safe-area-inset-left,0px))) 0;padding:8px max(16px,env(safe-area-inset-left,0px)) 10px}
+.trow{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.tlink{font-family:var(--display);font-weight:800;font-size:14px;color:var(--deep);text-decoration:none;background:var(--butter);border-radius:999px;padding:3px 11px;white-space:nowrap}
+.tcount{margin-left:auto;font-family:var(--display);font-weight:800;font-size:14px;color:var(--muted);white-space:nowrap}
+.tcount b{color:var(--ok)}
+.dots{display:flex;gap:5px;margin-top:8px;flex-wrap:wrap}
+.dots a{width:29px;height:29px;border-radius:50%;display:grid;place-items:center;text-decoration:none;font-family:var(--display);font-weight:900;font-size:14px;color:var(--muted);background:var(--card);border:2px solid var(--line)}
+.dots a.ok{background:var(--ok)!important;border-color:var(--ok)!important;color:var(--card)!important}
+.dots a.bad{background:var(--bad)!important;border-color:var(--bad)!important;color:var(--card)!important}
+.dots a.shown{background:var(--soft-bg);border-color:var(--soft);color:var(--soft)}
+.dots a.here{outline:3px solid var(--green);outline-offset:1px}
+.tfill{height:6px;border-radius:3px;background:var(--line);overflow:hidden;margin-top:8px}
+.tfill i{display:block;height:100%;width:0;background:var(--ok)}
+@media (prefers-reduced-motion:no-preference){.tfill i{transition:width .4s}}
+.flow>section{margin-top:22px;scroll-margin-top:118px}
+.legend{display:flex;gap:12px;flex-wrap:wrap;font-size:14px;color:var(--muted);margin-top:6px}
+.legend i{display:inline-block;width:11px;height:11px;border-radius:50%;margin-right:4px;vertical-align:-1px}
 /* ---------- PRINT MODE ---------- */
 body.print{font-size:10.8pt;background:#fff;color:#1c3520}
 body.print .wrap{max-width:none;padding:0}
@@ -717,11 +736,20 @@ const instr = pt => `<div class="plab">${pt.label?`<div class="pl">${pt.label}</
 function renderInteractive(){
   const app=$("#app");
   app.innerHTML = `<header class="hero">${sprig()}<div><h1>${D.title}</h1><div class="sub">${D.subtitle}</div></div>${sprig("r")}</header>
-  <nav class="tabs" aria-label="Страницы">${D.rules?`<button type="button" class="spec" data-p="R"><span class="num">★</span><span>Правила</span></button>`:""}${D.markers?`<button type="button" class="spec" data-p="M"><span class="num">✨</span><span>Волшебные слова</span></button>`:""}${D.pages.map(p=>`<button type="button" data-p="${p.n}"><span class="num">${p.n}</span><span>${p.title.replace("ОГЭ-формат: ","ОГЭ · ")}</span><span class="sc" id="sc${p.n}"></span></button>`).join("")}</nav>
-  <main id="view"></main><div class="foot">© Чемоданчик учителя английского</div>`;
-  app.querySelectorAll("nav.tabs button").forEach(b=>b.onclick=()=>show(key(b.dataset.p),true));
-  let start=D.rules?"R":1; const hh=location.hash||""; const h=hh.replace("#p",""); if(/^#p\d+$/.test(hh)&&+h>=1&&+h<=D.pages.length) start=+h; else if(hh==="#magic"&&D.markers) start="M"; else if(hh==="#rules"&&D.rules) start="R";
-  show(start,false);
+  <div class="tbar"><div class="trow">${D.rules?`<a class="tlink" href="#rules">★ Правила</a>`:""}${D.markers?`<a class="tlink" href="#magic">✨ Слова</a>`:""}<span class="tcount">без ошибок <b id="tok">0</b> / ${D.pages.length}</span></div>
+  <nav class="dots" aria-label="Упражнения">${D.pages.map(p=>`<a href="#p${p.n}" id="d${p.n}" title="${esc(p.title)}">${p.n}</a>`).join("")}</nav><div class="tfill"><i id="tfill"></i></div></div>
+  <main id="view" class="flow"></main>
+  <div class="legend"><span><i style="background:var(--ok)"></i>всё верно</span><span><i style="background:var(--bad)"></i>есть ошибки</span><span><i style="background:var(--soft-bg);border:1px solid var(--soft)"></i>ответы подсмотрены</span><span><i style="background:var(--card);border:1px solid var(--line)"></i>ещё не сделано</span></div>
+  <div class="foot">Прогресс сохраняется в этом браузере. <button type="button" class="small" id="treset">Сбросить прогресс</button><br>© Чемоданчик учителя английского</div>`;
+  const view=$("#view");
+  if(D.rules){ const r=buildRules(); r.id="rules"; view.append(r); }
+  if(D.markers){ const m=buildMagic(); m.id="magic"; view.append(m); }
+  D.pages.forEach(p=>view.append(buildPage(p)));
+  loadProg(); paint();
+  $("#treset").onclick=e=>{ const b=e.currentTarget; if(b.dataset.armed){ PROG={}; saveProg(); paint(); b.textContent="Сбросить прогресс"; delete b.dataset.armed; } else { b.dataset.armed="1"; b.textContent="Нажмите ещё раз"; setTimeout(()=>{ if(b.dataset.armed){ delete b.dataset.armed; b.textContent="Сбросить прогресс"; } },3000); } };
+  // highlight the exercise in view
+  if("IntersectionObserver" in window){ const io=new IntersectionObserver(es=>es.forEach(e=>{ if(e.isIntersecting){ document.querySelectorAll(".dots a").forEach(a=>a.classList.toggle("here",a.id==="d"+e.target.id.slice(1))); } }),{rootMargin:"-45% 0px -50% 0px"}); view.querySelectorAll("section[id^=p]").forEach(s=>io.observe(s)); }
+  if(location.hash){ const t=document.getElementById(location.hash.slice(1)); if(t) setTimeout(()=>t.scrollIntoView(),50); }
 }
 
 const key=v=>/^\d+$/.test(v)?+v:v;
@@ -737,8 +765,8 @@ function rulesHTML(){ const B=D.rules.blocks; return `<div class="rgrid ${B.leng
 function buildRules(){
   const el=document.createElement("section"); el.className="sheet";
   el.innerHTML=`<div class="phead"><div class="circle">★</div><div><h2>Правила</h2><div class="ru">Когда употребляем · как строим · волшебные слова-подсказки</div></div></div>${rulesHTML()}`+
-   `<div class="actions">${D.markers?`<button class="btn main" data-go="M">✨ Тренировать волшебные слова</button>`:""}<button class="btn ${D.markers?"":"main"}" data-go="1">К упражнениям →</button></div>`;
-  el.querySelectorAll("[data-go]").forEach(b=>b.onclick=()=>show(key(b.dataset.go),true));
+   `<div class="actions">${D.markers?`<button class="btn main" data-go="M">✨ Тренировать волшебные слова</button>`:""}<button class="btn ${D.markers?"":"main"}" data-go="1">К упражнениям ↓</button></div>`;
+  el.querySelectorAll("[data-go]").forEach(b=>b.onclick=()=>show(key(b.dataset.go)));
   return el;
 }
 /* ---------- magic words: cards + race ---------- */
@@ -781,22 +809,19 @@ function buildMagic(){
 }
 const state={}; // per page: saved html? keep DOM per page
 const views={};
-function show(n,scroll){
-  const view=$("#view");
-  if(n!=="M") stopRace();
-  if(!views[n]) views[n]= n==="R"? buildRules() : n==="M"? buildMagic() : buildPage(D.pages[n-1]);
-  view.replaceChildren(views[n]);
-  document.querySelectorAll("nav.tabs button").forEach(b=>b.setAttribute("aria-current",b.dataset.p===String(n)?"true":"false"));
-  const cur=document.querySelector(`nav.tabs button[data-p="${n}"]`); if(cur) cur.scrollIntoView({block:"nearest",inline:"center"});
-  try{ history.replaceState(null,"", n==="R"?"#rules": n==="M"?"#magic" : "#p"+n);}catch(e){}
-  if(scroll) view.scrollIntoView({block:"start"});
-}
+function show(n){ const t=document.getElementById(n==="R"?"rules":n==="M"?"magic":"p"+n); if(t) t.scrollIntoView({block:"start"}); }
+let PROG={}; const PK="oge-prog-"+D.title;
+function loadProg(){ try{ PROG=JSON.parse(localStorage.getItem(PK)||"{}")||{}; }catch(e){ PROG={}; } }
+function saveProg(){ try{ localStorage.setItem(PK,JSON.stringify(PROG)); }catch(e){} }
+function setDot(n,st,txt){ PROG[n]={st,txt}; saveProg(); paint(); }
+function paint(){ let ok=0; D.pages.forEach(p=>{ const a=$("#d"+p.n), g=PROG[p.n]; if(!a) return; a.classList.remove("ok","bad","shown"); if(g&&g.st){ a.classList.add(g.st); a.title=p.title+(g.txt?" — "+g.txt:""); } else a.title=p.title; if(g&&g.st==="ok") ok++; });
+  const t=$("#tok"); if(t){ t.textContent=ok; $("#tfill").style.width=(ok/D.pages.length*100)+"%"; } }
 let uid=0;
 function buildPage(p){
-  const el=document.createElement("section"); el.className="sheet";
+  const el=document.createElement("section"); el.className="sheet"; el.id="p"+p.n;
   let h=`<div class="phead"><div class="circle">${p.n}</div><div><h2>${p.title}</h2><div class="ru">${p.ru}</div></div></div>${profHTML(p)}${tipHTML(p)}`;
   p.parts.forEach((pt,pi)=>{ h+=`<div class="part">${instr(pt)}${partI(pt,p.n,pi)}</div>`; });
-  h+=`<div class="actions"><button class="btn main" data-a="check">Проверить</button><button class="btn" data-a="show">Показать ответы</button><button class="btn" data-a="reset">Начать заново</button><span class="score" aria-live="polite"></span></div>`;
+  h+=`<div class="actions"><button class="btn main" data-a="check">Проверить</button><button class="btn" data-a="show">Показать ответы</button><button class="btn" data-a="reset">Начать заново</button><span class="score" aria-live="polite"></span></div>${p.n<D.pages.length?`<div style="text-align:right;margin-top:10px"><a href="#p${p.n+1}" style="color:var(--deep);font-family:var(--display);font-weight:800">Дальше: упражнение ${p.n+1} ↓</a></div>`:""}`;
   el.innerHTML=h;
   // error-token interactions
   el.querySelectorAll(".eitem").forEach(li=>{
@@ -806,7 +831,7 @@ function buildPage(p){
   });
   el.querySelector('[data-a="check"]').onclick=()=>check(el,p,false);
   el.querySelector('[data-a="show"]').onclick=()=>check(el,p,true);
-  el.querySelector('[data-a="reset"]').onclick=()=>{ delete views[p.n]; $("#sc"+p.n).textContent=""; show(p.n,false); };
+  el.querySelector('[data-a="reset"]').onclick=()=>{ el.replaceWith(buildPage(p)); delete PROG[p.n]; saveProg(); paint(); };
   return el;
 }
 function clearMark(li){ li.classList.remove("ok","bad"); const m=li.querySelector(".model"); if(m) m.remove(); }
@@ -873,7 +898,7 @@ function check(el,p,reveal){
     if(good) ok++;
   });
   const s=el.querySelector(".score"); s.textContent = reveal? "Ответы показаны" : `${ok} / ${total}`;
-  if(!reveal) $("#sc"+p.n).textContent=`${ok}/${total}`;
+  if(reveal) setDot(p.n,"shown"); else setDot(p.n, ok===total?"ok":"bad", `${ok}/${total}`);
 }
 
 /* ================= PRINT ================= */
