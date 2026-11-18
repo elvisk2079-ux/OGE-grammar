@@ -35,3 +35,8 @@
 | 27 | Prepositions | 27-prepositions.html | pdf/27-prepositions.pdf |
 | 28 | All Tenses | 28-all-tenses.html | pdf/28-all-tenses.pdf |
 | 29 | ОГЭ Grammar Practice | 29-oge-practice.html | pdf/29-oge-practice.pdf |
+
+
+## Grammar Task ОГЭ
+
+Папка `grammar-task/` — интерактивные задания по грамматике из открытого банка ФИПИ (формат «слово справа»), у каждого текста в заголовке код задания ФИПИ. Страница: `grammar-task/index.html`.

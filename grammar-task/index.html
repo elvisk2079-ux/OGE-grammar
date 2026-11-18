@@ -1,0 +1,126 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Grammar Task ОГЭ — задания банка ФИПИ</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Nunito:wght@700;800;900&family=PT+Sans+Narrow:wght@400;700&display=swap">
+<style>
+:root{--paper:#f6faf1;--card:#fff;--ink:#1c3520;--muted:#5b7360;--green:#2f7d32;--deep:#1e5a26;--plaque:#e3f0d6;--line:#bcd9a9;--butter:#fbf0c4;
+--ok:#2e7d32;--ok-bg:#dcefd4;--bad:#b3261e;--bad-bg:#fbe2df;--soft:#8a5a00;--soft-bg:#fff1c7;
+--display:"Nunito",ui-rounded,"Segoe UI",system-ui,sans-serif;--body:"PT Sans Narrow","Arial Narrow","Roboto Condensed",sans-serif;--hand:"Caveat","Comic Sans MS",cursive}
+@media (prefers-color-scheme:dark){:root{--paper:#132016;--card:#1a2a1d;--ink:#e4efe0;--muted:#9bb39f;--green:#7cc47f;--deep:#a6dca5;--plaque:#223826;--line:#36573c;--butter:#3a3520;
+--ok:#8fd68f;--ok-bg:#1f3a22;--bad:#ff8a80;--bad-bg:#3d1f1d;--soft:#f2c35b;--soft-bg:#3a3018;color-scheme:dark}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--body);font-size:19px;line-height:1.45}
+.wrap{max-width:920px;margin:0 auto;padding:14px max(16px,env(safe-area-inset-left,0px)) 48px}
+a.back{color:var(--deep);font-family:var(--display);font-weight:800;text-decoration:none;font-size:15px}
+h1,h2{font-family:var(--display);margin:0;text-wrap:balance}
+.hero{text-align:center;margin-top:14px}
+.hero h1{font-size:clamp(36px,8vw,60px);font-weight:900;color:var(--deep);line-height:1;letter-spacing:-.5px}
+.hero h1 span{color:var(--green)}
+.hero .sub{color:var(--muted);font-size:17px;margin-top:8px}
+.how{background:var(--butter);border-radius:14px;padding:10px 16px;margin:16px 0 0;font-size:17px}
+.how .lab{font-family:var(--hand);font-size:26px;color:var(--deep);line-height:1}
+.how ul{margin:4px 0 0;padding-left:20px}
+/* tracker */
+.tbar{position:sticky;top:0;z-index:5;background:var(--paper);border-bottom:2px solid var(--line);margin:14px calc(-1*max(16px,env(safe-area-inset-left,0px))) 0;padding:8px max(16px,env(safe-area-inset-left,0px)) 10px}
+.trow{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.trow .t{font-family:var(--display);font-weight:900;color:var(--deep);font-size:16px}
+.tcount{margin-left:auto;font-family:var(--display);font-weight:800;font-size:14px;color:var(--muted)}
+.tcount b{color:var(--ok)}
+.dots{display:flex;gap:4px;margin-top:8px;flex-wrap:wrap;max-height:30vh;overflow:auto}
+@media (max-width:640px){.dots{flex-wrap:nowrap;overflow-x:auto;padding-bottom:4px}.dots a{flex:none}}
+.dots a{width:27px;height:27px;border-radius:50%;display:grid;place-items:center;text-decoration:none;font-family:var(--display);font-weight:900;font-size:12px;color:var(--muted);background:var(--card);border:2px solid var(--line)}
+.dots a.ok{background:var(--ok);border-color:var(--ok);color:var(--card)}
+.dots a.bad{background:var(--bad);border-color:var(--bad);color:var(--card)}
+.dots a.shown{background:var(--soft-bg);border-color:var(--soft);color:var(--soft)}
+.legend{display:flex;gap:12px;flex-wrap:wrap;font-size:14px;color:var(--muted);margin-top:6px}
+.legend i{display:inline-block;width:11px;height:11px;border-radius:50%;margin-right:4px;vertical-align:-1px}
+.tfill{height:6px;border-radius:3px;background:var(--line);overflow:hidden;margin-top:8px}
+.tfill i{display:block;height:100%;width:0;background:var(--ok);transition:width .4s}
+/* task */
+section.task{background:var(--card);border:2px solid var(--line);border-radius:22px;padding:20px clamp(12px,3vw,28px) 22px;margin-top:22px;scroll-margin-top:150px}
+.phead{display:flex;align-items:center;gap:14px}
+.circle{width:50px;height:50px;border-radius:50%;background:var(--green);color:var(--card);display:grid;place-items:center;font-family:var(--display);font-weight:900;font-size:22px;flex:none}
+.phead h2{font-size:clamp(26px,5vw,34px);color:var(--deep);font-weight:900;letter-spacing:1px;line-height:1.1}
+.phead .ru{color:var(--muted);font-size:16px}
+.instr{margin:12px 0 0;font-size:17px}
+.instr i{display:block;color:var(--muted);font-size:15px}
+.oge{margin-top:12px;border:2px solid var(--line);border-radius:14px;overflow:hidden}
+.oge .row{display:grid;grid-template-columns:minmax(0,1fr) 8.6em;border-top:1px solid var(--line)}
+.oge .row:first-child{border-top:none}
+.oge .row>*{padding:8px 12px}
+.oge .w{font-family:var(--display);font-weight:800;color:var(--deep);background:var(--plaque);letter-spacing:.5px;font-size:15px;display:flex;flex-direction:column;justify-content:center;gap:10px;word-break:break-word}
+@media (max-width:560px){.oge .row{grid-template-columns:minmax(0,1fr) 6.4em}.oge .row>*{padding:7px 8px}.oge .w{font-size:13px}}
+input.gap{font:inherit;color:var(--ink);background:var(--paper);border:none;border-bottom:2px solid var(--green);border-radius:6px 6px 0 0;padding:0 6px;margin:1px 2px;max-width:100%;min-width:5em}
+input.gap:focus-visible,.btn:focus-visible,.dots a:focus-visible{outline:3px solid var(--green);outline-offset:2px}
+input.ok{background:var(--ok-bg);border-color:var(--ok);color:var(--ok)}
+input.bad{background:var(--bad-bg);border-color:var(--bad);color:var(--bad)}
+input.shown{background:var(--soft-bg);border-color:var(--soft);color:var(--soft)}
+.actions{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:18px}
+.btn{font:inherit;font-family:var(--display);font-weight:800;font-size:16px;border-radius:999px;padding:8px 18px;border:2px solid var(--green);cursor:pointer;background:var(--card);color:var(--deep)}
+.btn.main{background:var(--green);color:var(--card)}
+.score{font-family:var(--display);font-weight:900;font-size:19px;color:var(--deep);margin-left:auto}
+.foot{text-align:center;color:var(--muted);font-size:15px;margin-top:26px}
+</style></head><body>
+<div class="wrap">
+<a class="back" href="../index.html">← ОГЭ: Грамматика (правила и упражнения)</a>
+<header class="hero"><h1>Grammar Task <span>ОГЭ</span></h1>
+<div class="sub">Грамматика · задания из открытого банка ФИПИ · <span id="nt"></span> текстов · с проверкой ответов</div></header>
+<div class="how"><div class="lab">Как работать</div><ul>
+<li>Прочитай весь текст, потом заполняй пропуски. Слово справа поменяй так, чтобы оно подходило по грамматике.</li>
+<li>Пиши в пропуск только нужную форму (одно или несколько слов). <b>NOT/</b> перед словом — нужна отрицательная форма: <i>didn't know</i> или <i>did not know</i> — оба варианта верны.</li>
+<li>Нажми «Проверить». Ответы и отметки сохраняются в этом браузере.</li></ul></div>
+<div class="tbar" id="tbar"><div class="trow"><span class="t">Задания</span><span class="tcount" id="tcount"></span></div>
+<div class="dots" id="dots"></div><div class="tfill"><i id="tfill"></i></div>
+<div class="legend"><span><i style="background:var(--ok)"></i>всё верно</span><span><i style="background:var(--bad)"></i>есть ошибки</span><span><i style="background:var(--soft-bg);border:1px solid var(--soft)"></i>ответы показаны</span></div></div>
+<main id="app"></main>
+<div class="foot">© Чемоданчик учителя английского · тексты — открытый банк заданий ОГЭ ФИПИ</div>
+</div>
+<script>
+const TASKS=[{"n": 1, "code": "7D754B", "rows": [{"t": "It was late at night but the light was on in Ted’s room. When I [[came]] in, he didn’t even turn to me.", "w": ["COME"]}, {"t": "I looked at his monitor and realized that he [[was surfing]] the Internet for job vacancies.", "w": ["SURF"]}, {"t": "“Why do you need a job?” I asked. “You [[were employed]] by Mr. Green only a week ago as far as I remember.”", "w": ["EMPLOY"]}, {"t": "“Yes, I was. I got a job of a waiter in his restaurant. But I [[have lost]] that job already.", "w": ["LOSE"]}, {"t": "They said I was rude to a client.” “Were you?” I was surprised since Ted was the [[most patient]] and tolerant person I’d ever met.", "w": ["PATIENT"]}, {"t": "“Yes, it was probably rude of [[me]] to tell those ladies that I wouldn’t bring them anything else.", "w": ["I"]}, {"t": "Just imagine – they had changed their order three times! Each time they tried a dish, they [[didn't like / did not like]] it.", "w": ["NOT/LIKE"]}, {"t": "When they said that for the [[fourth]] time, I lost control.", "w": ["FOUR"]}, {"t": "One of the [[women]] called for the manager and complained.” Ted nervously turned back to his computer. “I didn’t like that job anyway.”", "w": ["WOMAN"]}]}, {"n": 2, "code": "3FAB4D", "rows": [{"t": "The academic term was coming to its end and Kate decided to arrange a party to celebrate the coming holidays. To be frank, there [[was]] one more reason for the party.", "w": ["BE"]}, {"t": "Kate wanted her classmates to meet someone from her family. She was sure it would impress [[them]] and would help her popularity.", "w": ["THEY"]}, {"t": "Kate [[was making]] sandwiches in the kitchen when Hugo came in.", "w": ["MAKE"]}, {"t": "“It looks like I’m the [[first]] guest, doesn’t it?”", "w": ["ONE"]}, {"t": "Hugo looked embarrassed. “Sorry for coming so early.” “Oh, it’s ok,” said Kate, “Come in! You [[will help]] me in the kitchen, won’t you?”", "w": ["HELP"]}, {"t": "“Sure,” Hugo entered the room and [[stopped]] in surprise.", "w": ["STOP"]}, {"t": "“Are you saying you made all this yourself?” On the table there was a huge pie. It [[was decorated]] with different fruit and looked fantastic.", "w": ["DECORATE"]}, {"t": "“No,” Kate looked pleased with his reaction. “My cousin helped me. She [[has left]] for the shop.", "w": ["LEAVE"]}, {"t": "She’ll be back any minute. The front door opened and a girl entered. Hugo understood that he [[had seen]] her many times in different TV programmes for teenagers. “A TV star?” Hugo sounded so silly that both girls burst out laughing.", "w": ["SEE"]}]}, {"n": 3, "code": "8A8342", "rows": [{"t": "I was happy to take part in the exchange programme and to go to college in Britain. An opportunity to spend two [[months]] in London sounded fantastic.", "w": ["MONTH"]}, {"t": "Our teacher told us that we [[would live]] in a student hostel.", "w": ["LIVE"]}, {"t": "It was going to be [[more convenient]] than staying with a host family as the hostel was very close to the college.", "w": ["CONVENIENT"]}, {"t": "When we arrived in London, the [[first]] thing we had was a bus excursion round the British capital.", "w": ["ONE"]}, {"t": "Unfortunately, when we [[were passing]] Westminster Abbey, it started to rain hard.", "w": ["PASS"]}, {"t": "We had to go down to the lower level of our double-decker and we [[didn't manage / did not manage]] to enjoy the wonderful sights.", "w": ["NOT/MANAGE"]}, {"t": "Anyway, London is very impressive. People from all over the world live there. Some of [[them]] come as tourists, others choose this place to study or to work in.", "w": ["THEY"]}, {"t": "It is a dynamic multicultural city, though there [[are]] so many historical buildings in it.", "w": ["BE"]}, {"t": "Amazingly, many of the houses [[were built]] centuries ago!", "w": ["BUILD"]}]}, {"n": 4, "code": "03C7FF", "rows": [{"t": "I was sitting in an arm-chair and watching my sister Alison. She was getting ready for a party. Alison was 15 years [[older]] than me and she always treated me like a child.", "w": ["OLD"]}, {"t": "Alison took her jewellery box from the table. The box [[was made]] of wood and had colourful stones on the top.", "w": ["MAKE"]}, {"t": "“You know you must never touch it, right?” Alison said. “If the box was mine, I [[would allow]] you to touch it whenever you wanted,” I answered.", "w": ["ALLOW"]}, {"t": "Alison said nothing to that. When she put on her jewelry, she looked like a princess. She moved gracefully as if her [[feet]] didn’t touch the ground.", "w": ["FOOT"]}, {"t": "Alison kissed me goodnight and left. I tried to resist my curiosity but I [[couldn't / could not]].", "w": ["NOT/CAN"]}, {"t": "I opened the box. There [[were]] lots of rings, ear-rings, bracelets and necklaces inside.", "w": ["BE"]}, {"t": "I got them all out. The [[first]] piece of jewelry I tried on was a silver necklace.", "w": ["ONE"]}, {"t": "After that I lost track of time. Suddenly I [[saw]] Alison.", "w": ["SEE"]}, {"t": "She was standing at the doorway and looking at me angrily. I [[didn't know / did not know]] what to say. Many years have passed since that night. Now I am a designer – I create clothes and accessories. My sister likes my work very much.", "w": ["NOT/KNOW"]}]}, {"n": 5, "code": "5A2EFB", "rows": [{"t": "Annie was waiting for her guests. Her birthday was on 25th December and she felt this was both lucky and unlucky. It [[was]] great to have her birthday on a special day like Christmas.", "w": ["BE"]}, {"t": "But, on the other hand, very few of Annie’s friends came to her party. Most of them had family plans for that day. The doorbell [[rang]] and her classmate, Brian, appeared.", "w": ["RING"]}, {"t": "He had a plastic bag in his hand.“Happy birthday, Annie!” Brain said and got an old oil lamp out of his bag. Annie [[couldn't / could not]] hide her surprise: “What’s this?", "w": ["NOT/CAN"]}, {"t": "And where did you buy it?” “A magic lamp. And I didn’t buy it. It [[was found]] in the attic of an old country house a year ago.", "w": ["FIND"]}, {"t": "My friend found it when they [[were repairing]] the house.", "w": ["REPAIR"]}, {"t": "He says if you light the lamp and make a wish, the wish [[will come]] true.", "w": ["COME"]}, {"t": "It works particularly well with reasonable wishes that are not too big for the lamp. Its magic is not very strong.” Annie laughed aloud. “I’ve never got a present [[more original]] than this.", "w": ["ORIGINAL"]}, {"t": "Ok, let’s test your lamp.” Annie lit it and said: “I wish the whole class would come to [[my]] party today”.", "w": ["I"]}, {"t": "As soon as she [[said / had said]] it, the doorbell rang impatiently.", "w": ["SAY"]}]}, {"n": 6, "code": "A9F62E", "rows": [{"t": "Emma lived in a big city and worked for a large company. Her days were usually very busy – she [[could]] hardly find half an hour for lunch.", "w": ["CAN"]}, {"t": "However, at weekends she [[felt]] bored and lonely.", "w": ["FEEL"]}, {"t": "Emma had moved to the city because of her job. Only two months before she had thought she was the [[luckiest]] girl in the world.", "w": ["LUCKY"]}, {"t": "She had got a job most of her friends could only dream about. It was her [[first]] full-time job.", "w": ["ONE"]}, {"t": "The company [[was called]] ‘Imagination’.", "w": ["CALL"]}, {"t": "They focused on Internet technologies. Emma [[didn't know / did not know]] much about the Internet but her boss said that it didn’t matter.", "w": ["NOT/KNOW"]}, {"t": "He also said that she [[was]] creative and had imagination and that was why she had a good chance of succeeding in the job.", "w": ["BE"]}, {"t": "When Emma told her friend, Lucy Pitt, about the new job, Lucy said: “I’m very happy that you [[have found]] a good job.", "w": ["FIND"]}, {"t": "But I also feel very sad about it because you’ll go to the city and will forget about your friends.” “I wish we could always be together but it’s impossible,” Emma said. “I promise that I [[will come]] to visit you as soon as I can.”", "w": ["COME"]}]}, {"n": 7, "code": "C465FA", "rows": [{"t": "Dad usually comes up with original ideas. Last Sunday Dad [[decided]] that we should all go on a camping trip.", "w": ["DECIDE"]}, {"t": "The idea came to him while he [[was reading]] an article about camping.", "w": ["READ"]}, {"t": "The article said that camping brings families together. “Not true”, I smiled. “What about television? It usually [[helps]] families to feel a lot more united.”", "w": ["HELP"]}, {"t": "“If the weather is fine, we [[will go]] on a trip next weekend,” Dad said and put his magazine on the coffee table.", "w": ["GO"]}, {"t": "I quickly looked over at my [[younger]] brother, Paul.", "w": ["YOUNG"]}, {"t": "He gave me a knowing smile, “Do you remember [[our]] last trip?”", "w": ["WE"]}, {"t": "I certainly did. Last summer Dad told us that fishing would be a great family activity. We bought four expensive fishing rods and drove for three long hours to a big lake in Virginia. When we got there, we discovered that we [[had forgotten]] to take the fishing rods.", "w": ["FORGET"]}, {"t": "Ten minutes later we made another unpleasant discovery: we [[didn't have / did not have]] the tent which meant we couldn’t stay overnight and we had to drive all the way back home again.", "w": ["NOT/HAVE"]}, {"t": "We [[were]] tired and disappointed with the trip.", "w": ["BE"]}]}];
+const KEY="oge-grammar-task-v1";
+let S={}; try{S=JSON.parse(localStorage.getItem(KEY)||"{}")}catch(e){S={}}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}}
+const $=s=>document.querySelector(s);
+const esc=s=>s.replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+function norm(s){return s.toLowerCase().replace(/[’‘`´]/g,"'").replace(/\s+/g," ").trim().replace(/[.,!?;:]+$/,"")
+ .replace(/\bcan't\b|\bcannot\b/g,"can not").replace(/\bwon't\b/g,"will not").replace(/\bshan't\b/g,"shall not").replace(/n't\b/g," not").replace(/\s+/g," ").trim()}
+const alts=a=>a.split(" / ");
+const matches=(v,a)=>alts(a).some(x=>norm(x)===norm(v));
+function line(t,code,ri){let gi=0;return t.split(/(\[\[.+?\]\])/).map(p=>{const m=p.match(/^\[\[(.+)\]\]$/);if(!m)return esc(p);
+ const L=Math.max(...alts(m[1]).map(x=>x.length));return `<input class="gap" data-a="${esc(m[1])}" style="width:${Math.max(5,L*0.62+1.8)}em" autocomplete="off" autocapitalize="off" spellcheck="false">`}).join("")}
+function render(){
+ $("#nt").textContent=TASKS.length;
+ $("#dots").innerHTML=TASKS.map(t=>`<a href="#t${t.n}" id="d${t.code}" title="${t.code}">${t.n}</a>`).join("");
+ $("#app").innerHTML=TASKS.map(t=>`<section class="task" id="t${t.n}" data-code="${t.code}">
+ <div class="phead"><div class="circle">${t.n}</div><div><h2>${t.code}</h2><div class="ru">Код задания ФИПИ</div></div></div>
+ <p class="instr">Преобразуйте слова, напечатанные заглавными буквами справа, так, чтобы они грамматически соответствовали содержанию текста. Заполните пропуски полученными словами.<i>Use the words on the right to complete the text.</i></p>
+ <div class="oge">${t.rows.map((r,ri)=>`<div class="row"><span>${line(r.t,t.code,ri)}</span><span class="w">${r.w.map(w=>`<span>${w}</span>`).join("")}</span></div>`).join("")}</div>
+ <div class="actions"><button class="btn main" data-act="check">Проверить</button><button class="btn" data-act="show">Показать ответы</button><button class="btn" data-act="clear">Очистить</button><span class="score" aria-live="polite"></span></div></section>`).join("");
+ document.querySelectorAll("section.task").forEach(sec=>{
+  const code=sec.dataset.code, st=S[code]||{}, ins=[...sec.querySelectorAll("input.gap")];
+  ins.forEach((inp,i)=>{const w=sec.querySelectorAll(".row")[0];inp.setAttribute("aria-label",`Пропуск ${i+1}`);
+   if(st.v&&st.v[i]!=null)inp.value=st.v[i];
+   inp.addEventListener("input",()=>{inp.classList.remove("ok","bad","shown");S[code]=S[code]||{};S[code].v=ins.map(x=>x.value);save()});
+   inp.addEventListener("keydown",e=>{if(e.key==="Enter"){e.preventDefault();const nx=ins[i+1];if(nx)nx.focus();else check(sec,false)}})});
+  sec.querySelector("[data-act=check]").onclick=()=>check(sec,false);
+  sec.querySelector("[data-act=show]").onclick=()=>check(sec,true);
+  sec.querySelector("[data-act=clear]").onclick=()=>{ins.forEach(x=>{x.value="";x.classList.remove("ok","bad","shown")});sec.querySelector(".score").textContent="";delete S[code];save();dot(code)};
+  if(st.s){ if(st.s==="shown") check(sec,true,true); else check(sec,false,true); }
+ });
+ tally();
+}
+function check(sec,reveal,silent){
+ const code=sec.dataset.code, ins=[...sec.querySelectorAll("input.gap")];let ok=0;
+ ins.forEach(inp=>{const a=inp.dataset.a;inp.classList.remove("ok","bad","shown");
+  if(reveal){inp.value=alts(a)[0];inp.classList.add("shown");return}
+  const g=matches(inp.value,a); if(g){ok++;inp.classList.add("ok")} else if(inp.value.trim()) inp.classList.add("bad")});
+ S[code]=S[code]||{}; S[code].v=ins.map(x=>x.value);
+ S[code].s= reveal?"shown":(ok===ins.length?"ok":"bad");
+ sec.querySelector(".score").textContent= reveal?"Ответы показаны":`${ok} / ${ins.length}`;
+ save(); dot(code); tally();
+}
+function dot(code){const d=document.getElementById("d"+code);d.className=(S[code]&&S[code].s)||""}
+function tally(){const n=TASKS.filter(t=>S[t.code]&&S[t.code].s==="ok").length;
+ $("#tcount").innerHTML=`Выполнено без ошибок: <b>${n}</b> / ${TASKS.length}`;$("#tfill").style.width=(100*n/TASKS.length)+"%";
+ TASKS.forEach(t=>dot(t.code))}
+render();
+</script></body></html>
