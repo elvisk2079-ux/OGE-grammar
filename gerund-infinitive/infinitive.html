@@ -42,18 +42,30 @@ h3.sec .n{width:28px;height:28px;border-radius:50%;background:var(--green);color
 .rules th{background:var(--plaque);font-family:var(--display)}
 .tip{background:var(--butter);border-radius:14px;padding:12px 16px;margin:14px 0}
 .tip .lab{font-family:var(--hand);font-size:24px;color:var(--deep);line-height:1}
-/* flashcards */
-.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin-top:4px}
-.fc{perspective:900px;height:118px;cursor:pointer}
+/* flashcard deck — one card at a time */
+.deck{max-width:380px;margin:4px auto 0}
+.fc{perspective:1100px;height:210px;cursor:pointer}
 .fc-in{position:relative;width:100%;height:100%;transition:transform .5s;transform-style:preserve-3d}
 .fc.flip .fc-in{transform:rotateY(180deg)}
-.fc-f,.fc-b{position:absolute;inset:0;backface-visibility:hidden;border-radius:14px;border:2px solid var(--line);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:8px;background:var(--plaque)}
-.fc-f .w{font-family:var(--display);font-weight:900;color:var(--deep);font-size:17px;line-height:1.15}
-.fc-f .pat{margin-top:6px;font-size:13px;font-weight:800;color:var(--green);background:var(--card);border-radius:999px;padding:1px 10px}
+.fc-f,.fc-b{position:absolute;inset:0;backface-visibility:hidden;border-radius:18px;border:2px solid var(--line);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:16px;background:var(--plaque)}
+.fc-f .w{font-family:var(--display);font-weight:900;color:var(--deep);font-size:26px;line-height:1.2}
+.fc-f .pat{margin-top:10px;font-size:15px;font-weight:800;color:var(--green);background:var(--card);border-radius:999px;padding:3px 14px}
 .fc-b{background:var(--card);border-color:var(--green);transform:rotateY(180deg)}
-.fc-b .ru{font-family:var(--display);font-weight:800;color:var(--deep);font-size:16px}
-.fc-b .ex{font-size:13px;color:var(--muted);margin-top:4px}
-.fc-hint{font-size:12px;color:var(--muted);text-align:center;margin-top:6px}
+.fc-b .ru{font-family:var(--display);font-weight:800;color:var(--deep);font-size:21px}
+.fc-b .ex{font-size:15px;color:var(--muted);margin-top:8px}
+.fc-hint{font-size:13px;color:var(--muted);text-align:center;margin-top:8px}
+.deck-nav{display:flex;align-items:center;justify-content:center;gap:14px;margin-top:12px}
+.deck-nav .btn{margin-top:0}
+.deck-count{font-family:var(--display);font-weight:800;color:var(--deep);min-width:4em;text-align:center}
+/* multiple-choice translation quiz */
+.mcq-grid{display:grid;gap:10px;margin-top:6px}
+.mrow{background:var(--paper);border-radius:12px;padding:10px 12px}
+.mrow .mw{font-family:var(--display);font-weight:800;color:var(--deep);margin-bottom:6px}
+.mrow .opts{display:flex;flex-wrap:wrap;gap:6px}
+.mrow .opts button{font:inherit;font-size:14px;border:2px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:4px 12px;cursor:pointer}
+.mrow .opts button.ok{background:var(--ok-bg)!important;border-color:var(--ok)!important;color:var(--ok)!important}
+.mrow .opts button.bad{background:var(--bad-bg)!important;border-color:var(--bad)!important;color:var(--bad)!important}
+.mrow .opts button:disabled{opacity:.6;cursor:default}
 /* exercises */
 .exbox{margin-top:8px}
 .qrow{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px;background:var(--paper);border-radius:12px;padding:9px 12px;margin:7px 0}
@@ -106,6 +118,15 @@ input.gap.bad{background:var(--bad-bg)!important;border-color:var(--bad)!importa
   </nav>
 
   <section id="view-rules" class="view on sheet rules">
+    <h2>Что такое инфинитив?</h2>
+    <p><b>Инфинитив (Infinitive)</b> — это начальная, «словарная» форма глагола: <b>to + глагол</b> (to read, to swim, to write). Именно в этой форме глаголы даны в словаре. Инфинитив отвечает на вопрос «что делать? / что сделать?» и может выражать цель, намерение, а также использоваться после многих глаголов, прилагательных и устойчивых выражений.</p>
+    <p>Сравни: <span class="ex">reading</span> (герундий, «чтение» — действие как явление) → <span class="ex">to read</span> (инфинитив, «читать» — называет действие целиком).</p>
+    <ul>
+      <li><span class="ex">I want to read this book.</span> — инфинитив после глагола want</li>
+      <li><span class="ex">She came here to study English.</span> — инфинитив выражает цель</li>
+      <li><span class="ex">It's important to practise every day.</span> — инфинитив после прилагательного</li>
+    </ul>
+    <div class="tip"><span class="lab">Коротко</span>to + глагол в начальной форме. Дальше — когда именно его использовать.</div>
     <h2>Когда используется to-infinitive</h2>
     <ul>
       <li><b>Чтобы выразить цель:</b> <span class="ex">He's joined a gym to get into shape.</span></li>
@@ -194,30 +215,98 @@ const TRAPS=[
 ];
 
 const ERR=[
-[["Part 1"],["She agreed helping us.","She agreed to help us."],["We can't afford buying a new car.","We can't afford to buy a new car."]],
-[["Part 2"],["Children learn reading at school.","Children learn to read at school."],["She pretended sleeping when I came in.","She pretended to sleep when I came in."]],
-[["Part 3"],["The box was too heavy to carrying.","The box was too heavy to carry."],["The teacher told us being quiet.","The teacher told us to be quiet."]]
+[["Part 1"],
+ ["She agreed helping us.","She agreed to help us."],
+ ["We can't afford buying a new car.","We can't afford to buy a new car."],
+ ["They arranged meeting at the station.","They arranged to meet at the station."],
+ ["He managed finishing the race.","He managed to finish the race."]],
+[["Part 2"],
+ ["Children learn reading at school.","Children learn to read at school."],
+ ["She pretended sleeping when I came in.","She pretended to sleep when I came in."],
+ ["He failed passing the driving test.","He failed to pass the driving test."],
+ ["They attempted climbing the mountain in winter.","They attempted to climb the mountain in winter."]],
+[["Part 3"],
+ ["The box was too heavy to carrying.","The box was too heavy to carry."],
+ ["The teacher told us being quiet.","The teacher told us to be quiet."],
+ ["I want you being careful.","I want you to be careful."],
+ ["The doctor advised him resting for a week.","The doctor advised him to rest for a week."]]
 ];
 
 /* ---------- engine ---------- */
 function norm(s){return s.toLowerCase().trim().replace(/\s+/g," ").replace(/[.!?]+$/,"")}
 function shuffle(a){a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
 
-function cardsHtml(arr){
-  return `<div class="cards">${arr.map(d=>`
-    <div class="fc" tabindex="0" role="button">
-      <div class="fc-in">
-        <div class="fc-f"><div class="w">${d.w}</div><div class="pat">+ ${MY_PATTERN}</div></div>
-        <div class="fc-b"><div class="ru">${d.ru}</div><div class="ex">${d.ex.replace("___","<b>"+d.ans+"</b>")}</div></div>
+function deckHtml(prefix){
+  return `<div class="deck">
+    <div class="fc" id="${prefix}-fc" tabindex="0" role="button">
+      <div class="fc-in" id="${prefix}-in">
+        <div class="fc-f"><div class="w" id="${prefix}-w"></div><div class="pat">+ ${MY_PATTERN}</div></div>
+        <div class="fc-b"><div class="ru" id="${prefix}-ru"></div><div class="ex" id="${prefix}-ex"></div></div>
       </div>
-    </div>`).join("")}</div>
-  <div class="fc-hint">Нажми на карточку, чтобы увидеть перевод</div>`;
+    </div>
+    <div class="deck-nav">
+      <button class="btn" data-prev="${prefix}">← Пред.</button>
+      <span class="deck-count" id="${prefix}-count"></span>
+      <button class="btn" data-next="${prefix}">След. →</button>
+    </div>
+    <div class="fc-hint">Нажми на карточку, чтобы увидеть перевод</div>
+  </div>`;
 }
-function wireCards(root){
-  root.querySelectorAll(".fc").forEach(c=>{
-    const t=()=>c.classList.toggle("flip");
-    c.addEventListener("click",t);
-    c.addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();t()}});
+function wireDeck(root,arr,prefix){
+  const fc=root.querySelector(`#${prefix}-fc`);
+  if(!fc)return;
+  let idx=0;
+  const prevBtn=root.querySelector(`[data-prev="${prefix}"]`);
+  const nextBtn=root.querySelector(`[data-next="${prefix}"]`);
+  function render(){
+    const d=arr[idx];
+    fc.classList.remove("flip");
+    root.querySelector(`#${prefix}-w`).textContent=d.w;
+    root.querySelector(`#${prefix}-ru`).textContent=d.ru;
+    root.querySelector(`#${prefix}-ex`).innerHTML=d.ex.replace("___","<b>"+d.ans+"</b>");
+    root.querySelector(`#${prefix}-count`).textContent=(idx+1)+" / "+arr.length;
+    prevBtn.disabled=idx===0;
+    nextBtn.disabled=idx===arr.length-1;
+  }
+  const flip=()=>fc.classList.toggle("flip");
+  fc.addEventListener("click",flip);
+  fc.addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();flip()}});
+  prevBtn.addEventListener("click",()=>{if(idx>0){idx--;render()}});
+  nextBtn.addEventListener("click",()=>{if(idx<arr.length-1){idx++;render()}});
+  render();
+}
+
+function mcqHtml(arr,pool,prefix){
+  const items=arr.map(d=>{
+    const others=pool.filter(p=>p.ru!==d.ru);
+    const distractors=shuffle(others).slice(0,3).map(p=>p.ru);
+    return {w:d.w,correct:d.ru,options:shuffle([d.ru,...distractors])};
+  });
+  return `<div class="exbox"><div class="mcq-grid" id="${prefix}-grid">${items.map((it,i)=>`
+    <div class="mrow" data-i="${i}" data-correct="${it.correct}">
+      <div class="mw">${i+1}. ${it.w}</div>
+      <div class="opts">${it.options.map(o=>`<button data-opt="${o}">${o}</button>`).join("")}</div>
+    </div>`).join("")}</div>
+    <span class="score" id="${prefix}-mscore">0 / ${items.length}</span>
+  </div>`;
+}
+function wireMcq(root,prefix){
+  const grid=root.querySelector(`#${prefix}-grid`);
+  if(!grid)return;
+  let correct=0;
+  grid.querySelectorAll(".mrow").forEach(row=>{
+    const good=row.dataset.correct;
+    row.querySelectorAll("button").forEach(b=>{
+      b.addEventListener("click",()=>{
+        if(row.querySelector("button:disabled"))return;
+        const isGood=b.dataset.opt===good;
+        b.classList.add(isGood?"ok":"bad");
+        if(!isGood){row.querySelectorAll("button").forEach(x=>{if(x.dataset.opt===good)x.classList.add("ok")})}
+        else correct++;
+        row.querySelectorAll("button").forEach(x=>x.disabled=true);
+        root.querySelector(`#${prefix}-mscore`).textContent=`${correct} / ${grid.children.length}`;
+      });
+    });
   });
 }
 
@@ -335,25 +424,28 @@ function partBlock(idx){
   return `<div class="sheet">
     <div class="phead"><h2>Часть ${idx+1}</h2><span class="ru">слова ${idx*10+1}–${idx*10+10}</span></div>
     <h3 class="sec"><span class="n">1</span>Карточки-перевёртыши</h3>
-    ${cardsHtml(arr)}
+    ${deckHtml("p"+idx+"c")}
     <h3 class="sec"><span class="n">2</span>Вставь глагол в нужной форме</h3>
     ${gapHtml(arr,"p"+idx+"a")}
-    <h3 class="sec"><span class="n">3</span>Экспресс-тренажёр: -ing или to do?</h3>
+    <h3 class="sec"><span class="n">3</span>Выбери правильный перевод</h3>
+    ${mcqHtml(arr,DATA,"p"+idx+"m")}
+    <h3 class="sec"><span class="n">4</span>Экспресс-тренажёр: -ing или to do?</h3>
     ${reflexHtml(arr,DIST,"p"+idx+"b")}
-    <h3 class="sec"><span class="n">4</span>Найди и исправь ошибку</h3>
+    <h3 class="sec"><span class="n">5</span>Найди и исправь ошибку</h3>
     ${errHtmlSimple("p"+idx+"e",ERR[idx].slice(1))}
   </div>`;
 }
 
 const FINAL={};
 function finalBlock(){
+  FINAL.deck=shuffle(DATA);
   FINAL.big=shuffle(DATA).slice(0,20);
   FINAL.sortPool=shuffle([...shuffle(DATA).slice(0,10).map(d=>({w:d.w,pat:MY_PATTERN})),...shuffle(DIST).slice(0,6).map(d=>({w:d.w,pat:OTHER_PATTERN}))]);
   const big=FINAL.big, sortPool=FINAL.sortPool;
   return `<div class="sheet">
     <div class="phead"><h2>Итоговое повторение</h2><span class="ru">все 30 слов</span></div>
-    <h3 class="sec"><span class="n">1</span>Все карточки</h3>
-    ${cardsHtml(shuffle(DATA))}
+    <h3 class="sec"><span class="n">1</span>Карточки — все 30 слов</h3>
+    ${deckHtml("finc")}
     <h3 class="sec"><span class="n">2</span>Большой тест (20 предложений)</h3>
     ${gapHtml(big,"fin")}
     <h3 class="sec"><span class="n">3</span>Разложи по корзинам: -ing или to do?</h3>
@@ -371,14 +463,15 @@ document.getElementById("view-final").innerHTML=finalBlock();
 
 [0,1,2].forEach(idx=>{
   const root=document.getElementById("view-p"+(idx+1));
-  wireCards(root);
+  wireDeck(root,PARTS[idx],"p"+idx+"c");
   wireGap(root,PARTS[idx],"p"+idx+"a");
+  wireMcq(root,"p"+idx+"m");
   wireReflex(root,"p"+idx+"b");
   wireErr(root);
 });
 (function(){
   const root=document.getElementById("view-final");
-  wireCards(root);
+  wireDeck(root,FINAL.deck,"finc");
   wireGap(root,FINAL.big,"fin");
   wireSort(root,"sort");
   wireGap(root,TRAPS,"traps");
