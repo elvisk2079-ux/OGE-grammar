@@ -1,0 +1,399 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Инфинитив (to-infinitive) — ОГЭ Грамматика</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Nunito:wght@700;800;900&family=PT+Sans+Narrow:wght@400;700&display=swap">
+<style>
+:root{--paper:#f6faf1;--card:#ffffff;--ink:#1c3520;--muted:#5b7360;--green:#2f7d32;--deep:#1e5a26;--plaque:#e3f0d6;--line:#bcd9a9;--butter:#fbf0c4;
+--ok:#2e7d32;--ok-bg:#dcefd4;--bad:#b3261e;--bad-bg:#fbe2df;--soft:#8a5a00;--soft-bg:#fff1c7;
+--display:"Nunito",system-ui,sans-serif;--body:"PT Sans Narrow","Arial Narrow",sans-serif;--hand:"Caveat",cursive}
+@media (prefers-color-scheme:dark){:root{--paper:#132016;--card:#1a2a1d;--ink:#e4efe0;--muted:#9bb39f;--green:#7cc47f;--deep:#a6dca5;--plaque:#223826;--line:#36573c;--butter:#3a3520;
+--ok:#8fd68f;--ok-bg:#1f3a22;--bad:#ff8a80;--bad-bg:#3d1f1d;--soft:#f2c35b;--soft-bg:#3a3018;color-scheme:dark}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--body);font-size:19px;line-height:1.45}
+.wrap{max-width:900px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:20px 56px}
+.back{display:inline-block;margin-bottom:10px;color:var(--deep);font-weight:700;text-decoration:none}
+.back:hover{text-decoration:underline}
+h1,h2,h3{font-family:var(--display);margin:0}
+.hero{text-align:center;padding:8px 0 18px}
+.hero h1{font-size:clamp(32px,7vw,52px);font-weight:900;color:var(--deep);letter-spacing:-.5px}
+.hero .badge{font-size:14px;font-weight:800;color:var(--deep);background:var(--plaque);border:2px solid var(--line);border-radius:999px;padding:3px 12px;margin-left:8px;vertical-align:middle;white-space:nowrap}
+.hero .sub{color:var(--muted);font-size:17px;margin-top:6px}
+nav.tabs{display:flex;gap:8px;overflow-x:auto;padding:6px 2px 16px;scrollbar-width:thin;position:sticky;top:0;background:var(--paper);z-index:5}
+nav.tabs button{flex:none;font:inherit;font-size:16px;border:2px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:7px 16px;cursor:pointer;font-family:var(--display);font-weight:800}
+nav.tabs button[aria-current="true"]{border-color:var(--green);background:var(--plaque);color:var(--deep)}
+nav.tabs button:focus-visible{outline:3px solid var(--green);outline-offset:2px}
+.view{display:none}
+.view.on{display:block}
+.sheet{background:var(--card);border:2px solid var(--line);border-radius:22px;padding:20px clamp(14px,3vw,28px) 26px;margin-top:4px}
+.phead{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:4px}
+.phead h2{font-size:clamp(22px,4.4vw,30px);color:var(--deep);font-weight:900}
+.phead .ru{color:var(--muted);font-size:17px}
+h3.sec{font-family:var(--display);font-weight:800;color:var(--deep);font-size:19px;margin:26px 0 10px;display:flex;align-items:center;gap:8px}
+h3.sec .n{width:28px;height:28px;border-radius:50%;background:var(--green);color:var(--card);display:grid;place-items:center;font-size:14px;flex:none}
+.rules ul{padding-left:22px;margin:8px 0}
+.rules li{margin:8px 0}
+.rules .ex{color:var(--deep);font-style:italic}
+.rules table{border-collapse:collapse;width:100%;margin:10px 0;font-size:16px}
+.rules th,.rules td{border:1px solid var(--line);padding:6px 10px;text-align:left}
+.rules th{background:var(--plaque);font-family:var(--display)}
+.tip{background:var(--butter);border-radius:14px;padding:12px 16px;margin:14px 0}
+.tip .lab{font-family:var(--hand);font-size:24px;color:var(--deep);line-height:1}
+/* flashcards */
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin-top:4px}
+.fc{perspective:900px;height:118px;cursor:pointer}
+.fc-in{position:relative;width:100%;height:100%;transition:transform .5s;transform-style:preserve-3d}
+.fc.flip .fc-in{transform:rotateY(180deg)}
+.fc-f,.fc-b{position:absolute;inset:0;backface-visibility:hidden;border-radius:14px;border:2px solid var(--line);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:8px;background:var(--plaque)}
+.fc-f .w{font-family:var(--display);font-weight:900;color:var(--deep);font-size:17px;line-height:1.15}
+.fc-f .pat{margin-top:6px;font-size:13px;font-weight:800;color:var(--green);background:var(--card);border-radius:999px;padding:1px 10px}
+.fc-b{background:var(--card);border-color:var(--green);transform:rotateY(180deg)}
+.fc-b .ru{font-family:var(--display);font-weight:800;color:var(--deep);font-size:16px}
+.fc-b .ex{font-size:13px;color:var(--muted);margin-top:4px}
+.fc-hint{font-size:12px;color:var(--muted);text-align:center;margin-top:6px}
+/* exercises */
+.exbox{margin-top:8px}
+.qrow{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px;background:var(--paper);border-radius:12px;padding:9px 12px;margin:7px 0}
+.qrow .n{font-family:var(--display);font-weight:800;color:var(--green);min-width:1.6em}
+.qrow .hint{color:var(--muted);font-size:15px;white-space:nowrap}
+input.gap{font:inherit;color:var(--ink);background:var(--card);border:none;border-bottom:2px solid var(--green);border-radius:6px 6px 0 0;padding:1px 6px;margin:0 2px;min-width:110px}
+input.gap.ok{background:var(--ok-bg)!important;border-color:var(--ok)!important;color:var(--ok)!important}
+input.gap.bad{background:var(--bad-bg)!important;border-color:var(--bad)!important;color:var(--bad)!important}
+.ans{font-size:14px;color:var(--ok);margin-left:6px;display:none}
+.ans.show{display:inline}
+.btn{font:inherit;font-family:var(--display);font-weight:800;font-size:16px;border-radius:999px;padding:8px 18px;border:2px solid var(--green);cursor:pointer;background:var(--card);color:var(--deep);margin-top:10px}
+.btn.main{background:var(--green);color:var(--card)}
+.btn+.btn{margin-left:8px}
+.score{font-family:var(--display);font-weight:900;color:var(--deep);margin-left:10px}
+/* reflex drill */
+.reflex-grid{display:grid;gap:8px;margin-top:6px}
+.rrow{display:flex;align-items:center;gap:10px;background:var(--paper);border-radius:12px;padding:8px 12px;flex-wrap:wrap}
+.rrow .w{font-family:var(--display);font-weight:800;color:var(--deep);flex:1;min-width:140px}
+.rrow button{font:inherit;font-size:14px;border:2px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:4px 12px;cursor:pointer;font-family:var(--display);font-weight:800}
+.rrow button.ok{background:var(--ok-bg)!important;border-color:var(--ok)!important;color:var(--ok)!important}
+.rrow button.bad{background:var(--bad-bg)!important;border-color:var(--bad)!important;color:var(--bad)!important}
+.rrow button:disabled{opacity:.55;cursor:default}
+/* error correction */
+.ecard{background:var(--paper);border-radius:12px;padding:10px 14px;margin:8px 0}
+.ecard .wrong{color:var(--bad);text-decoration:line-through;display:block}
+.ecard .right{color:var(--ok);font-weight:700;margin-top:4px;display:none}
+.ecard .right.show{display:block}
+/* sorting */
+.sort-grid{display:grid;gap:8px;margin-top:6px}
+.srow{display:flex;align-items:center;gap:10px;background:var(--paper);border-radius:12px;padding:8px 12px;flex-wrap:wrap}
+.srow .w{font-family:var(--display);font-weight:800;color:var(--deep);flex:1;min-width:160px}
+.foot{text-align:center;color:var(--muted);font-size:15px;margin-top:28px}
+@media (prefers-reduced-motion:no-preference){.btn,.rrow button,nav.tabs button{transition:background .15s,border-color .15s}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <a class="back" href="index.html">← Герундий и инфинитив</a>
+  <div class="hero">
+    <h1>Infinitive<span class="badge">Starlight 9</span></h1>
+    <div class="sub">Инфинитив (to-infinitive) · правила, карточки с переводом и тренировка до автоматизма</div>
+  </div>
+
+  <nav class="tabs" id="tabs">
+    <button data-v="rules" aria-current="true">📖 Правила</button>
+    <button data-v="p1">Часть 1</button>
+    <button data-v="p2">Часть 2</button>
+    <button data-v="p3">Часть 3</button>
+    <button data-v="final">★ Итог</button>
+  </nav>
+
+  <section id="view-rules" class="view on sheet rules">
+    <h2>Когда используется to-infinitive</h2>
+    <ul>
+      <li><b>Чтобы выразить цель:</b> <span class="ex">He's joined a gym to get into shape.</span></li>
+      <li><b>После глаголов, которые относятся к будущему:</b> agree, appear, decide, expect, hope, plan, promise, refuse и др. <span class="ex">She agreed to help them.</span></li>
+      <li><b>После would like, would prefer, would love</b> — конкретное предпочтение: <span class="ex">We would like to visit the most popular sights.</span></li>
+      <li><b>После прилагательных чувств/эмоций</b> (happy, glad, sad), готовности/нежелания (eager, reluctant, willing), характера (clever, kind), а также lucky, fortunate: <span class="ex">It was kind of you to lend us your car.</span></li>
+      <li><b>После too / enough:</b> <span class="ex">Are you old enough to drive?</span></li>
+      <li><b>В выражениях:</b> to tell you the truth, to be honest, to sum up, to begin with и др. <span class="ex">To be honest, I forgot it was your birthday today.</span></li>
+      <li><b>После be + the first / second / next / last / best</b> и т.п.: <span class="ex">Pete was the first to congratulate me on my promotion.</span></li>
+      <li><b>Инфинитив без to (bare infinitive):</b> после модальных глаголов; после let, make, see, hear, feel (<span class="ex">They made him leave the room.</span>) НО в пассиве — с to: <span class="ex">He was made to leave the room.</span> Также после had better и would rather. help допускает оба варианта (в американском английском чаще без to).</li>
+    </ul>
+    <table>
+      <tr><th>Тип предложения</th><th>Форма инфинитива</th></tr>
+      <tr><td>Present Simple / Future Simple</td><td>Present infinitive — (to) write</td></tr>
+      <tr><td>Present Continuous / Future Continuous</td><td>Present Continuous infinitive — (to) be writing</td></tr>
+      <tr><td>Past Simple / Present Perfect / Past Perfect / Future Perfect</td><td>Perfect infinitive — (to) have written</td></tr>
+      <tr><td>Past Continuous / Present Perfect Continuous и т.д.</td><td>Perfect Continuous — (to) have been writing</td></tr>
+    </table>
+    <div class="tip"><span class="lab">Запомни!</span>30 глаголов и выражений ниже разбиты на 3 части по 10 — карточки, перевёртыши и упражнения в каждой вкладке.</div>
+  </section>
+
+  <section id="view-p1" class="view"></section>
+  <section id="view-p2" class="view"></section>
+  <section id="view-p3" class="view"></section>
+  <section id="view-final" class="view"></section>
+
+  <div class="foot">© Чемоданчик учителя английского · Gerund &amp; Infinitive (Starlight 9)</div>
+</div>
+
+<script>
+/* ---------- DATA: 30 verbs/expressions + to-infinitive ---------- */
+const DATA = [
+// part 1 — глаголы, относящиеся к будущему
+{w:"agree",ru:"соглашаться",base:"help",ex:"She agreed ___ us with the project.",ans:"to help"},
+{w:"decide",ru:"решать(ся)",base:"go",ex:"They decided ___ to Spain this summer.",ans:"to go"},
+{w:"plan",ru:"планировать",base:"visit",ex:"We plan ___ our grandparents next week.",ans:"to visit"},
+{w:"promise",ru:"обещать",base:"call",ex:"He promised ___ me as soon as he arrived.",ans:"to call"},
+{w:"refuse",ru:"отказываться",base:"answer",ex:"She refused ___ the question.",ans:"to answer"},
+{w:"hope",ru:"надеяться",base:"see",ex:"I hope ___ you again soon.",ans:"to see"},
+{w:"expect",ru:"ожидать",base:"receive",ex:"We expect ___ the results tomorrow.",ans:"to receive"},
+{w:"arrange",ru:"договариваться, организовывать",base:"meet",ex:"They arranged ___ at the station.",ans:"to meet"},
+{w:"afford",ru:"позволить себе",base:"buy",ex:"We can't afford ___ a new car.",ans:"to buy"},
+{w:"manage",ru:"суметь, справиться",base:"finish",ex:"He managed ___ the race despite the rain.",ans:"to finish"},
+// part 2 — ещё глаголы + инфинитив
+{w:"offer",ru:"предлагать (помощь/услуги)",base:"carry",ex:"She offered ___ my bags.",ans:"to carry"},
+{w:"want",ru:"хотеть",base:"learn",ex:"I want ___ how to drive.",ans:"to learn"},
+{w:"learn",ru:"учиться (чему-л.)",base:"read",ex:"Children learn ___ at school.",ans:"to read"},
+{w:"seem",ru:"казаться",base:"know",ex:"He seems ___ the answer.",ans:"to know"},
+{w:"pretend",ru:"притворяться",base:"sleep",ex:"She pretended ___ when I came in.",ans:"to sleep"},
+{w:"fail",ru:"не суметь, не справиться",base:"pass",ex:"He failed ___ the driving test.",ans:"to pass"},
+{w:"attempt",ru:"пытаться",base:"climb",ex:"They attempted ___ the mountain in winter.",ans:"to climb"},
+{w:"threaten",ru:"угрожать",base:"close",ex:"The company threatened ___ the factory.",ans:"to close"},
+{w:"deserve",ru:"заслуживать",base:"win",ex:"She deserves ___ the prize.",ans:"to win"},
+{w:"demand",ru:"требовать",base:"speak",ex:"The customer demanded ___ to the manager.",ans:"to speak"},
+// part 3 — прилагательные + инфинитив, too/enough, verb + object + infinitive
+{w:"be glad to",ru:"быть рад(а) (сделать)",base:"hear",ex:"I was glad ___ the good news.",ans:"to hear"},
+{w:"be eager to",ru:"стремиться, очень хотеть",base:"prove",ex:"He is eager ___ himself.",ans:"to prove"},
+{w:"be reluctant to",ru:"не желать, неохотно",base:"admit",ex:"She was reluctant ___ her mistake.",ans:"to admit"},
+{w:"be willing to",ru:"быть готовым/согласным",base:"help",ex:"They are willing ___ us.",ans:"to help"},
+{w:"too ... to",ru:"слишком..., чтобы",base:"carry",ex:"The box was too heavy ___.",ans:"to carry"},
+{w:"... enough to",ru:"достаточно..., чтобы",base:"drive",ex:"He is old enough ___.",ans:"to drive"},
+{w:"want sb to do",ru:"хотеть, чтобы кто-то сделал",base:"be",ex:"I want you ___ careful.",ans:"to be"},
+{w:"ask sb to do",ru:"просить кого-л. (сделать)",base:"close",ex:"She asked him ___ the door.",ans:"to close"},
+{w:"tell sb to do",ru:"велеть, говорить кому-л. (сделать)",base:"be",ex:"The teacher told us ___ quiet.",ans:"to be"},
+{w:"advise sb to do",ru:"советовать кому-л. (сделать)",base:"rest",ex:"The doctor advised him ___ for a week.",ans:"to rest"},
+];
+const PARTS=[DATA.slice(0,10),DATA.slice(10,20),DATA.slice(20,30)];
+const DIST=[ // gerund-taking verbs used as discrimination distractors
+{w:"enjoy",ans:"enjoying"},{w:"avoid",ans:"avoiding"},{w:"admit",ans:"admitting"},{w:"suggest",ans:"suggesting"},
+{w:"mind",ans:"minding"},{w:"finish",ans:"finishing"},{w:"practise",ans:"practising"},{w:"risk",ans:"risking"},
+{w:"quit",ans:"quitting"},{w:"deny",ans:"denying"}
+];
+const MY_PATTERN="to do", OTHER_PATTERN="doing";
+
+const TRAPS=[
+{ex:"She ___ the letter yesterday, so it's still on her desk.",base:"forget / send",ans:"forgot to send",note:"forget + to-infinitive = не забыть сделать"},
+{ex:"I'll never ___ to Japan for the first time — amazing trip!",base:"forget / travel",ans:"forget travelling",note:"forget + -ing = вспоминать о том, что уже произошло"},
+{ex:"Did you ___ the door before leaving?",base:"remember / lock",ans:"remember to lock",note:"remember + to-infinitive = не забыть сделать"},
+{ex:"I ___ him at a conference years ago.",base:"remember / meet",ans:"remember meeting",note:"remember + -ing = помнить о том, что уже сделал"},
+{ex:"He ___ the window, but it was stuck.",base:"try / open",ans:"tried to open",note:"try + to-infinitive = пытаться, стараться"},
+{ex:"If you can't sleep, ___ some warm milk.",base:"try / drink",ans:"try drinking",note:"try + -ing = сделать в качестве эксперимента"},
+{ex:"Getting a second job means ___ less free time.",base:"have",ans:"having",note:"mean + -ing = влечь за собой"},
+{ex:"He didn't ___ you.",base:"mean / insult",ans:"mean to insult",note:"mean + to-infinitive = намереваться"},
+{ex:"While jogging, he ___ his shoelaces.",base:"stop / tie",ans:"stopped to tie",note:"stop + to-infinitive = остановиться, ЧТОБЫ сделать другое"},
+{ex:"Mr Jones ___ at the age of 65.",base:"stop / work",ans:"stopped working",note:"stop + -ing = перестать делать (закончить)"}
+];
+
+const ERR=[
+[["Part 1"],["She agreed helping us.","She agreed to help us."],["We can't afford buying a new car.","We can't afford to buy a new car."]],
+[["Part 2"],["Children learn reading at school.","Children learn to read at school."],["She pretended sleeping when I came in.","She pretended to sleep when I came in."]],
+[["Part 3"],["The box was too heavy to carrying.","The box was too heavy to carry."],["The teacher told us being quiet.","The teacher told us to be quiet."]]
+];
+
+/* ---------- engine ---------- */
+function norm(s){return s.toLowerCase().trim().replace(/\s+/g," ").replace(/[.!?]+$/,"")}
+function shuffle(a){a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+
+function cardsHtml(arr){
+  return `<div class="cards">${arr.map(d=>`
+    <div class="fc" tabindex="0" role="button">
+      <div class="fc-in">
+        <div class="fc-f"><div class="w">${d.w}</div><div class="pat">+ ${MY_PATTERN}</div></div>
+        <div class="fc-b"><div class="ru">${d.ru}</div><div class="ex">${d.ex.replace("___","<b>"+d.ans+"</b>")}</div></div>
+      </div>
+    </div>`).join("")}</div>
+  <div class="fc-hint">Нажми на карточку, чтобы увидеть перевод</div>`;
+}
+function wireCards(root){
+  root.querySelectorAll(".fc").forEach(c=>{
+    const t=()=>c.classList.toggle("flip");
+    c.addEventListener("click",t);
+    c.addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();t()}});
+  });
+}
+
+function gapHtml(arr,prefix){
+  return `<div class="exbox">${arr.map((d,i)=>`
+    <div class="qrow"><span class="n">${i+1}.</span>
+      <span>${d.ex.replace("___",`<input class="gap" id="${prefix}-${i}" size="14">`)}</span>
+      <span class="hint">(${d.base})</span>
+      <span class="ans" id="${prefix}-ans-${i}">→ ${d.ans}${d.note?` <i>(${d.note})</i>`:""}</span>
+    </div>`).join("")}
+    <button class="btn main" data-check="${prefix}">Проверить</button>
+    <span class="score" id="${prefix}-score"></span>
+  </div>`;
+}
+function wireGap(root,arr,prefix){
+  const btn=root.querySelector(`[data-check="${prefix}"]`);
+  if(!btn)return;
+  btn.addEventListener("click",()=>{
+    let ok=0;
+    arr.forEach((d,i)=>{
+      const inp=root.querySelector(`#${prefix}-${i}`);
+      const good=norm(inp.value)===norm(d.ans);
+      inp.classList.remove("ok","bad");
+      inp.classList.add(good?"ok":"bad");
+      root.querySelector(`#${prefix}-ans-${i}`).classList.add("show");
+      if(good)ok++;
+    });
+    root.querySelector(`#${prefix}-score`).textContent=`${ok} / ${arr.length}`;
+  });
+}
+
+function reflexHtml(mainArr,distArr,prefix){
+  const pool=shuffle([
+    ...mainArr.map(d=>({w:d.w,pat:MY_PATTERN})),
+    ...shuffle(distArr).slice(0,5).map(d=>({w:d.w,pat:OTHER_PATTERN}))
+  ]);
+  return `<div class="exbox"><div class="reflex-grid" id="${prefix}-grid">${pool.map((p,i)=>`
+    <div class="rrow" data-i="${i}" data-pat="${p.pat}">
+      <span class="w">${p.w}</span>
+      <button data-pick="doing">+ doing</button>
+      <button data-pick="to do">+ to do</button>
+    </div>`).join("")}</div>
+    <span class="score" id="${prefix}-rscore">0 / ${pool.length}</span>
+  </div>`;
+}
+function wireReflex(root,prefix){
+  const grid=root.querySelector(`#${prefix}-grid`);
+  if(!grid)return;
+  let correct=0;
+  grid.querySelectorAll(".rrow").forEach(row=>{
+    const pat=row.dataset.pat;
+    row.querySelectorAll("button").forEach(b=>{
+      b.addEventListener("click",()=>{
+        if(row.querySelector("button:disabled"))return;
+        const good=b.dataset.pick===pat;
+        b.classList.add(good?"ok":"bad");
+        if(!good){row.querySelectorAll("button").forEach(x=>{if(x.dataset.pick===pat)x.classList.add("ok")})}
+        else correct++;
+        row.querySelectorAll("button").forEach(x=>x.disabled=true);
+        root.querySelector(`#${prefix}-rscore`).textContent=`${correct} / ${grid.children.length}`;
+      });
+    });
+  });
+}
+
+function errHtmlSimple(prefix,pairs){
+  return `<div class="exbox">${pairs.map((p,i)=>`
+    <div class="ecard">
+      <span class="wrong">${p[0]}</span>
+      <span class="right" id="${prefix}-${i}">✓ ${p[1]}</span>
+      <button class="btn" data-ereveal="${prefix}-${i}">Показать правильный вариант</button>
+    </div>`).join("")}</div>`;
+}
+function wireErr(root){
+  root.querySelectorAll("[data-ereveal]").forEach(b=>{
+    b.addEventListener("click",()=>{
+      root.querySelector("#"+b.dataset.ereveal).classList.add("show");
+      b.disabled=true;
+    });
+  });
+}
+
+function sortHtml(prefix,arr){
+  return `<div class="exbox"><div class="sort-grid" id="${prefix}-grid">${arr.map((d,i)=>`
+    <div class="srow" data-i="${i}" data-pat="${d.pat}">
+      <span class="w">${d.w}</span>
+      <button data-pick="doing">+ doing</button>
+      <button data-pick="to do">+ to do</button>
+    </div>`).join("")}</div>
+    <span class="score" id="${prefix}-score2">0 / ${arr.length}</span>
+  </div>`;
+}
+function wireSort(root,prefix){
+  const grid=root.querySelector(`#${prefix}-grid`);
+  if(!grid)return;
+  let correct=0;
+  grid.querySelectorAll(".srow").forEach(row=>{
+    const pat=row.dataset.pat;
+    row.querySelectorAll("button").forEach(b=>{
+      b.addEventListener("click",()=>{
+        if(row.querySelector("button:disabled"))return;
+        const good=b.dataset.pick===pat;
+        b.classList.add(good?"ok":"bad");
+        if(!good){row.querySelectorAll("button").forEach(x=>{if(x.dataset.pick===pat)x.classList.add("ok")})}
+        else correct++;
+        row.querySelectorAll("button").forEach(x=>x.disabled=true);
+        root.querySelector(`#${prefix}-score2`).textContent=`${correct} / ${grid.children.length}`;
+      });
+    });
+  });
+}
+
+function partBlock(idx){
+  const arr=PARTS[idx];
+  return `<div class="sheet">
+    <div class="phead"><h2>Часть ${idx+1}</h2><span class="ru">слова ${idx*10+1}–${idx*10+10}</span></div>
+    <h3 class="sec"><span class="n">1</span>Карточки-перевёртыши</h3>
+    ${cardsHtml(arr)}
+    <h3 class="sec"><span class="n">2</span>Вставь глагол в нужной форме</h3>
+    ${gapHtml(arr,"p"+idx+"a")}
+    <h3 class="sec"><span class="n">3</span>Экспресс-тренажёр: -ing или to do?</h3>
+    ${reflexHtml(arr,DIST,"p"+idx+"b")}
+    <h3 class="sec"><span class="n">4</span>Найди и исправь ошибку</h3>
+    ${errHtmlSimple("p"+idx+"e",ERR[idx].slice(1))}
+  </div>`;
+}
+
+const FINAL={};
+function finalBlock(){
+  FINAL.big=shuffle(DATA).slice(0,20);
+  FINAL.sortPool=shuffle([...shuffle(DATA).slice(0,10).map(d=>({w:d.w,pat:MY_PATTERN})),...shuffle(DIST).slice(0,6).map(d=>({w:d.w,pat:OTHER_PATTERN}))]);
+  const big=FINAL.big, sortPool=FINAL.sortPool;
+  return `<div class="sheet">
+    <div class="phead"><h2>Итоговое повторение</h2><span class="ru">все 30 слов</span></div>
+    <h3 class="sec"><span class="n">1</span>Все карточки</h3>
+    ${cardsHtml(shuffle(DATA))}
+    <h3 class="sec"><span class="n">2</span>Большой тест (20 предложений)</h3>
+    ${gapHtml(big,"fin")}
+    <h3 class="sec"><span class="n">3</span>Разложи по корзинам: -ing или to do?</h3>
+    ${sortHtml("sort",sortPool)}
+    <h3 class="sec"><span class="n">4</span>Ловушки: глаголы с двумя значениями</h3>
+    <div class="tip"><span class="lab">Важно!</span>forget / remember / regret / try / mean / stop меняют смысл в зависимости от того, что идёт дальше — to-infinitive или -ing.</div>
+    ${gapHtml(TRAPS,"traps")}
+  </div>`;
+}
+
+document.getElementById("view-p1").innerHTML=partBlock(0);
+document.getElementById("view-p2").innerHTML=partBlock(1);
+document.getElementById("view-p3").innerHTML=partBlock(2);
+document.getElementById("view-final").innerHTML=finalBlock();
+
+[0,1,2].forEach(idx=>{
+  const root=document.getElementById("view-p"+(idx+1));
+  wireCards(root);
+  wireGap(root,PARTS[idx],"p"+idx+"a");
+  wireReflex(root,"p"+idx+"b");
+  wireErr(root);
+});
+(function(){
+  const root=document.getElementById("view-final");
+  wireCards(root);
+  wireGap(root,FINAL.big,"fin");
+  wireSort(root,"sort");
+  wireGap(root,TRAPS,"traps");
+})();
+
+/* tabs */
+document.getElementById("tabs").addEventListener("click",e=>{
+  const b=e.target.closest("button[data-v]");
+  if(!b)return;
+  document.querySelectorAll("nav.tabs button").forEach(x=>x.removeAttribute("aria-current"));
+  b.setAttribute("aria-current","true");
+  document.querySelectorAll(".view").forEach(v=>v.classList.remove("on"));
+  document.getElementById("view-"+b.dataset.v).classList.add("on");
+  window.scrollTo({top:0,behavior:"instant"});
+});
+</script>
+</body>
+</html>
