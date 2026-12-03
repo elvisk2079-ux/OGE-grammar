@@ -35,6 +35,7 @@
 | 27 | Prepositions | 27-prepositions.html | pdf/27-prepositions.pdf |
 | 28 | All Tenses | 28-all-tenses.html | pdf/28-all-tenses.pdf |
 | 29 | ОГЭ Grammar Practice | 29-oge-practice.html | pdf/29-oge-practice.pdf |
+| 30 | State Verbs | 30-state-verbs.html | pdf/30-state-verbs.pdf |
 
 
 ## Grammar Task ОГЭ
