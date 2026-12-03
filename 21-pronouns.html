@@ -222,6 +222,14 @@ nav.tabs button.spec[aria-current="true"] .num{background:var(--green);color:var
 .ps .pcards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-top:4mm;border-top:1px dashed #8fb07a;border-left:1px dashed #8fb07a}
 .ps .pcards div{border-right:1px dashed #8fb07a;border-bottom:1px dashed #8fb07a;height:21mm;display:grid;place-items:center;text-align:center;padding:2mm;font-family:var(--display);font-weight:900;font-size:13pt;color:#1e5a26}
 @page{size:A4;margin:0}
+.mapsec .maplist{display:grid;gap:18px;margin-top:14px}
+.mapsec figure{margin:0}
+.mapsec a.mapl{display:block;border-radius:14px;overflow:hidden;border:2px solid var(--line);background:#fff}
+.mapsec a.mapl:focus-visible{outline:3px solid var(--green);outline-offset:2px}
+.mapsec img{display:block;width:100%;height:auto}
+.mapsec figcaption{font-family:var(--display);font-weight:800;color:var(--deep);font-size:16px;margin:0 0 6px}
+.mapsec .tip{color:var(--muted);font-size:15px;margin-top:10px}
+.ps.mapp img{display:block;width:100%;max-height:170mm;object-fit:contain;margin-top:4mm}
 </style>
 <div class="wrap backbar" style="padding-block:14px 0"><a href="index.html" style="color:var(--deep);font-family:var(--display);font-weight:800;text-decoration:none">← Все темы</a> &nbsp;·&nbsp; <a href="pdf/21-pronouns.pdf" style="color:var(--deep);font-family:var(--display);font-weight:800;text-decoration:none">PDF для печати</a></div><div class="wrap" id="app"></div>
 <script>window.PS_DATA = {
@@ -669,7 +677,7 @@ window.MARKERS["27"]={opts:["at","on","in"], items:[
  ["… Monday","on","I have PE on Monday."],["… 5 May","on","My birthday is on 5 May."],["… my birthday","on","I got a bike on my birthday."],["… Sunday morning","on","We met on Sunday morning."],["… New Year's Day","on","We sleep late on New Year's Day."],
  ["… May","in","Exams start in May."],["… 2010","in","I was born in 2010."],["… winter","in","It snows in winter."],["… the morning","in","I run in the morning."],["… the 21st century","in","We live in the 21st century."],["… two weeks (через)","in","I'll be back in two weeks."]]};
 
-PS_DATA.rules=RULES['21']||null;PS_DATA.markers=MARKERS['21']||null;</script>
+PS_DATA.maps=[];PS_DATA.rules=RULES['21']||null;PS_DATA.markers=MARKERS['21']||null;</script>
 <script>
 (function(){
 const PRINT = false;
@@ -729,12 +737,13 @@ const instr = pt => `<div class="plab">${pt.label?`<div class="pl">${pt.label}</
 function renderInteractive(){
   const app=$("#app");
   app.innerHTML = `<header class="hero">${sprig()}<div><h1>${D.title}</h1><div class="sub">${D.subtitle}</div></div>${sprig("r")}</header>
-  <div class="tbar"><div class="trow">${D.rules?`<a class="tlink" href="#rules">★ Правила</a>`:""}${D.markers?`<a class="tlink" href="#magic">✨ Слова</a>`:""}<span class="tcount">без ошибок <b id="tok">0</b> / ${D.pages.length}</span></div>
+  <div class="tbar"><div class="trow">${D.maps&&D.maps.length?`<a class="tlink" href="#maps">🗺 Карта</a>`:""}${D.rules?`<a class="tlink" href="#rules">★ Правила</a>`:""}${D.markers?`<a class="tlink" href="#magic">✨ Слова</a>`:""}<span class="tcount">без ошибок <b id="tok">0</b> / ${D.pages.length}</span></div>
   <nav class="dots" aria-label="Упражнения">${D.pages.map(p=>`<a href="#p${p.n}" id="d${p.n}" title="${esc(p.title)}">${p.n}</a>`).join("")}</nav><div class="tfill"><i id="tfill"></i></div></div>
   <main id="view" class="flow"></main>
   <div class="legend"><span><i style="background:var(--ok)"></i>всё верно</span><span><i style="background:var(--bad)"></i>есть ошибки</span><span><i style="background:var(--soft-bg);border:1px solid var(--soft)"></i>ответы подсмотрены</span><span><i style="background:var(--card);border:1px solid var(--line)"></i>ещё не сделано</span></div>
   <div class="foot">Прогресс сохраняется в этом браузере. <button type="button" class="small" id="treset">Сбросить прогресс</button><br>© Чемоданчик учителя английского</div>`;
   const view=$("#view");
+  if(D.maps&&D.maps.length) view.append(buildMaps());
   if(D.rules){ const r=buildRules(); r.id="rules"; view.append(r); }
   if(D.markers){ const m=buildMagic(); m.id="magic"; view.append(m); }
   D.pages.forEach(p=>view.append(buildPage(p)));
@@ -755,6 +764,14 @@ function rblock(b){
    (b.note?`<div class="rnote">${b.note}</div>`:"")+`</div>`;
 }
 function rulesHTML(){ const B=D.rules.blocks; return `<div class="rgrid ${B.length>1?"two":""} ${B.length>6?"many":""}">${B.map(rblock).join("")}</div>`; }
+function buildMaps(){
+  const el=document.createElement("section"); el.className="sheet mapsec"; el.id="maps";
+  el.innerHTML=`<div class="phead"><div class="circle">🗺</div><div><h2>${D.maps.length>1?"Карты правил":"Карта правил"}</h2><div class="ru">Майндмэп, по которому мы учили тему · нажми на карту, чтобы открыть её крупно</div></div></div>`+
+   `<div class="maplist">${D.maps.map((m,i)=>`<figure>${D.maps.length>1?`<figcaption>${m.t}</figcaption>`:""}<a class="mapl" href="${m.src}" target="_blank" rel="noopener"><img src="${m.src}" alt="Майндмэп: ${esc(m.t)}" loading="${i?"lazy":"eager"}"></a></figure>`).join("")}</div>`+
+   `<div class="tip">На телефоне карту можно увеличить пальцами.</div><div class="actions">${D.rules?`<button class="btn main" data-go="R">★ К правилам</button>`:""}<button class="btn ${D.rules?"":"main"}" data-go="1">К упражнениям ↓</button></div>`;
+  el.querySelectorAll("[data-go]").forEach(b=>b.onclick=()=>show(key(b.dataset.go)));
+  return el;
+}
 function buildRules(){
   const el=document.createElement("section"); el.className="sheet";
   el.innerHTML=`<div class="phead"><div class="circle">★</div><div><h2>Правила</h2><div class="ru">Когда употребляем · как строим · волшебные слова-подсказки</div></div></div>${rulesHTML()}`+
@@ -919,6 +936,7 @@ function keyFor(pt){
 function renderPrint(){
   document.body.classList.add("print");
   let h="";
+  if(D.maps) D.maps.forEach(m=>{ h+=`<section class="ps mapp"><div class="top"><span><b>${D.title}</b> · Карта правил</span><span>${D.subtitle}</span></div><div class="phead"><div class="circle">🗺</div><div><h2>${m.t}</h2></div></div><img src="${m.src}" alt=""></section>`; });
   if(D.rules){ const nb=D.rules.blocks.length, words=D.rules.blocks.reduce((a,b)=>a+JSON.stringify(b).length,0);
     h+=`<section class="ps ${words>2600||nb>6?"dense":""}"><div class="top"><span><b>${D.title}</b> · Правила</span><span>${D.subtitle}</span></div>${sprig()}<div class="phead"><div class="circle">★</div><div><h2>Правила</h2><div class="ru">Когда употребляем · как строим · волшебные слова</div></div></div>${rulesHTML()}<div class="pfoot"><span>© Чемоданчик учителя английского</span><span>★</span></div></section>`; }
   if(D.markers){ const it=shuffle(D.markers.items).slice(0,48);
