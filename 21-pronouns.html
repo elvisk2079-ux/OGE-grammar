@@ -766,7 +766,7 @@ function rblock(b){
 function rulesHTML(){ const B=D.rules.blocks; return `<div class="rgrid ${B.length>1?"two":""} ${B.length>6?"many":""}">${B.map(rblock).join("")}</div>`; }
 function buildMaps(){
   const el=document.createElement("section"); el.className="sheet mapsec"; el.id="maps";
-  el.innerHTML=`<div class="phead"><div class="circle">🗺</div><div><h2>${D.maps.length>1?"Карты правил":"Карта правил"}</h2><div class="ru">Майндмэп, по которому мы учили тему · нажми на карту, чтобы открыть её крупно</div></div></div>`+
+  el.innerHTML=`<div class="phead"><div class="circle">🗺</div><div><h2>${D.maps.length>1?"Карты правил":"Карта правил"}</h2></div></div>`+
    `<div class="maplist">${D.maps.map((m,i)=>`<figure>${D.maps.length>1?`<figcaption>${m.t}</figcaption>`:""}<a class="mapl" href="${m.src}" target="_blank" rel="noopener"><img src="${m.src}" alt="Майндмэп: ${esc(m.t)}" loading="${i?"lazy":"eager"}"></a></figure>`).join("")}</div>`+
    `<div class="tip">На телефоне карту можно увеличить пальцами.</div><div class="actions">${D.rules?`<button class="btn main" data-go="R">★ К правилам</button>`:""}<button class="btn ${D.rules?"":"main"}" data-go="1">К упражнениям ↓</button></div>`;
   el.querySelectorAll("[data-go]").forEach(b=>b.onclick=()=>show(key(b.dataset.go)));
