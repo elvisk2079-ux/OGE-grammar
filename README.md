@@ -15,27 +15,33 @@
 | 07 | Present Perfect | 07-present-perfect.html | pdf/07-present-perfect.pdf |
 | 08 | Present Perfect Continuous | 08-present-perfect-continuous.html | pdf/08-present-perfect-continuous.pdf |
 | 09 | Past Perfect | 09-past-perfect.html | pdf/09-past-perfect.pdf |
-| 10 | Future Forms | 10-future-forms.html | pdf/10-future-forms.pdf |
-| 11 | Used to · Would · Be used to | 11-used-to.html | pdf/11-used-to.pdf |
-| 12 | Passive Voice | 12-passive-voice.html | pdf/12-passive-voice.pdf |
-| 13 | Conditionals 0, 1, 2 | 13-conditionals.html | pdf/13-conditionals.pdf |
-| 14 | I wish | 14-i-wish.html | pdf/14-i-wish.pdf |
-| 15 | Reported Speech | 15-reported-speech.html | pdf/15-reported-speech.pdf |
-| 16 | Modal Verbs | 16-modal-verbs.html | pdf/16-modal-verbs.pdf |
-| 17 | Infinitive or -ing | 17-infinitive-or-ing.html | pdf/17-infinitive-or-ing.pdf |
-| 18 | Nouns: Plural & Uncountable | 18-nouns.html | pdf/18-nouns.pdf |
-| 19 | Articles a / an / the | 19-articles.html | pdf/19-articles.pdf |
-| 20 | Quantifiers | 20-quantifiers.html | pdf/20-quantifiers.pdf |
-| 21 | Pronouns | 21-pronouns.html | pdf/21-pronouns.pdf |
-| 22 | Adjectives & Adverbs | 22-adjectives-adverbs.html | pdf/22-adjectives-adverbs.pdf |
-| 23 | Numerals | 23-numerals.html | pdf/23-numerals.pdf |
-| 24 | Questions | 24-questions.html | pdf/24-questions.pdf |
-| 25 | Relative Clauses | 25-relative-clauses.html | pdf/25-relative-clauses.pdf |
-| 26 | Linking Words | 26-linking-words.html | pdf/26-linking-words.pdf |
-| 27 | Prepositions | 27-prepositions.html | pdf/27-prepositions.pdf |
-| 28 | All Tenses | 28-all-tenses.html | pdf/28-all-tenses.pdf |
-| 29 | ОГЭ Grammar Practice | 29-oge-practice.html | pdf/29-oge-practice.pdf |
-| 30 | State Verbs | 30-state-verbs.html | pdf/30-state-verbs.pdf |
+| 10 | Be going to | 10-be-going-to.html | pdf/10-be-going-to.pdf |
+| 11 | Future Simple | 11-future-simple.html | pdf/11-future-simple.pdf |
+| 12 | Future Continuous | 12-future-continuous.html | pdf/12-future-continuous.pdf |
+| 13 | Future Perfect | 13-future-perfect.html | pdf/13-future-perfect.pdf |
+| 14 | Future Perfect Continuous | 14-future-perfect-continuous.html | pdf/14-future-perfect-continuous.pdf |
+| 15 | Future Forms — All Together | 15-future-forms.html | pdf/15-future-forms.pdf |
+| 16 | Used to · Would · Be used to | 16-used-to.html | pdf/16-used-to.pdf |
+| 17 | Passive Voice | 17-passive-voice.html | pdf/17-passive-voice.pdf |
+| 18 | Conditionals 0, 1, 2 | 18-conditionals.html | pdf/18-conditionals.pdf |
+| 19 | I wish | 19-i-wish.html | pdf/19-i-wish.pdf |
+| 20 | Reported Speech | 20-reported-speech.html | pdf/20-reported-speech.pdf |
+| 21 | Modal Verbs | 21-modal-verbs.html | pdf/21-modal-verbs.pdf |
+| 22 | Infinitive or -ing | 22-infinitive-or-ing.html | pdf/22-infinitive-or-ing.pdf |
+| 23 | Nouns: Plural & Uncountable | 23-nouns.html | pdf/23-nouns.pdf |
+| 24 | Articles a / an / the | 24-articles.html | pdf/24-articles.pdf |
+| 25 | Quantifiers | 25-quantifiers.html | pdf/25-quantifiers.pdf |
+| 26 | Pronouns | 26-pronouns.html | pdf/26-pronouns.pdf |
+| 27 | Adjectives & Adverbs | 27-adjectives-adverbs.html | pdf/27-adjectives-adverbs.pdf |
+| 28 | Numerals | 28-numerals.html | pdf/28-numerals.pdf |
+| 29 | Questions | 29-questions.html | pdf/29-questions.pdf |
+| 30 | Relative Clauses | 30-relative-clauses.html | pdf/30-relative-clauses.pdf |
+| 31 | Linking Words | 31-linking-words.html | pdf/31-linking-words.pdf |
+| 32 | Prepositions | 32-prepositions.html | pdf/32-prepositions.pdf |
+| 33 | All Tenses | 33-all-tenses.html | pdf/33-all-tenses.pdf |
+| 34 | ОГЭ Grammar Practice | 34-oge-practice.html | pdf/34-oge-practice.pdf |
+| 35 | State Verbs | 35-state-verbs.html | pdf/35-state-verbs.pdf |
+| 36 | Present Tenses — Mixed Practice | 36-present-tenses-mixed.html | pdf/36-present-tenses-mixed.pdf |
 
 
 ## Grammar Task ОГЭ
@@ -50,3 +56,8 @@
 |---|---|
 | `gerund-infinitive/gerund.html` | Герундий (+ doing) — правила, 30 глаголов/выражений по 3 части (по 10), в каждой части карточки-перевёртыши + вставь-глагол + экспресс-тренажёр на распознавание + исправь ошибку; в конце — большой тест, сортировка по корзинам и «ловушки» (forget/remember/try/mean/stop) |
 | `gerund-infinitive/infinitive.html` | Инфинитив (+ to do) — та же структура на своих 30 глаголах/выражениях |
+
+
+## Перенумерация (декабрь 2026)
+
+Тема Future Forms разделена на шесть тем (10–15). Остальные темы сдвинулись на 5 номеров. По старым адресам (например, `11-used-to.html`) лежат короткие страницы-переадресации, чтобы старые ссылки у учеников продолжали работать.
