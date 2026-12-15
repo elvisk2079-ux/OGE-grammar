@@ -238,6 +238,11 @@ nav.tabs button.spec[aria-current="true"] .num{background:var(--green);color:var
 .mapsec figure{margin:0!important}
 .mapsec a.mapl{border:none!important;border-radius:0!important;overflow:visible!important;background:transparent!important;pointer-events:none}
 .mapsec img{display:block!important;width:100%!important;height:auto!important;max-height:none!important;object-fit:contain!important;border-radius:0!important}
+
+/* BE GOING TO TOP MAP */
+.topmap-first{width:100%;margin:0 0 18px}
+.topmap-first img{display:block;width:100%;height:auto;max-height:none;object-fit:contain}
+.topmap-first a{display:block;pointer-events:none}
 </style>
 <div class="wrap backbar" style="padding-block:14px 0"><a href="index.html" style="color:var(--deep);font-family:var(--display);font-weight:800;text-decoration:none">← Все темы</a> &nbsp;·&nbsp; <a href="pdf/35-state-verbs.pdf" style="color:var(--deep);font-family:var(--display);font-weight:800;text-decoration:none">PDF для печати</a></div><div class="wrap" id="app"></div>
 <script>window.PS_DATA = {
@@ -980,14 +985,14 @@ const instr = pt => `<div class="plab">${pt.label?`<div class="pl">${pt.label}</
 /* ================= INTERACTIVE ================= */
 function renderInteractive(){
   const app=$("#app");
-  app.innerHTML = `<header class="hero">${sprig()}<div><h1>${D.title}</h1><div class="sub">${D.subtitle}</div></div>${sprig("r")}</header>
-  <div class="tbar"><div class="trow">${D.maps&&D.maps.length?`<a class="tlink" href="#maps">🗺 Карта</a>`:""}${D.rules?`<a class="tlink" href="#rules">★ Правила</a>`:""}${D.markers?`<a class="tlink" href="#magic">✨ Слова</a>`:""}<span class="tcount">без ошибок <b id="tok">0</b> / ${D.pages.length}</span></div>
+  app.innerHTML = `${D.maps&&D.maps.length?`<div class="topmap-first"><a><img src="${D.maps[0].src}" alt="Майндмэп: ${esc(D.maps[0].t)}"></a></div>`:""}<header class="hero">${sprig()}<div><h1>${D.title}</h1><div class="sub">${D.subtitle}</div></div>${sprig("r")}</header>
+  <div class="tbar"><div class="trow">${D.rules?`<a class="tlink" href="#rules">★ Правила</a>`:""}${D.markers?`<a class="tlink" href="#magic">✨ Слова</a>`:""}<span class="tcount">без ошибок <b id="tok">0</b> / ${D.pages.length}</span></div>
   <nav class="dots" aria-label="Упражнения">${D.pages.map(p=>`<a href="#p${p.n}" id="d${p.n}" title="${esc(p.title)}">${p.n}</a>`).join("")}</nav><div class="tfill"><i id="tfill"></i></div></div>
   <main id="view" class="flow"></main>
   <div class="legend"><span><i style="background:var(--ok)"></i>всё верно</span><span><i style="background:var(--bad)"></i>есть ошибки</span><span><i style="background:var(--soft-bg);border:1px solid var(--soft)"></i>ответы подсмотрены</span><span><i style="background:var(--card);border:1px solid var(--line)"></i>ещё не сделано</span></div>
   <div class="foot">Прогресс сохраняется в этом браузере. <button type="button" class="small" id="treset">Сбросить прогресс</button><br>© Чемоданчик учителя английского</div>`;
   const view=$("#view");
-  if(D.maps&&D.maps.length) view.append(buildMaps());
+  /* map is rendered full-size above the header */
   if(D.rules){ const r=buildRules(); r.id="rules"; view.append(r); }
   if(D.markers){ const m=buildMagic(); m.id="magic"; view.append(m); }
   D.pages.forEach(p=>view.append(buildPage(p)));
