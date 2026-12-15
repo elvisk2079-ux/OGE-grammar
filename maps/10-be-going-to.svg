@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000">
+<defs>
+  <style>
+    .bg{fill:#fffdf8}.panel{fill:#fff;stroke:#9dbf8e;stroke-width:3}.titlebar{fill:#dfead7}.num{fill:#2f7d32}.numtxt{fill:#fff;font:700 30px Arial,sans-serif}.h{fill:#244b2c;font:700 28px Arial,sans-serif}.t{fill:#263b2a;font:24px Arial,sans-serif}.g{fill:#2f7d32;font:700 24px Arial,sans-serif}.small{fill:#334b36;font:22px Arial,sans-serif}.note{fill:#fff2b9;stroke:#e6c85e;stroke-width:2}.center{fill:#fff;stroke:#9dbf8e;stroke-width:3}.ct{fill:#244b2c;font:700 42px Arial,sans-serif}.sub{fill:#5f755f;font:700 22px Arial,sans-serif}.leaf{fill:#6fae58}.leaf2{fill:#8fc46f}.copyright{fill:#6d7f6d;font:18px Arial,sans-serif}
+  </style>
+</defs>
+<rect class="bg" width="1600" height="1000"/>
+
+<!-- decorative leaves -->
+<g opacity=".95">
+ <path d="M75 100 Q120 55 170 100 Q120 115 75 100Z" class="leaf"/><path d="M130 135 Q175 90 220 130 Q175 150 130 135Z" class="leaf2"/>
+ <path d="M1380 90 Q1425 45 1475 90 Q1425 110 1380 90Z" class="leaf"/><path d="M1430 130 Q1475 85 1520 125 Q1475 145 1430 130Z" class="leaf2"/>
+</g>
+
+<!-- 1 -->
+<rect x="70" y="90" rx="26" ry="26" width="500" height="250" class="panel"/>
+<circle cx="115" cy="135" r="30" class="num"/><text x="106" y="146" class="numtxt">1</text>
+<rect x="155" y="108" rx="14" ry="14" width="365" height="54" class="titlebar"/><text x="180" y="144" class="h">Образование</text>
+<text x="105" y="205" class="g">+ am / is / are going to + V</text>
+<text x="105" y="245" class="g">− am not / isn't / aren't going to + V</text>
+<text x="105" y="285" class="g">? Am / Is / Are … going to + V?</text>
+<text x="105" y="320" class="small">После going to — начальная форма глагола.</text>
+
+<!-- 2 -->
+<rect x="1030" y="90" rx="26" ry="26" width="500" height="250" class="panel"/>
+<circle cx="1075" cy="135" r="30" class="num"/><text x="1066" y="146" class="numtxt">2</text>
+<rect x="1115" y="108" rx="14" ry="14" width="365" height="54" class="titlebar"/><text x="1140" y="144" class="h">План, намерение</text>
+<text x="1065" y="200" class="t">Решили заранее, до момента речи.</text>
+<text x="1065" y="240" class="g">I'm going to study medicine.</text>
+<text x="1065" y="280" class="g">We've bought paint — we're going to</text>
+<text x="1065" y="315" class="g">paint the kitchen.</text>
+
+<!-- center -->
+<path d="M620 355 Q660 300 730 325 Q780 270 845 325 Q920 290 970 350 Q1030 370 1000 435 Q1020 500 945 515 Q900 570 830 535 Q760 575 705 525 Q635 535 605 475 Q560 420 620 355Z" class="center"/>
+<text x="685" y="420" class="ct">Be going to</text>
+<text x="735" y="458" class="sub">планы · намерения</text>
+<text x="697" y="489" class="sub">предсказания по признакам</text>
+<text x="748" y="525" class="sub">ОГЭ • GRAMMAR</text>
+
+<!-- 3 -->
+<rect x="70" y="390" rx="26" ry="26" width="500" height="260" class="panel"/>
+<circle cx="115" cy="435" r="30" class="num"/><text x="106" y="446" class="numtxt">3</text>
+<rect x="155" y="408" rx="14" ry="14" width="365" height="54" class="titlebar"/><text x="180" y="444" class="h">Предсказание по признакам</text>
+<text x="105" y="500" class="t">Видим признаки сейчас → ожидаем результат.</text>
+<text x="105" y="545" class="g">Look at the clouds! It's going to rain.</text>
+<text x="105" y="590" class="g">Watch out! You're going to fall!</text>
+<rect x="105" y="610" rx="12" ry="12" width="380" height="30" class="note"/>
+
+<!-- 4 -->
+<rect x="1030" y="390" rx="26" ry="26" width="500" height="260" class="panel"/>
+<circle cx="1075" cy="435" r="30" class="num"/><text x="1066" y="446" class="numtxt">4</text>
+<rect x="1115" y="408" rx="14" ry="14" width="365" height="54" class="titlebar"/><text x="1140" y="444" class="h">Волшебные слова</text>
+<text x="1065" y="500" class="g">I've decided · my plan is</text>
+<text x="1065" y="540" class="g">when I grow up · tonight · next week</text>
+<text x="1065" y="580" class="g">this summer · Look! · Watch out!</text>
+<text x="1065" y="620" class="g">Be careful!</text>
+
+<!-- 5 -->
+<rect x="70" y="700" rx="26" ry="26" width="700" height="220" class="panel"/>
+<circle cx="115" cy="745" r="30" class="num"/><text x="106" y="756" class="numtxt">5</text>
+<rect x="155" y="718" rx="14" ry="14" width="430" height="54" class="titlebar"/><text x="180" y="754" class="h">Going to или will?</text>
+<text x="105" y="815" class="g">going to — план, признаки</text>
+<text x="105" y="855" class="g">will — решение сейчас, мнение (I think),</text>
+<text x="105" y="890" class="g">обещание, угроза</text>
+
+<!-- 6 -->
+<rect x="830" y="700" rx="26" ry="26" width="700" height="220" class="panel"/>
+<circle cx="875" cy="745" r="30" class="num"/><text x="866" y="756" class="numtxt">6</text>
+<rect x="915" y="718" rx="14" ry="14" width="430" height="54" class="titlebar"/><text x="940" y="754" class="h">Запомни!</text>
+<text x="865" y="815" class="t">После going to — только начальная форма.</text>
+<text x="865" y="860" class="g">going to buy · going to be</text>
+<rect x="865" y="880" rx="12" ry="12" width="540" height="30" class="note"/>
+
+<text x="1210" y="970" class="copyright">© Чемоданчик учителя английского</text>
+</svg>
