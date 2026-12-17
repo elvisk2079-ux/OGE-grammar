@@ -233,191 +233,459 @@ nav.tabs button.spec[aria-current="true"] .num{background:var(--green);color:var
 </style>
 <div class="wrap backbar" style="padding-block:14px 0"><a href="index.html" style="color:var(--deep);font-family:var(--display);font-weight:800;text-decoration:none">← Все темы</a> &nbsp;·&nbsp; <a href="pdf/25-quantifiers.pdf" style="color:var(--deep);font-family:var(--display);font-weight:800;text-decoration:none">PDF для печати</a></div><div class="wrap" id="app"></div>
 <script>window.PS_DATA = {
-  title: "Quantifiers",
-  subtitle: "10 страниц практики · уровень B1–B1+ · подготовка к ОГЭ",
-  pages: [
+ "title": "Quantifiers",
+ "subtitle": "10 страниц практики · уровень B1–B1+ · подготовка к ОГЭ",
+ "pages": [
   {
-    n: 1, title: "Much, Many, A Lot Of", ru: "Сколько?",
-    tip: ["<b>many</b> + исчисляемые (мн. ч.): many books · How many…?",
-          "<b>much</b> + неисчисляемые: much water · How much…?",
-          "<b>a lot of</b> — с любыми, чаще в утверждениях"],
-    parts: [
-      { type: "gaps", label: "", ru: "Выберите much или many.", en: "much or many?",
-        items: ["How {{many|much}} brothers and sisters have you got?",
-                "I don't have {{much|many}} time today.",
-                "There weren't {{many|much}} people at the party.",
-                "How {{much|many}} money did you spend?",
-                "She doesn't drink {{much|many}} coffee.",
-                "Are there {{many|much}} museums in your city?",
-                "We haven't got {{much|many}} milk left.",
-                "How {{many|much}} languages do you speak?",
-                "Did you take {{many|much}} photos on holiday?",
-                "There isn't {{much|many}} snow this winter."] }
-    ]
+   "n": 1,
+   "title": "Much, Many, A Lot Of",
+   "ru": "Сколько?",
+   "tip": [
+    "<b>many</b> + исчисляемые (мн. ч.): many books · How many…?",
+    "<b>much</b> + неисчисляемые: much water · How much…?",
+    "<b>a lot of</b> — с любыми, чаще в утверждениях"
+   ],
+   "parts": [
+    {
+     "type": "gaps",
+     "label": "",
+     "ru": "Выберите much или many.",
+     "en": "much or many?",
+     "items": [
+      "How {{many|much}} brothers and sisters have you got?",
+      "I don't have {{much|many}} time today.",
+      "There weren't {{many|much}} people at the party.",
+      "How {{much|many}} money did you spend?",
+      "She doesn't drink {{much|many}} coffee.",
+      "Are there {{many|much}} museums in your city?",
+      "We haven't got {{much|many}} milk left.",
+      "How {{many|much}} languages do you speak?",
+      "Did you take {{many|much}} photos on holiday?",
+      "There isn't {{much|many}} snow this winter."
+     ]
+    }
+   ]
   },
   {
-    n: 2, title: "Few or A Few?", ru: "few / a few · little / a little",
-    tip: ["<b>a few</b> + исчисл. — несколько (достаточно) · <b>few</b> — мало",
-          "<b>a little</b> + неисчисл. — немного (достаточно) · <b>little</b> — мало"],
-    parts: [
-      { type: "gaps", label: "", ru: "Выберите правильный вариант.", en: "Choose the correct option.",
-        items: ["I have {{a few|a little}} friends in this town, so I'm not lonely.",
-                "There is {{a little|a few}} milk in the fridge. Enough for a cup of tea.",
-                "{{Few|Little}} people came to the concert. It was almost empty.",
-                "We have {{little|few}} time. Hurry up!",
-                "Could you give me {{a little|a few}} help, please?",
-                "She has very {{few|little}} money, so she can't buy a new phone.",
-                "I'll be ready in {{a few|a little}} minutes.",
-                "There were {{few|little}} tourists in the town in winter.",
-                "Add {{a little|a few}} salt to the soup.",
-                "I know {{a few|a little}} words in Japanese."] }
-    ]
+   "n": 2,
+   "title": "Few or A Few?",
+   "ru": "few / a few · little / a little",
+   "tip": [
+    "<b>a few</b> + исчисл. — несколько (достаточно) · <b>few</b> — мало",
+    "<b>a little</b> + неисчисл. — немного (достаточно) · <b>little</b> — мало"
+   ],
+   "parts": [
+    {
+     "type": "gaps",
+     "label": "",
+     "ru": "Выберите правильный вариант.",
+     "en": "Choose the correct option.",
+     "items": [
+      "I have {{a few|a little}} friends in this town, so I'm not lonely.",
+      "There is {{a little|a few}} milk in the fridge. Enough for a cup of tea.",
+      "{{Few|Little}} people came to the concert. It was almost empty.",
+      "We have {{little|few}} time. Hurry up!",
+      "Could you give me {{a little|a few}} help, please?",
+      "She has very {{few|little}} money, so she can't buy a new phone.",
+      "I'll be ready in {{a few|a little}} minutes.",
+      "There were {{few|little}} tourists in the town in winter.",
+      "Add {{a little|a few}} salt to the soup.",
+      "I know {{a few|a little}} words in Japanese."
+     ]
+    }
+   ]
   },
   {
-    n: 3, title: "Some, Any, No", ru: "Утверждение, вопрос, отрицание",
-    tip: ["<b>some</b> — утверждения, просьбы, предложения: Would you like <b>some</b> tea?",
-          "<b>any</b> — вопросы и отрицания: Have you got <b>any</b> pets? I don't have <b>any</b>.",
-          "<b>no</b> = not any: I have <b>no</b> money."],
-    parts: [
-      { type: "gaps", label: "", ru: "Вставьте some, any или no.", en: "some, any or no?",
-        items: ["I'd like [[some]] water, please.",
-                "Have you got [[any]] brothers?",
-                "There aren't [[any]] eggs left.",
-                "There are [[no]] eggs left.",
-                "Would you like [[some]] cake?",
-                "I bought [[some]] apples at the market.",
-                "Is there [[any]] milk in the fridge?",
-                "We have [[no]] homework today! Great!",
-                "Can I have [[some]] more juice?",
-                "She didn't buy [[any]] souvenirs."] }
-    ]
+   "n": 3,
+   "title": "Some, Any, No",
+   "ru": "Утверждение, вопрос, отрицание",
+   "tip": [
+    "<b>some</b> — утверждения, просьбы, предложения: Would you like <b>some</b> tea?",
+    "<b>any</b> — вопросы и отрицания: Have you got <b>any</b> pets? I don't have <b>any</b>.",
+    "<b>no</b> = not any: I have <b>no</b> money."
+   ],
+   "parts": [
+    {
+     "type": "gaps",
+     "label": "",
+     "ru": "Вставьте some, any или no.",
+     "en": "some, any or no?",
+     "items": [
+      "I'd like [[some]] water, please.",
+      "Have you got [[any]] brothers?",
+      "There aren't [[any]] eggs left.",
+      "There are [[no]] eggs left.",
+      "Would you like [[some]] cake?",
+      "I bought [[some]] apples at the market.",
+      "Is there [[any]] milk in the fridge?",
+      "We have [[no]] homework today! Great!",
+      "Can I have [[some]] more juice?",
+      "She didn't buy [[any]] souvenirs."
+     ]
+    }
+   ]
   },
   {
-    n: 4, title: "Somebody, Anything…", ru: "Производные some / any / no / every",
-    tip: ["-body / -one — люди · -thing — вещи · -where — место",
-          "everybody / nobody / somebody + глагол как с <b>he / she</b>: Everybody <b>knows</b>."],
-    parts: [
-      { type: "gaps", label: "", ru: "Вставьте подходящее слово.", en: "Complete with the right word.",
-        bank: ["somebody","anybody","nobody","everybody","something","anything","nothing","everything","somewhere","anywhere","nowhere","everywhere"],
-        items: ["Is [[anybody / anyone]] at home? — No, [[nobody / no one]] is here.",
-                "I'm hungry. I want [[something]] to eat.",
-                "I can't find my keys [[anywhere]].",
-                "[[Everybody / Everyone]] in our class likes the new teacher.",
-                "Did you buy [[anything]] at the shop?",
-                "I'm bored. There is [[nothing]] to do.",
-                "Let's go [[somewhere]] warm for the holidays.",
-                "[[Somebody / Someone]] is knocking at the door.",
-                "We looked [[everywhere]], but we couldn't find the cat.",
-                "Don't worry, [[everything]] will be OK."] }
-    ]
+   "n": 4,
+   "title": "Somebody, Anything…",
+   "ru": "Производные some / any / no / every",
+   "tip": [
+    "-body / -one — люди · -thing — вещи · -where — место",
+    "everybody / nobody / somebody + глагол как с <b>he / she</b>: Everybody <b>knows</b>."
+   ],
+   "parts": [
+    {
+     "type": "gaps",
+     "label": "",
+     "ru": "Вставьте подходящее слово.",
+     "en": "Complete with the right word.",
+     "bank": [
+      "somebody",
+      "anybody",
+      "nobody",
+      "everybody",
+      "something",
+      "anything",
+      "nothing",
+      "everything",
+      "somewhere",
+      "anywhere",
+      "nowhere",
+      "everywhere"
+     ],
+     "items": [
+      "Is [[anybody / anyone]] at home? — No, [[nobody / no one]] is here.",
+      "I'm hungry. I want [[something]] to eat.",
+      "I can't find my keys [[anywhere]].",
+      "[[Everybody / Everyone]] in our class likes the new teacher.",
+      "Did you buy [[anything]] at the shop?",
+      "I'm bored. There is [[nothing]] to do.",
+      "Let's go [[somewhere]] warm for the holidays.",
+      "[[Somebody / Someone]] is knocking at the door.",
+      "We looked [[everywhere]], but we couldn't find the cat.",
+      "Don't worry, [[everything]] will be OK."
+     ]
+    }
+   ]
   },
   {
-    n: 5, title: "Only One Negative", ru: "Одно отрицание!",
-    tip: ["nobody, nothing, never, no — уже отрицание",
-          "I <b>don't</b> know <b>anything</b>. = I know <b>nothing</b>. (не I don't know nothing)"],
-    parts: [
-      { type: "full", label: "", ru: "Перепишите с другим отрицанием (not … any ↔ no).", en: "Rewrite the sentences.",
-        items: [
-          { p: "I don't know anything about it.", a: ["I know nothing about it."] },
-          { p: "There isn't anybody in the room.", a: ["There is nobody in the room.", "There is no one in the room."] },
-          { p: "We have no bread.", a: ["We don't have any bread.", "We haven't got any bread."] },
-          { p: "She didn't go anywhere.", a: ["She went nowhere."] },
-          { p: "I saw nobody.", a: ["I didn't see anybody.", "I didn't see anyone."] },
-          { p: "He has no friends here.", a: ["He doesn't have any friends here.", "He hasn't got any friends here."] }
-        ] }
-    ]
+   "n": 5,
+   "title": "Only One Negative",
+   "ru": "Одно отрицание!",
+   "tip": [
+    "nobody, nothing, never, no — уже отрицание",
+    "I <b>don't</b> know <b>anything</b>. = I know <b>nothing</b>. (не I don't know nothing)"
+   ],
+   "parts": [
+    {
+     "type": "full",
+     "label": "",
+     "ru": "Перепишите с другим отрицанием (not … any ↔ no).",
+     "en": "Rewrite the sentences.",
+     "items": [
+      {
+       "p": "I don't know anything about it.",
+       "a": [
+        "I know nothing about it."
+       ]
+      },
+      {
+       "p": "There isn't anybody in the room.",
+       "a": [
+        "There is nobody in the room.",
+        "There is no one in the room."
+       ]
+      },
+      {
+       "p": "We have no bread.",
+       "a": [
+        "We don't have any bread.",
+        "We haven't got any bread."
+       ]
+      },
+      {
+       "p": "She didn't go anywhere.",
+       "a": [
+        "She went nowhere."
+       ]
+      },
+      {
+       "p": "I saw nobody.",
+       "a": [
+        "I didn't see anybody.",
+        "I didn't see anyone."
+       ]
+      },
+      {
+       "p": "He has no friends here.",
+       "a": [
+        "He doesn't have any friends here.",
+        "He hasn't got any friends here."
+       ]
+      },
+      {
+       "p": "I didn't eat anything.",
+       "a": [
+        "I ate nothing."
+       ]
+      },
+      {
+       "p": "There is no milk in the fridge.",
+       "a": [
+        "There isn't any milk in the fridge."
+       ]
+      },
+      {
+       "p": "He didn't say anything.",
+       "a": [
+        "He said nothing."
+       ]
+      },
+      {
+       "p": "We have no time.",
+       "a": [
+        "We don't have any time.",
+        "We haven't got any time."
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
-    n: 6, title: "Too Much, Too Many, Enough", ru: "Слишком и достаточно",
-    tip: ["<b>too many</b> + исчисл.: too many people · <b>too much</b> + неисчисл.: too much noise",
-          "<b>enough</b> + сущ.: enough money · прил. + <b>enough</b>: old enough"],
-    parts: [
-      { type: "gaps", label: "", ru: "Вставьте too much, too many или enough.", en: "too much, too many or enough?",
-        items: ["There are [[too many]] cars in the city centre.",
-                "I can't sleep — there's [[too much]] noise outside.",
-                "We don't have [[enough]] chairs for everybody.",
-                "You eat [[too much]] sugar. It's bad for your teeth.",
-                "She isn't old [[enough]] to drive.",
-                "I made [[too many]] mistakes in the test.",
-                "Have you got [[enough]] money for the tickets?",
-                "He spends [[too much]] time on his phone."] }
-    ]
+   "n": 6,
+   "title": "Too Much, Too Many, Enough",
+   "ru": "Слишком и достаточно",
+   "tip": [
+    "<b>too many</b> + исчисл.: too many people · <b>too much</b> + неисчисл.: too much noise",
+    "<b>enough</b> + сущ.: enough money · прил. + <b>enough</b>: old enough"
+   ],
+   "parts": [
+    {
+     "type": "gaps",
+     "label": "",
+     "ru": "Вставьте too much, too many или enough.",
+     "en": "too much, too many or enough?",
+     "items": [
+      "There are [[too many]] cars in the city centre.",
+      "I can't sleep — there's [[too much]] noise outside.",
+      "We don't have [[enough]] chairs for everybody.",
+      "You eat [[too much]] sugar. It's bad for your teeth.",
+      "She isn't old [[enough]] to drive.",
+      "I made [[too many]] mistakes in the test.",
+      "Have you got [[enough]] money for the tickets?",
+      "He spends [[too much]] time on his phone.",
+      "This bag is too heavy. I'm not strong [[enough]] to carry it.",
+      "There were [[too many]] people on the bus."
+     ]
+    }
+   ]
   },
   {
-    n: 7, title: "Spot the Mistake", ru: "Найди и исправь ошибку",
-    tip: ["В каждом предложении <b>не больше одной</b> ошибки. Два предложения правильные."],
-    parts: [
-      { type: "errors", label: "", ru: "Нажмите на неправильное слово и впишите правильный вариант. Если ошибки нет, нажмите «Ошибки нет».", en: "Find and correct the mistake. Two sentences are correct.",
-        items: ["How *much|many* people were there?",
-                "I don't have *many|much* time.",
-                "I don't know *nothing|anything* about it.",
-                "Have you got *some|any* pets?",
-                "There *is|are* a few apples on the table.",
-                "Everybody *know|knows* him.",
-                "I have a few friends in Moscow.",
-                "Would you like *any|some* tea?",
-                "There *are|is* nobody at home.",
-                "She has too *many|much* homework.",
-                "Nobody came to the meeting.",
-                "I didn't see *nobody|anybody* there.",
-                "There are *much|many* shops in the centre.",
-                "There isn't *many|much* milk left."] }
-    ]
+   "n": 7,
+   "title": "Spot the Mistake",
+   "ru": "Найди и исправь ошибку",
+   "tip": [
+    "В каждом предложении <b>не больше одной</b> ошибки. Два предложения правильные."
+   ],
+   "parts": [
+    {
+     "type": "errors",
+     "label": "",
+     "ru": "Нажмите на неправильное слово и впишите правильный вариант. Если ошибки нет, нажмите «Ошибки нет».",
+     "en": "Find and correct the mistake. Two sentences are correct.",
+     "items": [
+      "How *much|many* people were there?",
+      "I don't have *many|much* time.",
+      "I don't know *nothing|anything* about it.",
+      "Have you got *some|any* pets?",
+      "There *is|are* a few apples on the table.",
+      "Everybody *know|knows* him.",
+      "I have a few friends in Moscow.",
+      "Would you like *any|some* tea?",
+      "There *are|is* nobody at home.",
+      "She has too *many|much* homework.",
+      "Nobody came to the meeting.",
+      "I didn't see *nobody|anybody* there.",
+      "There are *much|many* shops in the centre.",
+      "There isn't *many|much* milk left."
+     ]
+    }
+   ]
   },
   {
-    n: 8, title: "Lost in Translation", ru: "Перевод",
-    tip: ["«Много людей» → many people · «Много времени» → much / a lot of time",
-          "«Никто не знает» → Nobody <b>knows</b>. · «Я ничего не видел» → I didn't see anything."],
-    parts: [
-      { type: "translate", label: "", ru: "Переведите на английский язык.", en: "Translate into English.",
-        items: [
-          { p: "Сколько у тебя денег?", a: ["How much money do you have?", "How much money have you got?"] },
-          { p: "У меня есть несколько друзей в Лондоне.", a: ["I have a few friends in London.", "I've got a few friends in London."] },
-          { p: "Никто не знает ответа.", a: ["Nobody knows the answer.", "No one knows the answer."] },
-          { p: "Я ничего не купил.", a: ["I didn't buy anything.", "I bought nothing."] },
-          { p: "Хочешь чаю?", a: ["Would you like some tea?", "Do you want some tea?"] },
-          { p: "В комнате кто-то есть.", a: ["There is somebody in the room.", "There is someone in the room."] },
-          { p: "У нас слишком много домашнего задания.", a: ["We have too much homework.", "We've got too much homework."] },
-          { p: "Он недостаточно взрослый, чтобы водить машину.", a: ["He isn't old enough to drive (a car|).", "He is not old enough to drive (a car|)."] }
-        ] }
-    ]
+   "n": 8,
+   "title": "Lost in Translation",
+   "ru": "Перевод",
+   "tip": [
+    "«Много людей» → many people · «Много времени» → much / a lot of time",
+    "«Никто не знает» → Nobody <b>knows</b>. · «Я ничего не видел» → I didn't see anything."
+   ],
+   "parts": [
+    {
+     "type": "translate",
+     "label": "",
+     "ru": "Переведите на английский язык.",
+     "en": "Translate into English.",
+     "items": [
+      {
+       "p": "Сколько у тебя денег?",
+       "a": [
+        "How much money do you have?",
+        "How much money have you got?"
+       ]
+      },
+      {
+       "p": "У меня есть несколько друзей в Лондоне.",
+       "a": [
+        "I have a few friends in London.",
+        "I've got a few friends in London."
+       ]
+      },
+      {
+       "p": "Никто не знает ответа.",
+       "a": [
+        "Nobody knows the answer.",
+        "No one knows the answer."
+       ]
+      },
+      {
+       "p": "Я ничего не купил.",
+       "a": [
+        "I didn't buy anything.",
+        "I bought nothing."
+       ]
+      },
+      {
+       "p": "Хочешь чаю?",
+       "a": [
+        "Would you like some tea?",
+        "Do you want some tea?"
+       ]
+      },
+      {
+       "p": "В комнате кто-то есть.",
+       "a": [
+        "There is somebody in the room.",
+        "There is someone in the room."
+       ]
+      },
+      {
+       "p": "У нас слишком много домашнего задания.",
+       "a": [
+        "We have too much homework.",
+        "We've got too much homework."
+       ]
+      },
+      {
+       "p": "Он недостаточно взрослый, чтобы водить машину.",
+       "a": [
+        "He isn't old enough to drive (a car|).",
+        "He is not old enough to drive (a car|)."
+       ]
+      },
+      {
+       "p": "У меня мало свободного времени.",
+       "a": [
+        "I have (little|not much) free time.",
+        "I don't have much free time.",
+        "I haven't got much free time."
+       ]
+      },
+      {
+       "p": "В саду много цветов.",
+       "a": [
+        "There are (a lot of|many|lots of) flowers in the garden."
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
-    n: 9, title: "ОГЭ-формат: The School Fair", ru: "Текст с пропусками в формате ОГЭ",
-    tip: ["Разные формы: времена, мн. ч., степени, местоимения.",
-          "Everybody / nobody + глагол с -s (в Present Simple)."],
-    parts: [
-      { type: "oge", label: "", ru: "Преобразуйте слова справа так, чтобы они грамматически соответствовали содержанию текста.", en: "Use the words on the right to complete the text.",
-        items: [
-          { t: "Every year our school [[organises / organizes]] a charity fair.", w: "ORGANISE" },
-          { t: "Students make cakes, cookies and [[sandwiches]] to sell.", w: "SANDWICH" },
-          { t: "Last year there [[were]] so many people that we sold everything in an hour.", w: "BE" },
-          { t: "Everybody [[helps]] — even the teachers bake something.", w: "HELP" },
-          { t: "My friend Sasha and I made a lot of [[biscuits]].", w: "BISCUIT" },
-          { t: "Ours were the [[most popular]] biscuits at the fair!", w: "POPULAR" },
-          { t: "We [[raised]] a lot of money for the local animal shelter.", w: "RAISE" },
-          { t: "The people from the shelter thanked [[us]] in a letter.", w: "WE" },
-          { t: "This year we [[are going to make]] even more food.", w: "MAKE" }
-        ] }
-    ]
+   "n": 9,
+   "title": "ОГЭ-формат: The School Fair",
+   "ru": "Текст с пропусками в формате ОГЭ",
+   "tip": [
+    "Разные формы: времена, мн. ч., степени, местоимения.",
+    "Everybody / nobody + глагол с -s (в Present Simple)."
+   ],
+   "parts": [
+    {
+     "type": "oge",
+     "label": "",
+     "ru": "Преобразуйте слова справа так, чтобы они грамматически соответствовали содержанию текста.",
+     "en": "Use the words on the right to complete the text.",
+     "items": [
+      {
+       "t": "Every year our school [[organises / organizes]] a charity fair.",
+       "w": "ORGANISE"
+      },
+      {
+       "t": "Students make cakes, cookies and [[sandwiches]] to sell.",
+       "w": "SANDWICH"
+      },
+      {
+       "t": "Last year there [[were]] so many people that we sold everything in an hour.",
+       "w": "BE"
+      },
+      {
+       "t": "Everybody [[helps]] — even the teachers bake something.",
+       "w": "HELP"
+      },
+      {
+       "t": "My friend Sasha and I made a lot of [[biscuits]].",
+       "w": "BISCUIT"
+      },
+      {
+       "t": "Ours were the [[most popular]] biscuits at the fair!",
+       "w": "POPULAR"
+      },
+      {
+       "t": "We [[raised]] a lot of money for the local animal shelter.",
+       "w": "RAISE"
+      },
+      {
+       "t": "The people from the shelter thanked [[us]] in a letter.",
+       "w": "WE"
+      },
+      {
+       "t": "This year we [[are going to make]] even more food.",
+       "w": "MAKE"
+      }
+     ]
+    }
+   ]
   },
   {
-    n: 10, title: "Text: Shopping List", ru: "Текст: вставьте нужные слова",
-    tip: ["many / much / a lot of · a few / a little · some / any"],
-    parts: [
-      { type: "gaps", label: "", ru: "Мама и Дима готовятся к празднику. Выберите правильный вариант.", en: "Choose the correct option.",
-        items: ["Mum: \"How {{many|much}} guests are coming?\"",
-                "Dima: \"About twenty. We need {{a lot of|much}} food!\"",
-                "Mum: \"Have we got {{any|some}} juice?\"",
-                "Dima: \"No, there isn't {{any|some}}. I'll buy {{some|any}}.\"",
-                "Mum: \"And we need {{a few|a little}} bottles of water.\"",
-                "Dima: \"How {{much|many}} cheese should I buy?\"",
-                "Mum: \"Just {{a little|a few}}. We have {{a lot of|many}} cheese at home.\"",
-                "Dima: \"OK! Is there {{anything|something}} else?\"",
-                "Mum: \"No, {{nothing|anything}}. Thank you!\""] }
-    ]
+   "n": 10,
+   "title": "Text: Shopping List",
+   "ru": "Текст: вставьте нужные слова",
+   "tip": [
+    "many / much / a lot of · a few / a little · some / any"
+   ],
+   "parts": [
+    {
+     "type": "gaps",
+     "label": "",
+     "ru": "Мама и Дима готовятся к празднику. Выберите правильный вариант.",
+     "en": "Choose the correct option.",
+     "items": [
+      "Mum: \"How {{many|much}} guests are coming?\"",
+      "Dima: \"About twenty. We need {{a lot of|much}} food!\"",
+      "Mum: \"Have we got {{any|some}} juice?\"",
+      "Dima: \"No, there isn't {{any|some}}. I'll buy {{some|any}}.\"",
+      "Mum: \"And we need {{a few|a little}} bottles of water.\"",
+      "Dima: \"How {{much|many}} cheese should I buy?\"",
+      "Mum: \"Just {{a little|a few}}. We have {{a lot of|many}} cheese at home.\"",
+      "Mum: \"Oh, and {{a few|a little}} lemons, please.\"",
+      "Dima: \"OK! Is there {{anything|something}} else?\"",
+      "Mum: \"No, {{nothing|anything}}. Thank you!\""
+     ]
+    }
+   ]
   }
-  ]
+ ]
 };
 
 // Rules ("Правила") and marker games ("Волшебные слова") for every topic.

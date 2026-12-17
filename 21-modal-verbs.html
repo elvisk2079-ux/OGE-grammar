@@ -233,191 +233,539 @@ nav.tabs button.spec[aria-current="true"] .num{background:var(--green);color:var
 </style>
 <div class="wrap backbar" style="padding-block:14px 0"><a href="index.html" style="color:var(--deep);font-family:var(--display);font-weight:800;text-decoration:none">← Все темы</a> &nbsp;·&nbsp; <a href="pdf/21-modal-verbs.pdf" style="color:var(--deep);font-family:var(--display);font-weight:800;text-decoration:none">PDF для печати</a></div><div class="wrap" id="app"></div>
 <script>window.PS_DATA = {
-  title: "Modal Verbs",
-  subtitle: "10 страниц практики · уровень B1–B1+ · подготовка к ОГЭ",
-  pages: [
+ "title": "Modal Verbs",
+ "subtitle": "10 страниц практики · уровень B1–B1+ · подготовка к ОГЭ",
+ "pages": [
   {
-    n: 1, title: "Modal Rules", ru: "Правила для всех модальных",
-    tip: ["После модального — глагол <b>без to</b>: I can swim. (не can to swim)",
-          "Без -s: She <b>can</b> (не cans). Вопрос и отрицание — <b>без do</b>: Can you…? I can't.",
-          "Исключения: have to, be able to, need to — с to"],
-    parts: [
-      { type: "errors", label: "", ru: "Нажмите на неправильное слово и впишите правильный вариант. Если ошибки нет, нажмите «Ошибки нет».", en: "Find and correct the mistake. Two sentences are correct.",
-        items: ["She *cans|can* speak three languages.",
-                "You must *to|—* wear a helmet.",
-                "*Do|Can* you can swim?",
-                "He should *goes|go* to the doctor.",
-                "Can you *to|—* help me?",
-                "You don't have to come if you don't want to.",
-                "We *must|have* to get up early tomorrow.",
-                "May I *to|—* come in?",
-                "She *musts|must* finish her project today.",
-                "I can't find my keys.",
-                "You should *to|—* see this film.",
-                "He *can|could* ride a bike when he was four."] }
-    ]
+   "n": 1,
+   "title": "Modal Rules",
+   "ru": "Правила для всех модальных",
+   "tip": [
+    "После модального — глагол <b>без to</b>: I can swim. (не can to swim)",
+    "Без -s: She <b>can</b> (не cans). Вопрос и отрицание — <b>без do</b>: Can you…? I can't.",
+    "Исключения: have to, be able to, need to — с to"
+   ],
+   "parts": [
+    {
+     "type": "errors",
+     "label": "",
+     "ru": "Нажмите на неправильное слово и впишите правильный вариант. Если ошибки нет, нажмите «Ошибки нет».",
+     "en": "Find and correct the mistake. Two sentences are correct.",
+     "items": [
+      "She *cans|can* speak three languages.",
+      "You must *to|—* wear a helmet.",
+      "*Do|Can* you can swim?",
+      "He should *goes|go* to the doctor.",
+      "Can you *to|—* help me?",
+      "You don't have to come if you don't want to.",
+      "We *must|have* to get up early tomorrow.",
+      "May I *to|—* come in?",
+      "She *musts|must* finish her project today.",
+      "I can't find my keys.",
+      "You should *to|—* see this film.",
+      "He *can|could* ride a bike when he was four."
+     ]
+    }
+   ]
   },
   {
-    n: 2, title: "Can, Could, Be Able To", ru: "Умение и возможность",
-    tip: ["Сейчас: <b>can</b> · В прошлом: <b>could</b> · В будущем: <b>will be able to</b>",
-          "Вежливая просьба: <b>Could</b> you…?"],
-    parts: [
-      { type: "gaps", label: "", ru: "Вставьте can, can't, could, couldn't или will be able to.", en: "can, could or be able to?",
-        items: ["My little sister is only two, but she [[can]] already count to ten.",
-                "When I was five, I [[could]] swim, but I [[couldn't]] ride a bike.",
-                "After this course you [[will be able to]] speak Italian.",
-                "I'm sorry, I [[can't]] come to your party. I'm ill.",
-                "[[Could]] you open the window, please?",
-                "We [[couldn't]] go out yesterday because it was raining.",
-                "If you practise every day, you [[will be able to]] play the guitar well.",
-                "Grandpa [[can]] speak four languages. He is amazing!"] }
-    ]
+   "n": 2,
+   "title": "Can, Could, Be Able To",
+   "ru": "Умение и возможность",
+   "tip": [
+    "Сейчас: <b>can</b> · В прошлом: <b>could</b> · В будущем: <b>will be able to</b>",
+    "Вежливая просьба: <b>Could</b> you…?"
+   ],
+   "parts": [
+    {
+     "type": "gaps",
+     "label": "",
+     "ru": "Вставьте can, can't, could, couldn't или will be able to.",
+     "en": "can, could or be able to?",
+     "items": [
+      "My little sister is only two, but she [[can]] already count to ten.",
+      "When I was five, I [[could]] swim, but I [[couldn't]] ride a bike.",
+      "After this course you [[will be able to]] speak Italian.",
+      "I'm sorry, I [[can't]] come to your party. I'm ill.",
+      "[[Could]] you open the window, please?",
+      "We [[couldn't]] go out yesterday because it was raining.",
+      "If you practise every day, you [[will be able to]] play the guitar well.",
+      "Grandpa [[can]] speak four languages. He is amazing!",
+      "[[Can / Could]] you help me with this box? It's very heavy.",
+      "I lost my keys, so I [[couldn't]] open the door last night."
+     ]
+    }
+   ]
   },
   {
-    n: 3, title: "Must or Have To?", ru: "Долженствование",
-    tip: ["<b>must</b> — я сам так считаю, правило: I must study harder. You must wear a seatbelt.",
-          "<b>have to</b> — надо по обстоятельствам: I have to get up at 7 — school starts at 8.",
-          "Прошедшее: <b>had to</b> · Будущее: <b>will have to</b>"],
-    parts: [
-      { type: "gaps", label: "", ru: "Вставьте must, have to, has to, had to или will have to.", en: "must or have to?",
-        items: ["I really [[must]] call Grandma — I haven't spoken to her for ages.",
-                "My mum is a nurse. She [[has to]] work at night sometimes.",
-                "Yesterday we [[had to]] wait for the bus for forty minutes.",
-                "Passengers [[must]] show their tickets. (rule on a train)",
-                "If you miss the last bus, you [[will have to]] walk home.",
-                "We [[have to]] wear a uniform at our school.",
-                "When I was a child, I [[had to]] go to bed at nine.",
-                "I [[must]] remember to buy a present for Kate."] }
-    ]
+   "n": 3,
+   "title": "Must or Have To?",
+   "ru": "Долженствование",
+   "tip": [
+    "<b>must</b> — я сам так считаю, правило: I must study harder. You must wear a seatbelt.",
+    "<b>have to</b> — надо по обстоятельствам: I have to get up at 7 — school starts at 8.",
+    "Прошедшее: <b>had to</b> · Будущее: <b>will have to</b>"
+   ],
+   "parts": [
+    {
+     "type": "gaps",
+     "label": "",
+     "ru": "Вставьте must, have to, has to, had to или will have to.",
+     "en": "must or have to?",
+     "items": [
+      "I really [[must]] call Grandma — I haven't spoken to her for ages.",
+      "My mum is a nurse. She [[has to]] work at night sometimes.",
+      "Yesterday we [[had to]] wait for the bus for forty minutes.",
+      "Passengers [[must]] show their tickets. (rule on a train)",
+      "If you miss the last bus, you [[will have to]] walk home.",
+      "We [[have to]] wear a uniform at our school.",
+      "When I was a child, I [[had to]] go to bed at nine.",
+      "I [[must]] remember to buy a present for Kate.",
+      "Tomorrow is a holiday, but Dad [[has to / will have to]] go to work.",
+      "You [[must]] be quiet in the library. (rule)"
+     ]
+    }
+   ]
   },
   {
-    n: 4, title: "Mustn't or Don't Have To?", ru: "Нельзя или не обязательно?",
-    tip: ["<b>mustn't</b> — нельзя, запрещено: You mustn't smoke here.",
-          "<b>don't have to / needn't</b> — не обязательно: You don't have to come. (можно не приходить)"],
-    parts: [
-      { type: "gaps", label: "", ru: "Выберите mustn't или don't / doesn't have to.", en: "mustn't or don't have to?",
-        items: ["You {{mustn't|don't have to}} use your phone during the exam.",
-                "It's Saturday tomorrow. I {{don't have to|mustn't}} get up early.",
-                "You {{mustn't|don't have to}} swim here — it's dangerous.",
-                "She {{doesn't have to|mustn't}} cook tonight. We're going to a restaurant.",
-                "Students {{mustn't|don't have to}} run in the corridors.",
-                "You {{don't have to|mustn't}} pay. The museum is free today.",
-                "You {{mustn't|don't have to}} tell anyone — it's a secret!",
-                "We {{don't have to|mustn't}} wear a uniform on Fridays."] }
-    ]
+   "n": 4,
+   "title": "Mustn't or Don't Have To?",
+   "ru": "Нельзя или не обязательно?",
+   "tip": [
+    "<b>mustn't</b> — нельзя, запрещено: You mustn't smoke here.",
+    "<b>don't have to / needn't</b> — не обязательно: You don't have to come. (можно не приходить)"
+   ],
+   "parts": [
+    {
+     "type": "gaps",
+     "label": "",
+     "ru": "Выберите mustn't или don't / doesn't have to.",
+     "en": "mustn't or don't have to?",
+     "items": [
+      "You {{mustn't|don't have to}} use your phone during the exam.",
+      "It's Saturday tomorrow. I {{don't have to|mustn't}} get up early.",
+      "You {{mustn't|don't have to}} swim here — it's dangerous.",
+      "She {{doesn't have to|mustn't}} cook tonight. We're going to a restaurant.",
+      "Students {{mustn't|don't have to}} run in the corridors.",
+      "You {{don't have to|mustn't}} pay. The museum is free today.",
+      "You {{mustn't|don't have to}} tell anyone — it's a secret!",
+      "We {{don't have to|mustn't}} wear a uniform on Fridays.",
+      "You {{mustn't|don't have to}} touch the paintings in the museum.",
+      "He {{doesn't have to|mustn't}} take the bus — his dad will drive him."
+     ]
+    }
+   ]
   },
   {
-    n: 5, title: "Should — Advice", ru: "Советы: should / shouldn't",
-    tip: ["<b>should + V</b> — совет: You should see a doctor.",
-          "<b>shouldn't + V</b>: You shouldn't eat so much sugar.",
-          "Вопрос: <b>Should</b> I…? What <b>should</b> I do?"],
-    parts: [
-      { type: "full", label: "", ru: "Дайте совет с should или shouldn't и словами в скобках.", en: "Give advice.",
-        items: [
-          { p: "I have a toothache. (go to the dentist)", a: ["You should go to the dentist."] },
-          { p: "I'm always tired. (go to bed so late)", a: ["You shouldn't go to bed so late."] },
-          { p: "My English is weak. (read English books)", a: ["You should read (English books|books in English)."] },
-          { p: "I've put on weight. (eat so many sweets)", a: ["You shouldn't eat so many sweets."] },
-          { p: "I've lost my phone. (call the police)", a: ["You should (call|phone) the police."] },
-          { p: "I have a test tomorrow. (watch TV all evening)", a: ["You shouldn't watch TV all evening."] }
-        ] }
-    ]
+   "n": 5,
+   "title": "Should — Advice",
+   "ru": "Советы: should / shouldn't",
+   "tip": [
+    "<b>should + V</b> — совет: You should see a doctor.",
+    "<b>shouldn't + V</b>: You shouldn't eat so much sugar.",
+    "Вопрос: <b>Should</b> I…? What <b>should</b> I do?"
+   ],
+   "parts": [
+    {
+     "type": "full",
+     "label": "",
+     "ru": "Дайте совет с should или shouldn't и словами в скобках.",
+     "en": "Give advice.",
+     "items": [
+      {
+       "p": "I have a toothache. (go to the dentist)",
+       "a": [
+        "You should go to the dentist."
+       ]
+      },
+      {
+       "p": "I'm always tired. (go to bed so late)",
+       "a": [
+        "You shouldn't go to bed so late."
+       ]
+      },
+      {
+       "p": "My English is weak. (read English books)",
+       "a": [
+        "You should read (English books|books in English)."
+       ]
+      },
+      {
+       "p": "I've put on weight. (eat so many sweets)",
+       "a": [
+        "You shouldn't eat so many sweets."
+       ]
+      },
+      {
+       "p": "I've lost my phone. (call the police)",
+       "a": [
+        "You should (call|phone) the police."
+       ]
+      },
+      {
+       "p": "I have a test tomorrow. (watch TV all evening)",
+       "a": [
+        "You shouldn't watch TV all evening."
+       ]
+      },
+      {
+       "p": "I'm bored. (read a good book)",
+       "a": [
+        "You should read a good book."
+       ]
+      },
+      {
+       "p": "My cat is ill. (take it to the vet)",
+       "a": [
+        "You should take (it|your cat|him|her) to the vet."
+       ]
+      },
+      {
+       "p": "I'm cold. (wear a warmer coat)",
+       "a": [
+        "You should wear a warmer coat."
+       ]
+      },
+      {
+       "p": "I can't sleep at night. (drink coffee in the evening)",
+       "a": [
+        "You shouldn't drink coffee in the evening."
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
-    n: 6, title: "May, Might — Maybe", ru: "Вероятность и разрешение",
-    tip: ["<b>may / might + V</b> — возможно: It may rain. She might be at home.",
-          "<b>May I…?</b> — вежливое разрешение: May I come in?"],
-    parts: [
-      { type: "full", label: "", ru: "Перепишите с may или might (без maybe / perhaps).", en: "Rewrite with may or might.",
-        items: [
-          { p: "Perhaps it will snow tomorrow.", a: ["It (may|might) snow tomorrow."] },
-          { p: "Maybe she is at the library.", a: ["She (may|might) be at the library."] },
-          { p: "Perhaps they won't come.", a: ["They (may|might) not come."] },
-          { p: "Maybe I will go to the cinema tonight.", a: ["I (may|might) go to the cinema tonight."] },
-          { p: "Perhaps he knows the answer.", a: ["He (may|might) know the answer."] }
-        ] },
-      { type: "gaps", label: "B", ru: "Вежливые просьбы: вставьте May или Could.", en: "Polite requests.",
-        items: ["[[May / Could]] I use your phone, please?",
-                "[[Could]] you tell me the way to the station?",
-                "[[May / Could]] I leave the room, please?"] }
-    ]
+   "n": 6,
+   "title": "May, Might — Maybe",
+   "ru": "Вероятность и разрешение",
+   "tip": [
+    "<b>may / might + V</b> — возможно: It may rain. She might be at home.",
+    "<b>May I…?</b> — вежливое разрешение: May I come in?"
+   ],
+   "parts": [
+    {
+     "type": "full",
+     "label": "",
+     "ru": "Перепишите с may или might (без maybe / perhaps).",
+     "en": "Rewrite with may or might.",
+     "items": [
+      {
+       "p": "Perhaps it will snow tomorrow.",
+       "a": [
+        "It (may|might) snow tomorrow."
+       ]
+      },
+      {
+       "p": "Maybe she is at the library.",
+       "a": [
+        "She (may|might) be at the library."
+       ]
+      },
+      {
+       "p": "Perhaps they won't come.",
+       "a": [
+        "They (may|might) not come."
+       ]
+      },
+      {
+       "p": "Maybe I will go to the cinema tonight.",
+       "a": [
+        "I (may|might) go to the cinema tonight."
+       ]
+      },
+      {
+       "p": "Perhaps he knows the answer.",
+       "a": [
+        "He (may|might) know the answer."
+       ]
+      },
+      {
+       "p": "Perhaps we will visit Kazan in summer.",
+       "a": [
+        "We (may|might) visit Kazan in (the |)summer."
+       ]
+      },
+      {
+       "p": "Maybe the shop is closed.",
+       "a": [
+        "The shop (may|might) be closed."
+       ]
+      },
+      {
+       "p": "Perhaps she doesn't know about the party.",
+       "a": [
+        "She (may|might) not know about the party."
+       ]
+      },
+      {
+       "p": "Maybe Dad will buy a new car.",
+       "a": [
+        "(Dad|He) (may|might) buy a new car."
+       ]
+      },
+      {
+       "p": "Perhaps it is too late.",
+       "a": [
+        "It (may|might) be too late."
+       ]
+      }
+     ]
+    },
+    {
+     "type": "gaps",
+     "label": "B",
+     "ru": "Вежливые просьбы: вставьте May или Could.",
+     "en": "Polite requests.",
+     "items": [
+      "[[May / Could]] I use your phone, please?",
+      "[[Could]] you tell me the way to the station?",
+      "[[May / Could]] I leave the room, please?",
+      "[[May / Could]] I ask a question?",
+      "[[Could]] you speak more slowly, please?",
+      "[[May / Could]] I have some more tea, please?",
+      "[[Could]] you help me with my bag?",
+      "[[May / Could]] I sit here?",
+      "[[Could]] you pass me the salt, please?",
+      "[[May / Could]] I borrow your pen?"
+     ]
+    }
+   ]
   },
   {
-    n: 7, title: "Which Modal?", ru: "Выберите модальный глагол",
-    tip: ["умение — can · совет — should · правило — must · надо по обстоятельствам — have to",
-          "не обязательно — don't have to · вероятность — may / might"],
-    parts: [
-      { type: "gaps", label: "", ru: "Выберите правильный вариант.", en: "Choose the correct modal.",
-        items: ["You look ill. You {{should|can}} stay in bed.",
-                "Penguins {{can't|mustn't}} fly.",
-                "Take an umbrella. It {{might|must}} rain.",
-                "You {{mustn't|don't have to}} touch the paintings in the museum.",
-                "My dad {{has to|can}} wear a suit at work — it's the company rule.",
-                "I {{could|can}} read when I was four.",
-                "{{Can|Must}} you help me with this box?",
-                "You {{don't have to|mustn't}} bring food — there will be plenty.",
-                "You {{should|may}} try this cake — it's delicious!",
-                "We {{had to|must}} leave early yesterday."] }
-    ]
+   "n": 7,
+   "title": "Which Modal?",
+   "ru": "Выберите модальный глагол",
+   "tip": [
+    "умение — can · совет — should · правило — must · надо по обстоятельствам — have to",
+    "не обязательно — don't have to · вероятность — may / might"
+   ],
+   "parts": [
+    {
+     "type": "gaps",
+     "label": "",
+     "ru": "Выберите правильный вариант.",
+     "en": "Choose the correct modal.",
+     "items": [
+      "You look ill. You {{should|can}} stay in bed.",
+      "Penguins {{can't|mustn't}} fly.",
+      "Take an umbrella. It {{might|must}} rain.",
+      "You {{mustn't|don't have to}} touch the paintings in the museum.",
+      "My dad {{has to|can}} wear a suit at work — it's the company rule.",
+      "I {{could|can}} read when I was four.",
+      "{{Can|Must}} you help me with this box?",
+      "You {{don't have to|mustn't}} bring food — there will be plenty.",
+      "You {{should|may}} try this cake — it's delicious!",
+      "We {{had to|must}} leave early yesterday."
+     ]
+    }
+   ]
   },
   {
-    n: 8, title: "Lost in Translation", ru: "Перевод",
-    tip: ["«Тебе следует…» → You <b>should</b>… · «Нельзя» → <b>mustn't</b>",
-          "«Не обязательно» → <b>don't have to</b> · «Мне пришлось» → I <b>had to</b>",
-          "«Возможно, …» → <b>may / might</b>"],
-    parts: [
-      { type: "translate", label: "", ru: "Переведите на английский язык.", en: "Translate into English.",
-        items: [
-          { p: "Я умею играть на гитаре.", a: ["I can play the guitar."] },
-          { p: "Тебе следует больше спать.", a: ["You should sleep more.", "You should get more sleep."] },
-          { p: "Здесь нельзя фотографировать.", a: ["You mustn't take photos here.", "You can't take photos here.", "You mustn't take pictures here."] },
-          { p: "Тебе не обязательно приходить завтра.", a: ["You don't have to come tomorrow.", "You needn't come tomorrow.", "You don't need to come tomorrow."] },
-          { p: "Вчера мне пришлось встать в шесть.", a: ["Yesterday I had to get up at six.", "I had to get up at six yesterday.", "Yesterday I had to get up at 6.", "I had to get up at 6 yesterday."] },
-          { p: "Возможно, завтра будет снег.", a: ["It (may|might) snow tomorrow."] },
-          { p: "Можно мне войти?", a: ["May I come in?", "Can I come in?", "Could I come in?"] },
-          { p: "Через год я смогу водить машину.", a: ["In a year I will be able to drive (a car|).", "I will be able to drive (a car|) in a year."] }
-        ] }
-    ]
+   "n": 8,
+   "title": "Lost in Translation",
+   "ru": "Перевод",
+   "tip": [
+    "«Тебе следует…» → You <b>should</b>… · «Нельзя» → <b>mustn't</b>",
+    "«Не обязательно» → <b>don't have to</b> · «Мне пришлось» → I <b>had to</b>",
+    "«Возможно, …» → <b>may / might</b>"
+   ],
+   "parts": [
+    {
+     "type": "translate",
+     "label": "",
+     "ru": "Переведите на английский язык.",
+     "en": "Translate into English.",
+     "items": [
+      {
+       "p": "Я умею играть на гитаре.",
+       "a": [
+        "I can play the guitar."
+       ]
+      },
+      {
+       "p": "Тебе следует больше спать.",
+       "a": [
+        "You should sleep more.",
+        "You should get more sleep."
+       ]
+      },
+      {
+       "p": "Здесь нельзя фотографировать.",
+       "a": [
+        "You mustn't take photos here.",
+        "You can't take photos here.",
+        "You mustn't take pictures here."
+       ]
+      },
+      {
+       "p": "Тебе не обязательно приходить завтра.",
+       "a": [
+        "You don't have to come tomorrow.",
+        "You needn't come tomorrow.",
+        "You don't need to come tomorrow."
+       ]
+      },
+      {
+       "p": "Вчера мне пришлось встать в шесть.",
+       "a": [
+        "Yesterday I had to get up at six.",
+        "I had to get up at six yesterday.",
+        "Yesterday I had to get up at 6.",
+        "I had to get up at 6 yesterday."
+       ]
+      },
+      {
+       "p": "Возможно, завтра будет снег.",
+       "a": [
+        "It (may|might) snow tomorrow."
+       ]
+      },
+      {
+       "p": "Можно мне войти?",
+       "a": [
+        "May I come in?",
+        "Can I come in?",
+        "Could I come in?"
+       ]
+      },
+      {
+       "p": "Через год я смогу водить машину.",
+       "a": [
+        "In a year I will be able to drive (a car|).",
+        "I will be able to drive (a car|) in a year."
+       ]
+      },
+      {
+       "p": "Тебе не следует есть так много сладкого.",
+       "a": [
+        "You shouldn't eat so (many sweets|much sugar|much sweet food|much sweet stuff)."
+       ]
+      },
+      {
+       "p": "Вчера я не смог прийти.",
+       "a": [
+        "I couldn't come yesterday.",
+        "Yesterday I couldn't come.",
+        "I wasn't able to come yesterday."
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
-    n: 9, title: "ОГЭ-формат: Rules of the Camp", ru: "Текст с пропусками в формате ОГЭ",
-    tip: ["Модальные + разные формы глаголов.",
-          "Местоимения: THEY → their; сравнение: STRICT → stricter."],
-    parts: [
-      { type: "oge", label: "", ru: "Преобразуйте слова справа так, чтобы они грамматически соответствовали содержанию текста.", en: "Use the words on the right to complete the text.",
-        items: [
-          { t: "Last summer I [[went]] to a sports camp in the mountains.", w: "GO" },
-          { t: "The rules there were [[stricter]] than at school.", w: "STRICT" },
-          { t: "We had to [[get]] up at seven every morning.", w: "GET" },
-          { t: "Campers couldn't use [[their]] phones during the day.", w: "THEY" },
-          { t: "We were only able to [[call]] our parents in the evening.", w: "CALL" },
-          { t: "At first, many [[children]] complained.", w: "CHILD" },
-          { t: "But soon everybody [[understood]] why the rules were important.", w: "UNDERSTAND" },
-          { t: "Now I can [[swim]] much better and climb rocks.", w: "SWIM" },
-          { t: "Next year I [[will be able]] to go to the camp as a junior leader!", w: "CAN" }
-        ] }
-    ]
+   "n": 9,
+   "title": "ОГЭ-формат: Rules of the Camp",
+   "ru": "Текст с пропусками в формате ОГЭ",
+   "tip": [
+    "Модальные + разные формы глаголов.",
+    "Местоимения: THEY → their; сравнение: STRICT → stricter."
+   ],
+   "parts": [
+    {
+     "type": "oge",
+     "label": "",
+     "ru": "Преобразуйте слова справа так, чтобы они грамматически соответствовали содержанию текста.",
+     "en": "Use the words on the right to complete the text.",
+     "items": [
+      {
+       "t": "Last summer I [[went]] to a sports camp in the mountains.",
+       "w": "GO"
+      },
+      {
+       "t": "The rules there were [[stricter]] than at school.",
+       "w": "STRICT"
+      },
+      {
+       "t": "We had to [[get]] up at seven every morning.",
+       "w": "GET"
+      },
+      {
+       "t": "Campers couldn't use [[their]] phones during the day.",
+       "w": "THEY"
+      },
+      {
+       "t": "We were only able to [[call]] our parents in the evening.",
+       "w": "CALL"
+      },
+      {
+       "t": "At first, many [[children]] complained.",
+       "w": "CHILD"
+      },
+      {
+       "t": "But soon everybody [[understood]] why the rules were important.",
+       "w": "UNDERSTAND"
+      },
+      {
+       "t": "Now I can [[swim]] much better and climb rocks.",
+       "w": "SWIM"
+      },
+      {
+       "t": "Next year I [[will be able]] to go to the camp as a junior leader!",
+       "w": "CAN"
+      }
+     ]
+    }
+   ]
   },
   {
-    n: 10, title: "ОГЭ-формат: Learning to Drive", ru: "Текст с пропусками в формате ОГЭ",
-    tip: ["can → could (прошлое) → will be able to (будущее); must → had to.",
-          "Порядковые: THREE → third."],
-    parts: [
-      { type: "oge", label: "", ru: "Преобразуйте слова справа так, чтобы они грамматически соответствовали содержанию текста.", en: "Use the words on the right to complete the text.",
-        items: [
-          { t: "My brother Artyom is eighteen. Last year he [[decided]] to learn to drive.", w: "DECIDE" },
-          { t: "After a month he [[could]] drive around the town on his own.", w: "CAN" },
-          { t: "He [[had]] to take forty lessons before the test.", w: "HAVE" },
-          { t: "His instructor was very patient and always [[gave]] him good advice.", w: "GIVE" },
-          { t: "\"You should [[look]] in the mirror more often,\" she said.", w: "LOOK" },
-          { t: "Artyom failed the test twice, but on the [[third]] try he passed.", w: "THREE" },
-          { t: "Now he can drive [[himself]] to university.", w: "HE" },
-          { t: "Dad says Artyom is a [[better]] driver than he is!", w: "GOOD" },
-          { t: "Next month he [[will be able]] to drive us to the sea.", w: "CAN" }
-        ] }
-    ]
+   "n": 10,
+   "title": "ОГЭ-формат: Learning to Drive",
+   "ru": "Текст с пропусками в формате ОГЭ",
+   "tip": [
+    "can → could (прошлое) → will be able to (будущее); must → had to.",
+    "Порядковые: THREE → third."
+   ],
+   "parts": [
+    {
+     "type": "oge",
+     "label": "",
+     "ru": "Преобразуйте слова справа так, чтобы они грамматически соответствовали содержанию текста.",
+     "en": "Use the words on the right to complete the text.",
+     "items": [
+      {
+       "t": "My brother Artyom is eighteen. Last year he [[decided]] to learn to drive.",
+       "w": "DECIDE"
+      },
+      {
+       "t": "After a month he [[could]] drive around the town on his own.",
+       "w": "CAN"
+      },
+      {
+       "t": "He [[had]] to take forty lessons before the test.",
+       "w": "HAVE"
+      },
+      {
+       "t": "His instructor was very patient and always [[gave]] him good advice.",
+       "w": "GIVE"
+      },
+      {
+       "t": "\"You should [[look]] in the mirror more often,\" she said.",
+       "w": "LOOK"
+      },
+      {
+       "t": "Artyom failed the test twice, but on the [[third]] try he passed.",
+       "w": "THREE"
+      },
+      {
+       "t": "Now he can drive [[himself]] to university.",
+       "w": "HE"
+      },
+      {
+       "t": "Dad says Artyom is a [[better]] driver than he is!",
+       "w": "GOOD"
+      },
+      {
+       "t": "Next month he [[will be able]] to drive us to the sea.",
+       "w": "CAN"
+      }
+     ]
+    }
+   ]
   }
-  ]
+ ]
 };
 
 // Rules ("Правила") and marker games ("Волшебные слова") for every topic.

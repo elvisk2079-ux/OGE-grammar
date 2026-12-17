@@ -233,193 +233,697 @@ nav.tabs button.spec[aria-current="true"] .num{background:var(--green);color:var
 </style>
 <div class="wrap backbar" style="padding-block:14px 0"><a href="index.html" style="color:var(--deep);font-family:var(--display);font-weight:800;text-decoration:none">← Все темы</a> &nbsp;·&nbsp; <a href="pdf/29-questions.pdf" style="color:var(--deep);font-family:var(--display);font-weight:800;text-decoration:none">PDF для печати</a></div><div class="wrap" id="app"></div>
 <script>window.PS_DATA = {
-  title: "Questions",
-  subtitle: "10 страниц практики · уровень B1–B1+ · подготовка к ОГЭ",
-  pages: [
+ "title": "Questions",
+ "subtitle": "10 страниц практики · уровень B1–B1+ · подготовка к ОГЭ",
+ "pages": [
   {
-    n: 1, title: "Yes / No Questions", ru: "Общие вопросы",
-    tip: ["<b>Вспомогательный глагол + подлежащее + глагол?</b>",
-          "Do / Does / Did · Am / Is / Are / Was / Were · Have / Has · Can / Will / Should"],
-    parts: [
-      { type: "full", label: "", ru: "Задайте общий вопрос.", en: "Make Yes/No questions.",
-        items: [
-          { p: "She likes chocolate.", a: ["Does she like chocolate?"] },
-          { p: "They are from Spain.", a: ["Are they from Spain?"] },
-          { p: "He went to the cinema yesterday.", a: ["Did he go to the cinema yesterday?"] },
-          { p: "You can play the piano.", a: ["Can you play the piano?"] },
-          { p: "Kate has finished her homework.", a: ["Has Kate finished her homework?"] },
-          { p: "It was raining in the morning.", a: ["Was it raining in the morning?"] },
-          { p: "They will come tomorrow.", a: ["Will they come tomorrow?"] },
-          { p: "Your parents work at weekends.", a: ["Do your parents work at weekends?"] }
-        ] }
-    ]
+   "n": 1,
+   "title": "Yes / No Questions",
+   "ru": "Общие вопросы",
+   "tip": [
+    "<b>Вспомогательный глагол + подлежащее + глагол?</b>",
+    "Do / Does / Did · Am / Is / Are / Was / Were · Have / Has · Can / Will / Should"
+   ],
+   "parts": [
+    {
+     "type": "full",
+     "label": "",
+     "ru": "Задайте общий вопрос.",
+     "en": "Make Yes/No questions.",
+     "items": [
+      {
+       "p": "She likes chocolate.",
+       "a": [
+        "Does she like chocolate?"
+       ]
+      },
+      {
+       "p": "They are from Spain.",
+       "a": [
+        "Are they from Spain?"
+       ]
+      },
+      {
+       "p": "He went to the cinema yesterday.",
+       "a": [
+        "Did he go to the cinema yesterday?"
+       ]
+      },
+      {
+       "p": "You can play the piano.",
+       "a": [
+        "Can you play the piano?"
+       ]
+      },
+      {
+       "p": "Kate has finished her homework.",
+       "a": [
+        "Has Kate finished her homework?"
+       ]
+      },
+      {
+       "p": "It was raining in the morning.",
+       "a": [
+        "Was it raining in the morning?"
+       ]
+      },
+      {
+       "p": "They will come tomorrow.",
+       "a": [
+        "Will they come tomorrow?"
+       ]
+      },
+      {
+       "p": "Your parents work at weekends.",
+       "a": [
+        "Do your parents work at weekends?"
+       ]
+      },
+      {
+       "p": "He should see a doctor.",
+       "a": [
+        "Should he see a doctor?"
+       ]
+      },
+      {
+       "p": "Anna was at home last night.",
+       "a": [
+        "Was Anna at home last night?"
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
-    n: 2, title: "Question Words", ru: "Вопросительные слова",
-    tip: ["what — что · who — кто · whose — чей · which — который · where — где · when — когда · why — почему · how — как",
-          "how much / how many — сколько · how long — как долго · how often — как часто · how old — сколько лет"],
-    parts: [
-      { type: "gaps", label: "", ru: "Вставьте вопросительное слово.", en: "Complete with a question word.",
-        items: ["[[Where]] do you live? — In Novgorod.",
-                "[[Whose]] bag is this? — It's Kate's.",
-                "[[How often]] do you go swimming? — Twice a week.",
-                "[[Why]] are you crying? — Because I'm sad.",
-                "[[How long]] have you lived here? — For three years.",
-                "[[Which]] colour do you prefer, red or blue? — Red.",
-                "[[How many]] brothers have you got? — Two.",
-                "[[When]] is your birthday? — In May.",
-                "[[How much]] does it cost? — £20.",
-                "[[How old]] is your grandma? — Seventy-two."] }
-    ]
+   "n": 2,
+   "title": "Question Words",
+   "ru": "Вопросительные слова",
+   "tip": [
+    "what — что · who — кто · whose — чей · which — который · where — где · when — когда · why — почему · how — как",
+    "how much / how many — сколько · how long — как долго · how often — как часто · how old — сколько лет"
+   ],
+   "parts": [
+    {
+     "type": "gaps",
+     "label": "",
+     "ru": "Вставьте вопросительное слово.",
+     "en": "Complete with a question word.",
+     "items": [
+      "[[Where]] do you live? — In Novgorod.",
+      "[[Whose]] bag is this? — It's Kate's.",
+      "[[How often]] do you go swimming? — Twice a week.",
+      "[[Why]] are you crying? — Because I'm sad.",
+      "[[How long]] have you lived here? — For three years.",
+      "[[Which]] colour do you prefer, red or blue? — Red.",
+      "[[How many]] brothers have you got? — Two.",
+      "[[When]] is your birthday? — In May.",
+      "[[How much]] does it cost? — £20.",
+      "[[How old]] is your grandma? — Seventy-two."
+     ]
+    }
+   ]
   },
   {
-    n: 3, title: "Wh-Questions", ru: "Специальные вопросы",
-    tip: ["<b>Вопросительное слово + вспомогательный + подлежащее + глагол?</b>",
-          "Where <b>do</b> you live? What <b>is</b> she reading? When <b>did</b> they arrive?"],
-    parts: [
-      { type: "full", label: "", ru: "Задайте вопрос к подчёркнутым словам.", en: "Ask about the underlined words.",
-        items: [
-          { p: "She works <u>in a bank</u>.", a: ["Where does she work?"] },
-          { p: "They arrived <u>at 6 o'clock</u>.", a: ["What time did they arrive?", "When did they arrive?"] },
-          { p: "I'm reading <u>a detective story</u>.", a: ["What are you reading?"] },
-          { p: "He has lived here <u>for ten years</u>.", a: ["How long has he lived here?"] },
-          { p: "We go to the gym <u>three times a week</u>.", a: ["How often do you go to the gym?"] },
-          { p: "She was late <u>because of the traffic</u>.", a: ["Why was she late?"] },
-          { p: "This is <u>Tom's</u> phone.", a: ["Whose phone is this?"] },
-          { p: "The tickets cost <u>£30</u>.", a: ["How much do the tickets cost?", "How much are the tickets?"] }
-        ] }
-    ]
+   "n": 3,
+   "title": "Wh-Questions",
+   "ru": "Специальные вопросы",
+   "tip": [
+    "<b>Вопросительное слово + вспомогательный + подлежащее + глагол?</b>",
+    "Where <b>do</b> you live? What <b>is</b> she reading? When <b>did</b> they arrive?"
+   ],
+   "parts": [
+    {
+     "type": "full",
+     "label": "",
+     "ru": "Задайте вопрос к подчёркнутым словам.",
+     "en": "Ask about the underlined words.",
+     "items": [
+      {
+       "p": "She works <u>in a bank</u>.",
+       "a": [
+        "Where does she work?"
+       ]
+      },
+      {
+       "p": "They arrived <u>at 6 o'clock</u>.",
+       "a": [
+        "What time did they arrive?",
+        "When did they arrive?"
+       ]
+      },
+      {
+       "p": "I'm reading <u>a detective story</u>.",
+       "a": [
+        "What are you reading?"
+       ]
+      },
+      {
+       "p": "He has lived here <u>for ten years</u>.",
+       "a": [
+        "How long has he lived here?"
+       ]
+      },
+      {
+       "p": "We go to the gym <u>three times a week</u>.",
+       "a": [
+        "How often do you go to the gym?"
+       ]
+      },
+      {
+       "p": "She was late <u>because of the traffic</u>.",
+       "a": [
+        "Why was she late?"
+       ]
+      },
+      {
+       "p": "This is <u>Tom's</u> phone.",
+       "a": [
+        "Whose phone is this?"
+       ]
+      },
+      {
+       "p": "The tickets cost <u>£30</u>.",
+       "a": [
+        "How much do the tickets cost?",
+        "How much are the tickets?"
+       ]
+      },
+      {
+       "p": "They are going to visit <u>their grandparents</u>.",
+       "a": [
+        "Who are they going to visit?",
+        "Whom are they going to visit?"
+       ]
+      },
+      {
+       "p": "I go to school <u>by bus</u>.",
+       "a": [
+        "How do you go to school?",
+        "How do you get to school?"
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
-    n: 4, title: "Subject Questions", ru: "Вопрос к подлежащему",
-    tip: ["Вопрос к подлежащему (Кто? Что?) — <b>без do / does / did</b>: <b>Who lives</b> here?",
-          "Who called you? (кто звонил) · Who <b>did</b> you call? (кому ты звонил)"],
-    parts: [
-      { type: "full", label: "", ru: "Задайте вопрос к подчёркнутым словам. Внимание: к подлежащему — без did / does!", en: "Ask about the underlined words.",
-        items: [
-          { p: "<u>Tom</u> broke the window.", a: ["Who broke the window?"] },
-          { p: "Tom broke <u>the window</u>.", a: ["What did Tom break?"] },
-          { p: "<u>My sister</u> loves pizza.", a: ["Who loves pizza?"] },
-          { p: "My sister loves <u>pizza</u>.", a: ["What does your sister love?"] },
-          { p: "<u>Something strange</u> happened yesterday.", a: ["What happened yesterday?"] },
-          { p: "Kate called <u>her grandma</u>.", a: ["Who did Kate call?"] },
-          { p: "<u>Kate</u> called her grandma.", a: ["Who called her grandma?"] },
-          { p: "<u>Twenty students</u> came to the meeting.", a: ["How many students came to the meeting?"] }
-        ] }
-    ]
+   "n": 4,
+   "title": "Subject Questions",
+   "ru": "Вопрос к подлежащему",
+   "tip": [
+    "Вопрос к подлежащему (Кто? Что?) — <b>без do / does / did</b>: <b>Who lives</b> here?",
+    "Who called you? (кто звонил) · Who <b>did</b> you call? (кому ты звонил)"
+   ],
+   "parts": [
+    {
+     "type": "full",
+     "label": "",
+     "ru": "Задайте вопрос к подчёркнутым словам. Внимание: к подлежащему — без did / does!",
+     "en": "Ask about the underlined words.",
+     "items": [
+      {
+       "p": "<u>Tom</u> broke the window.",
+       "a": [
+        "Who broke the window?"
+       ]
+      },
+      {
+       "p": "Tom broke <u>the window</u>.",
+       "a": [
+        "What did Tom break?"
+       ]
+      },
+      {
+       "p": "<u>My sister</u> loves pizza.",
+       "a": [
+        "Who loves pizza?"
+       ]
+      },
+      {
+       "p": "My sister loves <u>pizza</u>.",
+       "a": [
+        "What does your sister love?"
+       ]
+      },
+      {
+       "p": "<u>Something strange</u> happened yesterday.",
+       "a": [
+        "What happened yesterday?"
+       ]
+      },
+      {
+       "p": "Kate called <u>her grandma</u>.",
+       "a": [
+        "Who did Kate call?"
+       ]
+      },
+      {
+       "p": "<u>Kate</u> called her grandma.",
+       "a": [
+        "Who called her grandma?"
+       ]
+      },
+      {
+       "p": "<u>Twenty students</u> came to the meeting.",
+       "a": [
+        "How many students came to the meeting?"
+       ]
+      },
+      {
+       "p": "<u>The dog</u> ate my sandwich.",
+       "a": [
+        "(What|Who) ate (your|my) sandwich?"
+       ]
+      },
+      {
+       "p": "My brother is reading <u>a comic</u>.",
+       "a": [
+        "What is your brother reading?"
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
-    n: 5, title: "Alternative Questions", ru: "Альтернативные вопросы (or)",
-    tip: ["Общий вопрос + <b>or</b>: Do you prefer tea <b>or</b> coffee?",
-          "Is she a teacher <b>or</b> a doctor?"],
-    parts: [
-      { type: "full", label: "", ru: "Составьте альтернативный вопрос.", en: "Make alternative questions.",
-        items: [
-          { p: "you / like / cats / dogs", a: ["Do you like cats or dogs?"] },
-          { p: "she / be / Russian / Ukrainian", a: ["Is she Russian or Ukrainian?"] },
-          { p: "they / go / by bus / by train (yesterday)", a: ["Did they go by bus or by train yesterday?", "Did they go by bus or by train?"] },
-          { p: "your brother / play / football / hockey", a: ["Does your brother play football or hockey?"] },
-          { p: "you / want / tea / juice", a: ["Do you want tea or juice?"] }
-        ] }
-    ]
+   "n": 5,
+   "title": "Alternative Questions",
+   "ru": "Альтернативные вопросы (or)",
+   "tip": [
+    "Общий вопрос + <b>or</b>: Do you prefer tea <b>or</b> coffee?",
+    "Is she a teacher <b>or</b> a doctor?"
+   ],
+   "parts": [
+    {
+     "type": "full",
+     "label": "",
+     "ru": "Составьте альтернативный вопрос.",
+     "en": "Make alternative questions.",
+     "items": [
+      {
+       "p": "you / like / cats / dogs",
+       "a": [
+        "Do you like cats or dogs?"
+       ]
+      },
+      {
+       "p": "she / be / Russian / Ukrainian",
+       "a": [
+        "Is she Russian or Ukrainian?"
+       ]
+      },
+      {
+       "p": "they / go / by bus / by train (yesterday)",
+       "a": [
+        "Did they go by bus or by train yesterday?",
+        "Did they go by bus or by train?"
+       ]
+      },
+      {
+       "p": "your brother / play / football / hockey",
+       "a": [
+        "Does your brother play football or hockey?"
+       ]
+      },
+      {
+       "p": "you / want / tea / juice",
+       "a": [
+        "Do you want tea or juice?"
+       ]
+      },
+      {
+       "p": "he / be / at school / at home (now)",
+       "a": [
+        "Is he at school or at home(| now)?"
+       ]
+      },
+      {
+       "p": "you / go / to the sea / to the mountains (last summer)",
+       "a": [
+        "Did you go to the sea or to the mountains(| last summer)?"
+       ]
+      },
+      {
+       "p": "she / can / swim / dance",
+       "a": [
+        "Can she swim or dance?"
+       ]
+      },
+      {
+       "p": "they / live / in a flat / in a house",
+       "a": [
+        "Do they live in a flat or in a house?"
+       ]
+      },
+      {
+       "p": "you / prefer / summer / winter",
+       "a": [
+        "Do you prefer summer or winter?"
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
-    n: 6, title: "Tag Questions", ru: "Разделительные вопросы",
-    tip: ["Утверждение → <b>отрицательный</b> хвостик: You like pizza, <b>don't you</b>?",
-          "Отрицание → <b>положительный</b> хвостик: He can't swim, <b>can he</b>?",
-          "I'm → <b>aren't I</b> · Let's → <b>shall we</b> · повелительное → <b>will you</b>"],
-    parts: [
-      { type: "gaps", label: "", ru: "Добавьте хвостик.", en: "Add the question tag.",
-        items: ["You like football, [[don't you]]?",
-                "She is your sister, [[isn't she]]?",
-                "They went home, [[didn't they]]?",
-                "He can't swim, [[can he]]?",
-                "You haven't seen my keys, [[have you]]?",
-                "It will rain tomorrow, [[won't it]]?",
-                "Kate doesn't eat meat, [[does she]]?",
-                "I'm late, [[aren't I]]?",
-                "Let's go to the cinema, [[shall we]]?",
-                "We were right, [[weren't we]]?"] }
-    ]
+   "n": 6,
+   "title": "Tag Questions",
+   "ru": "Разделительные вопросы",
+   "tip": [
+    "Утверждение → <b>отрицательный</b> хвостик: You like pizza, <b>don't you</b>?",
+    "Отрицание → <b>положительный</b> хвостик: He can't swim, <b>can he</b>?",
+    "I'm → <b>aren't I</b> · Let's → <b>shall we</b> · повелительное → <b>will you</b>"
+   ],
+   "parts": [
+    {
+     "type": "gaps",
+     "label": "",
+     "ru": "Добавьте хвостик.",
+     "en": "Add the question tag.",
+     "items": [
+      "You like football, [[don't you]]?",
+      "She is your sister, [[isn't she]]?",
+      "They went home, [[didn't they]]?",
+      "He can't swim, [[can he]]?",
+      "You haven't seen my keys, [[have you]]?",
+      "It will rain tomorrow, [[won't it]]?",
+      "Kate doesn't eat meat, [[does she]]?",
+      "I'm late, [[aren't I]]?",
+      "Let's go to the cinema, [[shall we]]?",
+      "We were right, [[weren't we]]?"
+     ]
+    }
+   ]
   },
   {
-    n: 7, title: "Prepositions & Indirect Questions", ru: "Предлог в конце · косвенный вопрос",
-    tip: ["Предлог в конце: Where are you <b>from</b>? Who are you talking <b>to</b>?",
-          "Косвенный вопрос — <b>прямой порядок</b>: Can you tell me where the station <b>is</b>? (не where is)"],
-    parts: [
-      { type: "full", label: "", ru: "Сделайте вопросы вежливыми. Начните со слов в скобках.", en: "Make indirect questions.",
-        items: [
-          { p: "Where is the station? (Can you tell me…)", a: ["Can you tell me where the station is?"] },
-          { p: "What time is it? (Do you know…)", a: ["Do you know what time it is?"] },
-          { p: "When does the film start? (Could you tell me…)", a: ["Could you tell me when the film starts?"] },
-          { p: "Where did he go? (Do you know…)", a: ["Do you know where he went?"] },
-          { p: "Is the museum open today? (Do you know…)", a: ["Do you know (if|whether) the museum is open today?"] }
-        ] },
-      { type: "gaps", label: "B", ru: "Вставьте предлог.", en: "Add the preposition.",
-        items: ["Where are you [[from]]?",
-                "What are you looking [[at]]?",
-                "Who are you waiting [[for]]?",
-                "What is this book [[about]]?"] }
-    ]
+   "n": 7,
+   "title": "Prepositions & Indirect Questions",
+   "ru": "Предлог в конце · косвенный вопрос",
+   "tip": [
+    "Предлог в конце: Where are you <b>from</b>? Who are you talking <b>to</b>?",
+    "Косвенный вопрос — <b>прямой порядок</b>: Can you tell me where the station <b>is</b>? (не where is)"
+   ],
+   "parts": [
+    {
+     "type": "full",
+     "label": "",
+     "ru": "Сделайте вопросы вежливыми. Начните со слов в скобках.",
+     "en": "Make indirect questions.",
+     "items": [
+      {
+       "p": "Where is the station? (Can you tell me…)",
+       "a": [
+        "Can you tell me where the station is?"
+       ]
+      },
+      {
+       "p": "What time is it? (Do you know…)",
+       "a": [
+        "Do you know what time it is?"
+       ]
+      },
+      {
+       "p": "When does the film start? (Could you tell me…)",
+       "a": [
+        "Could you tell me when the film starts?"
+       ]
+      },
+      {
+       "p": "Where did he go? (Do you know…)",
+       "a": [
+        "Do you know where he went?"
+       ]
+      },
+      {
+       "p": "Is the museum open today? (Do you know…)",
+       "a": [
+        "Do you know (if|whether) the museum is open today?"
+       ]
+      },
+      {
+       "p": "How much does this bag cost? (Could you tell me…)",
+       "a": [
+        "Could you tell me how much this bag costs?"
+       ]
+      },
+      {
+       "p": "Where does she live? (Do you know…)",
+       "a": [
+        "Do you know where she lives?"
+       ]
+      },
+      {
+       "p": "Did they win the match? (Do you know…)",
+       "a": [
+        "Do you know (if|whether) they won the match?"
+       ]
+      },
+      {
+       "p": "What is his name? (Can you tell me…)",
+       "a": [
+        "Can you tell me what his name is?"
+       ]
+      },
+      {
+       "p": "When will the train arrive? (Could you tell me…)",
+       "a": [
+        "Could you tell me when the train will arrive?",
+        "Could you tell me when the train arrives?"
+       ]
+      }
+     ]
+    },
+    {
+     "type": "gaps",
+     "label": "B",
+     "ru": "Вставьте предлог.",
+     "en": "Add the preposition.",
+     "items": [
+      "Where are you [[from]]?",
+      "What are you looking [[at]]?",
+      "Who are you waiting [[for]]?",
+      "What is this book [[about]]?",
+      "Who are you talking [[to]]?",
+      "What are you thinking [[about / of]]?",
+      "Who did you go to the party [[with]]?",
+      "What are you afraid [[of]]?",
+      "Who is this present [[for]]?",
+      "What are you listening [[to]]?"
+     ]
+    }
+   ]
   },
   {
-    n: 8, title: "Spot the Mistake", ru: "Найди и исправь ошибку",
-    tip: ["В каждом предложении <b>не больше одной</b> ошибки. Два предложения правильные."],
-    parts: [
-      { type: "errors", label: "", ru: "Нажмите на неправильное слово и впишите правильный вариант. Если ошибки нет, нажмите «Ошибки нет».", en: "Find and correct the mistake. Two sentences are correct.",
-        items: ["Where *does|do* you live?",
-                "What *did|—* happened yesterday?",
-                "*Does|Do* your parents work?",
-                "Why *is|are* you crying?",
-                "Who *did|—* broke the window?",
-                "How *much|many* people came?",
-                "Did you *saw|see* the match?",
-                "You like pizza, *do|don't* you?",
-                "Can you tell me where the station is?",
-                "*Is|Does* she like music?",
-                "How long have you lived here?",
-                "Whose bag *are|is* this?",
-                "She can swim, *can|can't* she?",
-                "What *does|do* you want?"] }
-    ]
+   "n": 8,
+   "title": "Spot the Mistake",
+   "ru": "Найди и исправь ошибку",
+   "tip": [
+    "В каждом предложении <b>не больше одной</b> ошибки. Два предложения правильные."
+   ],
+   "parts": [
+    {
+     "type": "errors",
+     "label": "",
+     "ru": "Нажмите на неправильное слово и впишите правильный вариант. Если ошибки нет, нажмите «Ошибки нет».",
+     "en": "Find and correct the mistake. Two sentences are correct.",
+     "items": [
+      "Where *does|do* you live?",
+      "What *did|—* happened yesterday?",
+      "*Does|Do* your parents work?",
+      "Why *is|are* you crying?",
+      "Who *did|—* broke the window?",
+      "How *much|many* people came?",
+      "Did you *saw|see* the match?",
+      "You like pizza, *do|don't* you?",
+      "Can you tell me where the station is?",
+      "*Is|Does* she like music?",
+      "How long have you lived here?",
+      "Whose bag *are|is* this?",
+      "She can swim, *can|can't* she?",
+      "What *does|do* you want?"
+     ]
+    }
+   ]
   },
   {
-    n: 9, title: "Lost in Translation", ru: "Перевод",
-    tip: ["«Кто это сделал?» → Who <b>did</b> it? (did — смысловой глагол «сделал»)",
-          "«Что ты сделал?» → What <b>did</b> you <b>do</b>?",
-          "«Не так ли?» → хвостик"],
-    parts: [
-      { type: "translate", label: "", ru: "Переведите на английский язык.", en: "Translate into English.",
-        items: [
-          { p: "Где ты живёшь?", a: ["Where do you live?"] },
-          { p: "Кто живёт в этом доме?", a: ["Who lives in this house?"] },
-          { p: "Что случилось?", a: ["What happened?", "What has happened?"] },
-          { p: "Чья это куртка?", a: ["Whose jacket is this?", "Whose jacket is it?", "Whose is this jacket?"] },
-          { p: "Как часто ты ходишь в бассейн?", a: ["How often do you go to the (swimming |)pool?", "How often do you go swimming?"] },
-          { p: "Ты любишь чай или кофе?", a: ["Do you like tea or coffee?", "Do you prefer tea or coffee?"] },
-          { p: "Ты из Москвы, не так ли?", a: ["You are from Moscow, aren't you?", "You're from Moscow, aren't you?"] },
-          { p: "Вы не знаете, где здесь аптека?", a: ["Do you know where the (chemist's|pharmacy|chemist) is?", "Do you know where the (chemist's|pharmacy|chemist) is here?", "Do you know where (a|the) (chemist's|pharmacy) is?"] }
-        ] }
-    ]
+   "n": 9,
+   "title": "Lost in Translation",
+   "ru": "Перевод",
+   "tip": [
+    "«Кто это сделал?» → Who <b>did</b> it? (did — смысловой глагол «сделал»)",
+    "«Что ты сделал?» → What <b>did</b> you <b>do</b>?",
+    "«Не так ли?» → хвостик"
+   ],
+   "parts": [
+    {
+     "type": "translate",
+     "label": "",
+     "ru": "Переведите на английский язык.",
+     "en": "Translate into English.",
+     "items": [
+      {
+       "p": "Где ты живёшь?",
+       "a": [
+        "Where do you live?"
+       ]
+      },
+      {
+       "p": "Кто живёт в этом доме?",
+       "a": [
+        "Who lives in this house?"
+       ]
+      },
+      {
+       "p": "Что случилось?",
+       "a": [
+        "What happened?",
+        "What has happened?"
+       ]
+      },
+      {
+       "p": "Чья это куртка?",
+       "a": [
+        "Whose jacket is this?",
+        "Whose jacket is it?",
+        "Whose is this jacket?"
+       ]
+      },
+      {
+       "p": "Как часто ты ходишь в бассейн?",
+       "a": [
+        "How often do you go to the (swimming |)pool?",
+        "How often do you go swimming?"
+       ]
+      },
+      {
+       "p": "Ты любишь чай или кофе?",
+       "a": [
+        "Do you like tea or coffee?",
+        "Do you prefer tea or coffee?"
+       ]
+      },
+      {
+       "p": "Ты из Москвы, не так ли?",
+       "a": [
+        "You are from Moscow, aren't you?",
+        "You're from Moscow, aren't you?"
+       ]
+      },
+      {
+       "p": "Вы не знаете, где здесь аптека?",
+       "a": [
+        "Do you know where the (chemist's|pharmacy|chemist) is?",
+        "Do you know where the (chemist's|pharmacy|chemist) is here?",
+        "Do you know where (a|the) (chemist's|pharmacy) is?"
+       ]
+      },
+      {
+       "p": "Кто разбил окно?",
+       "a": [
+        "Who broke the window?",
+        "Who has broken the window?"
+       ]
+      },
+      {
+       "p": "Когда ты пойдёшь домой?",
+       "a": [
+        "When will you go home?",
+        "When are you going (to go |)home?"
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
-    n: 10, title: "Interview with a Star", ru: "Восстановите вопросы интервью",
-    tip: ["Смотрите на ответ: время глагола и что спрашивают.",
-          "К подлежащему — без do / did."],
-    parts: [
-      { type: "full", label: "", ru: "Журналист берёт интервью у молодой певицы. Напишите вопросы журналиста.", en: "Write the interviewer's questions.",
-        items: [
-          { p: "— …? — I started singing when I was six.", a: ["When did you start singing?", "When did you start to sing?"] },
-          { p: "— …? — My mum taught me.", a: ["Who taught you (to sing|)?"] },
-          { p: "— …? — I practise every day.", a: ["How often do you practise?", "How often do you practice?"] },
-          { p: "— …? — Yes, I have. I've been to the USA twice.", a: ["Have you (ever |)been to the USA?"] },
-          { p: "— …? — My new album comes out in May.", a: ["When does your new album come out?", "When is your new album coming out?"] },
-          { p: "— …? — I'm going to spend my holiday at the seaside.", a: ["Where are you going to spend your holiday?"] },
-          { p: "— …? — Because music makes people happy.", a: ["Why do you love music?", "Why do you sing?", "Why do you like music?"] }
-        ] }
-    ]
+   "n": 10,
+   "title": "Interview with a Star",
+   "ru": "Восстановите вопросы интервью",
+   "tip": [
+    "Смотрите на ответ: время глагола и что спрашивают.",
+    "К подлежащему — без do / did."
+   ],
+   "parts": [
+    {
+     "type": "full",
+     "label": "",
+     "ru": "Журналист берёт интервью у молодой певицы. Напишите вопросы журналиста.",
+     "en": "Write the interviewer's questions.",
+     "items": [
+      {
+       "p": "— …? — I started singing when I was six.",
+       "a": [
+        "When did you start singing?",
+        "When did you start to sing?"
+       ]
+      },
+      {
+       "p": "— …? — My mum taught me.",
+       "a": [
+        "Who taught you (to sing|)?"
+       ]
+      },
+      {
+       "p": "— …? — I practise every day.",
+       "a": [
+        "How often do you practise?",
+        "How often do you practice?"
+       ]
+      },
+      {
+       "p": "— …? — Yes, I have. I've been to the USA twice.",
+       "a": [
+        "Have you (ever |)been to the USA?"
+       ]
+      },
+      {
+       "p": "— …? — My new album comes out in May.",
+       "a": [
+        "When does your new album come out?",
+        "When is your new album coming out?"
+       ]
+      },
+      {
+       "p": "— …? — I'm going to spend my holiday at the seaside.",
+       "a": [
+        "Where are you going to spend your holiday?"
+       ]
+      },
+      {
+       "p": "— …? — Because music makes people happy.",
+       "a": [
+        "Why do you love music?",
+        "Why do you sing?",
+        "Why do you like music?"
+       ]
+      },
+      {
+       "p": "— …? — My favourite singer is Adele.",
+       "a": [
+        "Who is your favourite singer?",
+        "Who's your favourite singer?"
+       ]
+      },
+      {
+       "p": "— …? — I've written about fifty songs.",
+       "a": [
+        "How many songs have you written?"
+       ]
+      },
+      {
+       "p": "— …? — Yes, I can. I play the guitar and the piano.",
+       "a": [
+        "Can you play (any|a) musical instrument(s|)?",
+        "Can you play (an|any) instrument(s|)?",
+        "Can you play the guitar?"
+       ]
+      }
+     ]
+    }
+   ]
   }
-  ]
+ ]
 };
 
 // Rules ("Правила") and marker games ("Волшебные слова") for every topic.

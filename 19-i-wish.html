@@ -233,193 +233,538 @@ nav.tabs button.spec[aria-current="true"] .num{background:var(--green);color:var
 </style>
 <div class="wrap backbar" style="padding-block:14px 0"><a href="index.html" style="color:var(--deep);font-family:var(--display);font-weight:800;text-decoration:none">← Все темы</a> &nbsp;·&nbsp; <a href="pdf/19-i-wish.pdf" style="color:var(--deep);font-family:var(--display);font-weight:800;text-decoration:none">PDF для печати</a></div><div class="wrap" id="app"></div>
 <script>window.PS_DATA = {
-  title: "I wish",
-  subtitle: "10 страниц практики · уровень B1–B1+ · подготовка к ОГЭ",
-  pages: [
+ "title": "I wish",
+ "subtitle": "10 страниц практики · уровень B1–B1+ · подготовка к ОГЭ",
+ "pages": [
   {
-    n: 1, title: "Wishes About Now", ru: "I wish + Past Simple",
-    tip: ["Сожаление о <b>настоящем</b>: I wish + <b>Past Simple</b>",
-          "I don't have a dog. → I wish I <b>had</b> a dog.",
-          "be → <b>were</b> для всех лиц: I wish I <b>were</b> taller."],
-    parts: [
-      { type: "gaps", label: "", ru: "Раскройте скобки.", en: "Complete the wishes.",
-        items: ["I don't have a bike. — I wish I [[had::have]] a bike.",
-                "I'm not tall. — I wish I [[were::be]] taller.",
-                "I don't know the answer. — I wish I [[knew::know]] the answer.",
-                "We live in a small flat. — I wish we [[lived::live]] in a big house.",
-                "My best friend lives far away. — I wish she [[lived::live]] closer.",
-                "It's raining. — I wish it [[weren't / wasn't::not / be]] raining.",
-                "I have to get up early. — I wish I [[didn't have::not / have]] to get up early.",
-                "My brother is so noisy. — I wish he [[were / was::be]] quieter."] }
-    ]
+   "n": 1,
+   "title": "Wishes About Now",
+   "ru": "I wish + Past Simple",
+   "tip": [
+    "Сожаление о <b>настоящем</b>: I wish + <b>Past Simple</b>",
+    "I don't have a dog. → I wish I <b>had</b> a dog.",
+    "be → <b>were</b> для всех лиц: I wish I <b>were</b> taller."
+   ],
+   "parts": [
+    {
+     "type": "gaps",
+     "label": "",
+     "ru": "Раскройте скобки.",
+     "en": "Complete the wishes.",
+     "items": [
+      "I don't have a bike. — I wish I [[had::have]] a bike.",
+      "I'm not tall. — I wish I [[were::be]] taller.",
+      "I don't know the answer. — I wish I [[knew::know]] the answer.",
+      "We live in a small flat. — I wish we [[lived::live]] in a big house.",
+      "My best friend lives far away. — I wish she [[lived::live]] closer.",
+      "It's raining. — I wish it [[weren't / wasn't::not / be]] raining.",
+      "I have to get up early. — I wish I [[didn't have::not / have]] to get up early.",
+      "My brother is so noisy. — I wish he [[were / was::be]] quieter.",
+      "I can't remember his name. — I wish I [[could remember::can / remember]] his name.",
+      "My room is very small. — I wish it [[were / was::be]] bigger."
+     ]
+    }
+   ]
   },
   {
-    n: 2, title: "Could and Would", ru: "I wish + could · I wish + would",
-    tip: ["Не умею / не могу → I wish I <b>could</b> + V: I wish I <b>could</b> swim.",
-          "Раздражение, хочу, чтобы кто-то изменился → I wish you <b>would</b> + V: I wish you <b>would</b> stop talking."],
-    parts: [
-      { type: "gaps", label: "", ru: "Выберите could или would.", en: "could or would?",
-        items: ["I can't speak French. I wish I {{could|would}} speak French.",
-                "My sister always takes my clothes. I wish she {{would|could}} stop doing that!",
-                "I wish it {{would|could}} stop raining — I want to go out.",
-                "I can't come to your party. I wish I {{could|would}} come.",
-                "I wish you {{would|could}} listen to me when I'm talking!",
-                "I can't drive. I wish I {{could|would}} drive.",
-                "I wish my neighbours {{would|could}} turn down the music.",
-                "I'm not allowed to stay up late. I wish I {{could|would}} stay up longer."] }
-    ]
+   "n": 2,
+   "title": "Could and Would",
+   "ru": "I wish + could · I wish + would",
+   "tip": [
+    "Не умею / не могу → I wish I <b>could</b> + V: I wish I <b>could</b> swim.",
+    "Раздражение, хочу, чтобы кто-то изменился → I wish you <b>would</b> + V: I wish you <b>would</b> stop talking."
+   ],
+   "parts": [
+    {
+     "type": "gaps",
+     "label": "",
+     "ru": "Выберите could или would.",
+     "en": "could or would?",
+     "items": [
+      "I can't speak French. I wish I {{could|would}} speak French.",
+      "My sister always takes my clothes. I wish she {{would|could}} stop doing that!",
+      "I wish it {{would|could}} stop raining — I want to go out.",
+      "I can't come to your party. I wish I {{could|would}} come.",
+      "I wish you {{would|could}} listen to me when I'm talking!",
+      "I can't drive. I wish I {{could|would}} drive.",
+      "I wish my neighbours {{would|could}} turn down the music.",
+      "I'm not allowed to stay up late. I wish I {{could|would}} stay up longer.",
+      "My friend never answers my messages. I wish he {{would|could}} answer them.",
+      "I can't understand this rule. I wish I {{could|would}} understand it."
+     ]
+    }
+   ]
   },
   {
-    n: 3, title: "Regrets About the Past", ru: "I wish + Past Perfect",
-    tip: ["Сожаление о <b>прошлом</b>: I wish + <b>had + V3</b>",
-          "I didn't study. → I wish I <b>had studied</b>.",
-          "I said it. → I wish I <b>hadn't said</b> it."],
-    parts: [
-      { type: "gaps", label: "", ru: "Раскройте скобки.", en: "Complete the regrets.",
-        items: ["I didn't go to the concert. — I wish I [[had gone::go]].",
-                "I ate too much cake. — I wish I [[hadn't eaten::not / eat]] so much.",
-                "I didn't bring an umbrella. — I wish I [[had brought::bring]] one.",
-                "I lost my phone. — I wish I [[hadn't lost::not / lose]] it.",
-                "I didn't study for the test. — I wish I [[had studied::study]].",
-                "She said something rude. — She wishes she [[hadn't said::not / say]] it.",
-                "We missed the bus. — We wish we [[had left::leave]] earlier.",
-                "I didn't take any photos. — I wish I [[had taken::take]] some."] }
-    ]
+   "n": 3,
+   "title": "Regrets About the Past",
+   "ru": "I wish + Past Perfect",
+   "tip": [
+    "Сожаление о <b>прошлом</b>: I wish + <b>had + V3</b>",
+    "I didn't study. → I wish I <b>had studied</b>.",
+    "I said it. → I wish I <b>hadn't said</b> it."
+   ],
+   "parts": [
+    {
+     "type": "gaps",
+     "label": "",
+     "ru": "Раскройте скобки.",
+     "en": "Complete the regrets.",
+     "items": [
+      "I didn't go to the concert. — I wish I [[had gone::go]].",
+      "I ate too much cake. — I wish I [[hadn't eaten::not / eat]] so much.",
+      "I didn't bring an umbrella. — I wish I [[had brought::bring]] one.",
+      "I lost my phone. — I wish I [[hadn't lost::not / lose]] it.",
+      "I didn't study for the test. — I wish I [[had studied::study]].",
+      "She said something rude. — She wishes she [[hadn't said::not / say]] it.",
+      "We missed the bus. — We wish we [[had left::leave]] earlier.",
+      "I didn't take any photos. — I wish I [[had taken::take]] some.",
+      "I didn't say goodbye to Granny. — I wish I [[had said::say]] goodbye.",
+      "We spent all our money on the first day. — We wish we [[hadn't spent::not / spend]] it so fast."
+     ]
+    }
+   ]
   },
   {
-    n: 4, title: "Present or Past?", ru: "Сейчас или в прошлом?",
-    tip: ["Сейчас → wish + <b>Past Simple</b> / could",
-          "В прошлом → wish + <b>Past Perfect</b>",
-          "Посмотрите: ситуация сейчас или уже случилась?"],
-    parts: [
-      { type: "full", label: "", ru: "Напишите желание с I wish.", en: "Write a wish.",
-        items: [
-          { p: "I don't have a car.", a: ["I wish I had a car."] },
-          { p: "I didn't buy that jacket.", a: ["I wish I had bought that jacket."] },
-          { p: "I can't play the guitar.", a: ["I wish I could play the guitar."] },
-          { p: "I'm not on holiday.", a: ["I wish I (were|was) on holiday."] },
-          { p: "I shouted at my friend yesterday.", a: ["I wish I hadn't shouted at my friend (yesterday|)."] },
-          { p: "My parents don't let me have a cat.", a: ["I wish my parents let me have a cat.", "I wish my parents would let me have a cat."] },
-          { p: "I forgot Mum's birthday.", a: ["I wish I hadn't forgotten (Mum's|mum's|my mum's) birthday.", "I wish I had remembered (Mum's|mum's|my mum's) birthday."] },
-          { p: "I live far from school.", a: ["I wish I lived (closer to|near) school.", "I wish I didn't live far from school.", "I wish I didn't live so far from school."] }
-        ] }
-    ]
+   "n": 4,
+   "title": "Present or Past?",
+   "ru": "Сейчас или в прошлом?",
+   "tip": [
+    "Сейчас → wish + <b>Past Simple</b> / could",
+    "В прошлом → wish + <b>Past Perfect</b>",
+    "Посмотрите: ситуация сейчас или уже случилась?"
+   ],
+   "parts": [
+    {
+     "type": "full",
+     "label": "",
+     "ru": "Напишите желание с I wish.",
+     "en": "Write a wish.",
+     "items": [
+      {
+       "p": "I don't have a car.",
+       "a": [
+        "I wish I had a car."
+       ]
+      },
+      {
+       "p": "I didn't buy that jacket.",
+       "a": [
+        "I wish I had bought that jacket."
+       ]
+      },
+      {
+       "p": "I can't play the guitar.",
+       "a": [
+        "I wish I could play the guitar."
+       ]
+      },
+      {
+       "p": "I'm not on holiday.",
+       "a": [
+        "I wish I (were|was) on holiday."
+       ]
+      },
+      {
+       "p": "I shouted at my friend yesterday.",
+       "a": [
+        "I wish I hadn't shouted at my friend (yesterday|)."
+       ]
+      },
+      {
+       "p": "My parents don't let me have a cat.",
+       "a": [
+        "I wish my parents let me have a cat.",
+        "I wish my parents would let me have a cat."
+       ]
+      },
+      {
+       "p": "I forgot Mum's birthday.",
+       "a": [
+        "I wish I hadn't forgotten (Mum's|mum's|my mum's) birthday.",
+        "I wish I had remembered (Mum's|mum's|my mum's) birthday."
+       ]
+      },
+      {
+       "p": "I live far from school.",
+       "a": [
+        "I wish I lived (closer to|near) school.",
+        "I wish I didn't live far from school.",
+        "I wish I didn't live so far from school."
+       ]
+      },
+      {
+       "p": "I can't speak English well.",
+       "a": [
+        "I wish I could speak English (well|better).",
+        "I wish I spoke English (well|better)."
+       ]
+      },
+      {
+       "p": "I didn't go to bed early last night.",
+       "a": [
+        "I wish I had gone to bed (early|earlier)( last night|)."
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
-    n: 5, title: "If Only!", ru: "If only = сильное I wish",
-    tip: ["<b>If only</b> + те же формы, что после I wish, но эмоциональнее:",
-          "If only I <b>had</b> more time! If only I <b>hadn't lost</b> my keys!"],
-    parts: [
-      { type: "gaps", label: "", ru: "Раскройте скобки.", en: "Complete with the correct form.",
-        items: ["If only I [[had::have]] more free time!",
-                "If only we [[had won::win]] the match yesterday!",
-                "If only I [[could::can]] fly!",
-                "If only it [[were / was::be]] Saturday today!",
-                "If only I [[hadn't told::not / tell]] him my secret!",
-                "If only my brother [[would stop::stop]] playing that loud music!"] },
-      { type: "full", label: "B", ru: "Перепишите с If only.", en: "Rewrite with If only.",
-        items: [
-          { p: "I wish I knew her name.", a: ["If only I knew her name!", "If only I knew her name."] },
-          { p: "I wish I hadn't missed the train.", a: ["If only I hadn't missed the train!", "If only I hadn't missed the train."] }
-        ] }
-    ]
+   "n": 5,
+   "title": "If Only!",
+   "ru": "If only = сильное I wish",
+   "tip": [
+    "<b>If only</b> + те же формы, что после I wish, но эмоциональнее:",
+    "If only I <b>had</b> more time! If only I <b>hadn't lost</b> my keys!"
+   ],
+   "parts": [
+    {
+     "type": "gaps",
+     "label": "",
+     "ru": "Раскройте скобки.",
+     "en": "Complete with the correct form.",
+     "items": [
+      "If only I [[had::have]] more free time!",
+      "If only we [[had won::win]] the match yesterday!",
+      "If only I [[could::can]] fly!",
+      "If only it [[were / was::be]] Saturday today!",
+      "If only I [[hadn't told::not / tell]] him my secret!",
+      "If only my brother [[would stop::stop]] playing that loud music!",
+      "If only I [[knew::know]] the answer!",
+      "If only you [[had told::tell]] me earlier!",
+      "If only it [[would stop::stop]] snowing!",
+      "If only we [[didn't have::not / have]] a test tomorrow!"
+     ]
+    },
+    {
+     "type": "full",
+     "label": "B",
+     "ru": "Перепишите с If only.",
+     "en": "Rewrite with If only.",
+     "items": [
+      {
+       "p": "I wish I knew her name.",
+       "a": [
+        "If only I knew her name!",
+        "If only I knew her name."
+       ]
+      },
+      {
+       "p": "I wish I hadn't missed the train.",
+       "a": [
+        "If only I hadn't missed the train!",
+        "If only I hadn't missed the train."
+       ]
+      },
+      {
+       "p": "I wish I had a bike.",
+       "a": [
+        "If only I had a bike!"
+       ]
+      },
+      {
+       "p": "I wish it were summer.",
+       "a": [
+        "If only it (were|was) summer!"
+       ]
+      },
+      {
+       "p": "I wish I could dance.",
+       "a": [
+        "If only I could dance!"
+       ]
+      },
+      {
+       "p": "I wish I hadn't eaten so much.",
+       "a": [
+        "If only I hadn't eaten so much!"
+       ]
+      },
+      {
+       "p": "I wish you would listen to me.",
+       "a": [
+        "If only you would listen to me!"
+       ]
+      },
+      {
+       "p": "I wish we had more time.",
+       "a": [
+        "If only we had more time!"
+       ]
+      },
+      {
+       "p": "I wish I had studied harder.",
+       "a": [
+        "If only I had studied harder!"
+       ]
+      },
+      {
+       "p": "I wish my friends lived nearer.",
+       "a": [
+        "If only my friends lived (nearer|closer)!"
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
-    n: 6, title: "Wishes Interview", ru: "Желания одноклассников",
-    tip: ["Желание о настоящем → Past Simple / were / could",
-          "Желание о прошлом → had + V3"],
-    parts: [
-      { type: "gaps", label: "", ru: "Ученики рассказывают о своих желаниях. Раскройте скобки.", en: "Complete the wishes.",
-        items: ["Dima: \"I'm the shortest boy in our class. I wish I [[were / was::be]] taller.\"",
-                "Lena: \"I don't have any brothers or sisters. I wish I [[had::have]] a sister.\"",
-                "Oleg: \"I didn't go to the school disco. I wish I [[had gone::go]].\"",
-                "Kate: \"My dog always barks at night. I wish he [[would stop::stop]] barking!\"",
-                "Max: \"I can't swim. I wish I [[could swim::can / swim]].\"",
-                "Anya: \"I told my friend a lie. I wish I [[hadn't told::not / tell]] her a lie.\"",
-                "Ivan: \"We live in a cold city. I wish we [[lived::live]] by the sea.\"",
-                "Masha: \"I didn't take my camera to Italy. I wish I [[had taken::take]] it.\""] }
-    ]
+   "n": 6,
+   "title": "Wishes Interview",
+   "ru": "Желания одноклассников",
+   "tip": [
+    "Желание о настоящем → Past Simple / were / could",
+    "Желание о прошлом → had + V3"
+   ],
+   "parts": [
+    {
+     "type": "gaps",
+     "label": "",
+     "ru": "Ученики рассказывают о своих желаниях. Раскройте скобки.",
+     "en": "Complete the wishes.",
+     "items": [
+      "Dima: \"I'm the shortest boy in our class. I wish I [[were / was::be]] taller.\"",
+      "Lena: \"I don't have any brothers or sisters. I wish I [[had::have]] a sister.\"",
+      "Oleg: \"I didn't go to the school disco. I wish I [[had gone::go]].\"",
+      "Kate: \"My dog always barks at night. I wish he [[would stop::stop]] barking!\"",
+      "Max: \"I can't swim. I wish I [[could swim::can / swim]].\"",
+      "Anya: \"I told my friend a lie. I wish I [[hadn't told::not / tell]] her a lie.\"",
+      "Ivan: \"We live in a cold city. I wish we [[lived::live]] by the sea.\"",
+      "Masha: \"I didn't take my camera to Italy. I wish I [[had taken::take]] it.\"",
+      "Sasha: \"I don't understand maths. I wish I [[understood::understand]] it better.\"",
+      "Nina: \"I forgot my friend's birthday. I wish I [[hadn't forgotten::not / forget]] it.\""
+     ]
+    }
+   ]
   },
   {
-    n: 7, title: "Spot the Mistake", ru: "Найди и исправь ошибку",
-    tip: ["В каждом предложении <b>не больше одной</b> ошибки. Два предложения правильные.",
-          "wish + Past Simple / Past Perfect / could / would — <b>не</b> Present!"],
-    parts: [
-      { type: "errors", label: "", ru: "Нажмите на неправильное слово и впишите правильный вариант. Если ошибки нет, нажмите «Ошибки нет».", en: "Find and correct the mistake. Two sentences are correct.",
-        items: ["I wish I *have|had* a big house.",
-                "I wish I *am|were* taller.",
-                "I wish I *can|could* speak Chinese.",
-                "I wish I *didn't|hadn't* eaten so much yesterday.",
-                "She wishes she *knows|knew* the answer.",
-                "I wish I had studied harder last year.",
-                "I wish you *will|would* stop talking.",
-                "If only I *have|had* more money!",
-                "He wishes he *lives|lived* in London.",
-                "I wish I could come to your party.",
-                "I wish I *have|had* gone to the concert last night.",
-                "We wish we *are|were* on holiday now.",
-                "I wish I *don't|didn't* have to go to school today.",
-                "She wishes she *has|had* a cat."] }
-    ]
+   "n": 7,
+   "title": "Spot the Mistake",
+   "ru": "Найди и исправь ошибку",
+   "tip": [
+    "В каждом предложении <b>не больше одной</b> ошибки. Два предложения правильные.",
+    "wish + Past Simple / Past Perfect / could / would — <b>не</b> Present!"
+   ],
+   "parts": [
+    {
+     "type": "errors",
+     "label": "",
+     "ru": "Нажмите на неправильное слово и впишите правильный вариант. Если ошибки нет, нажмите «Ошибки нет».",
+     "en": "Find and correct the mistake. Two sentences are correct.",
+     "items": [
+      "I wish I *have|had* a big house.",
+      "I wish I *am|were* taller.",
+      "I wish I *can|could* speak Chinese.",
+      "I wish I *didn't|hadn't* eaten so much yesterday.",
+      "She wishes she *knows|knew* the answer.",
+      "I wish I had studied harder last year.",
+      "I wish you *will|would* stop talking.",
+      "If only I *have|had* more money!",
+      "He wishes he *lives|lived* in London.",
+      "I wish I could come to your party.",
+      "I wish I *have|had* gone to the concert last night.",
+      "We wish we *are|were* on holiday now.",
+      "I wish I *don't|didn't* have to go to school today.",
+      "She wishes she *has|had* a cat."
+     ]
+    }
+   ]
   },
   {
-    n: 8, title: "Lost in Translation", ru: "Перевод",
-    tip: ["«Жаль, что у меня нет…» → I wish I <b>had</b>…",
-          "«Жаль, что я не…» (в прошлом) → I wish I <b>had</b> + V3",
-          "«Жаль, что я не умею…» → I wish I <b>could</b>…"],
-    parts: [
-      { type: "translate", label: "", ru: "Переведите на английский язык, используя I wish.", en: "Translate using I wish.",
-        items: [
-          { p: "Жаль, что у меня нет собаки.", a: ["I wish I had a dog."] },
-          { p: "Жаль, что я не умею плавать.", a: ["I wish I could swim."] },
-          { p: "Жаль, что я не пошёл на вечеринку.", a: ["I wish I had gone to the party."] },
-          { p: "Жаль, что сейчас не лето.", a: ["I wish it (were|was) summer (now|)."] },
-          { p: "Жаль, что я сказал ему об этом.", a: ["I wish I hadn't told him (about it|)."] },
-          { p: "Хотелось бы, чтобы ты перестал опаздывать!", a: ["I wish you would stop being late!", "I wish you would stop being late."] },
-          { p: "Жаль, что я не знаю его номер телефона.", a: ["I wish I knew his (phone|telephone|) number."] },
-          { p: "Если бы только у меня было больше времени!", a: ["If only I had more time!", "If only I had more time."] }
-        ] }
-    ]
+   "n": 8,
+   "title": "Lost in Translation",
+   "ru": "Перевод",
+   "tip": [
+    "«Жаль, что у меня нет…» → I wish I <b>had</b>…",
+    "«Жаль, что я не…» (в прошлом) → I wish I <b>had</b> + V3",
+    "«Жаль, что я не умею…» → I wish I <b>could</b>…"
+   ],
+   "parts": [
+    {
+     "type": "translate",
+     "label": "",
+     "ru": "Переведите на английский язык, используя I wish.",
+     "en": "Translate using I wish.",
+     "items": [
+      {
+       "p": "Жаль, что у меня нет собаки.",
+       "a": [
+        "I wish I had a dog."
+       ]
+      },
+      {
+       "p": "Жаль, что я не умею плавать.",
+       "a": [
+        "I wish I could swim."
+       ]
+      },
+      {
+       "p": "Жаль, что я не пошёл на вечеринку.",
+       "a": [
+        "I wish I had gone to the party."
+       ]
+      },
+      {
+       "p": "Жаль, что сейчас не лето.",
+       "a": [
+        "I wish it (were|was) summer (now|)."
+       ]
+      },
+      {
+       "p": "Жаль, что я сказал ему об этом.",
+       "a": [
+        "I wish I hadn't told him (about it|)."
+       ]
+      },
+      {
+       "p": "Хотелось бы, чтобы ты перестал опаздывать!",
+       "a": [
+        "I wish you would stop being late!",
+        "I wish you would stop being late."
+       ]
+      },
+      {
+       "p": "Жаль, что я не знаю его номер телефона.",
+       "a": [
+        "I wish I knew his (phone|telephone|) number."
+       ]
+      },
+      {
+       "p": "Если бы только у меня было больше времени!",
+       "a": [
+        "If only I had more time!",
+        "If only I had more time."
+       ]
+      },
+      {
+       "p": "Жаль, что я не выучил слова.",
+       "a": [
+        "I wish I had (learnt|learned) the words."
+       ]
+      },
+      {
+       "p": "Жаль, что мой друг живёт так далеко.",
+       "a": [
+        "I wish my friend didn't live so far (away|).",
+        "I wish my friend lived (closer|nearer)."
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
-    n: 9, title: "ОГЭ-формат: A Day Without Phones", ru: "Текст с пропусками в формате ОГЭ",
-    tip: ["После wish: о настоящем → Past Simple / were; о прошлом → had + V3.",
-          "Сравнение: BORING → more boring; местоимения: I → myself."],
-    parts: [
-      { type: "oge", label: "", ru: "Преобразуйте слова справа так, чтобы они грамматически соответствовали содержанию текста.", en: "Use the words on the right to complete the text.",
-        items: [
-          { t: "Last Saturday our school [[organised / organized]] a day without phones.", w: "ORGANISE" },
-          { t: "At first, everybody was unhappy. \"I wish I [[had]] my phone with me!\" said my friend Nick.", w: "HAVE" },
-          { t: "The morning seemed much [[longer]] than usual.", w: "LONG" },
-          { t: "But then we [[started]] playing board games and talking to each other.", w: "START" },
-          { t: "I found [[myself]] laughing more than ever.", w: "I" },
-          { t: "In the evening Nick said, \"I wish we [[had done]] this earlier!\"", w: "DO" },
-          { t: "Now many [[students]] want to have a day without phones every month.", w: "STUDENT" },
-          { t: "I wish my parents [[were]] brave enough to try it too!", w: "BE" },
-          { t: "I'm sure they [[would enjoy]] it.", w: "ENJOY" }
-        ] }
-    ]
+   "n": 9,
+   "title": "ОГЭ-формат: A Day Without Phones",
+   "ru": "Текст с пропусками в формате ОГЭ",
+   "tip": [
+    "После wish: о настоящем → Past Simple / were; о прошлом → had + V3.",
+    "Сравнение: BORING → more boring; местоимения: I → myself."
+   ],
+   "parts": [
+    {
+     "type": "oge",
+     "label": "",
+     "ru": "Преобразуйте слова справа так, чтобы они грамматически соответствовали содержанию текста.",
+     "en": "Use the words on the right to complete the text.",
+     "items": [
+      {
+       "t": "Last Saturday our school [[organised / organized]] a day without phones.",
+       "w": "ORGANISE"
+      },
+      {
+       "t": "At first, everybody was unhappy. \"I wish I [[had]] my phone with me!\" said my friend Nick.",
+       "w": "HAVE"
+      },
+      {
+       "t": "The morning seemed much [[longer]] than usual.",
+       "w": "LONG"
+      },
+      {
+       "t": "But then we [[started]] playing board games and talking to each other.",
+       "w": "START"
+      },
+      {
+       "t": "I found [[myself]] laughing more than ever.",
+       "w": "I"
+      },
+      {
+       "t": "In the evening Nick said, \"I wish we [[had done]] this earlier!\"",
+       "w": "DO"
+      },
+      {
+       "t": "Now many [[students]] want to have a day without phones every month.",
+       "w": "STUDENT"
+      },
+      {
+       "t": "I wish my parents [[were]] brave enough to try it too!",
+       "w": "BE"
+      },
+      {
+       "t": "I'm sure they [[would enjoy]] it.",
+       "w": "ENJOY"
+      }
+     ]
+    }
+   ]
   },
   {
-    n: 10, title: "ОГЭ-формат: Grandpa's Advice", ru: "Текст с пропусками в формате ОГЭ",
-    tip: ["Смешанные времена. Следите за словами wish, if, yesterday, now.",
-          "Порядковые: ONE → first; степени: GOOD → best."],
-    parts: [
-      { type: "oge", label: "", ru: "Преобразуйте слова справа так, чтобы они грамматически соответствовали содержанию текста.", en: "Use the words on the right to complete the text.",
-        items: [
-          { t: "My grandpa is eighty-five. Yesterday he [[told]] me about his life.", w: "TELL" },
-          { t: "\"When I was young, I [[didn't learn]] any foreign languages,\" he said.", w: "NOT LEARN" },
-          { t: "\"Now I wish I [[had learnt / had learned]] English. I could talk to people all over the world.\"", w: "LEARN" },
-          { t: "\"I also wish I [[had travelled / had traveled]] more when I was young.\"", w: "TRAVEL" },
-          { t: "He went abroad for the [[first]] time when he was sixty!", w: "ONE" },
-          { t: "\"Your generation is [[luckier]] than mine,\" he said.", w: "LUCKY" },
-          { t: "\"If I [[were]] you, I would see as much of the world as possible.\"", w: "BE" },
-          { t: "I think it was the [[best]] advice I have ever had.", w: "GOOD" },
-          { t: "Next summer my family and I [[are going to travel]] to Turkey — and Grandpa is coming too!", w: "TRAVEL" }
-        ] }
-    ]
+   "n": 10,
+   "title": "ОГЭ-формат: Grandpa's Advice",
+   "ru": "Текст с пропусками в формате ОГЭ",
+   "tip": [
+    "Смешанные времена. Следите за словами wish, if, yesterday, now.",
+    "Порядковые: ONE → first; степени: GOOD → best."
+   ],
+   "parts": [
+    {
+     "type": "oge",
+     "label": "",
+     "ru": "Преобразуйте слова справа так, чтобы они грамматически соответствовали содержанию текста.",
+     "en": "Use the words on the right to complete the text.",
+     "items": [
+      {
+       "t": "My grandpa is eighty-five. Yesterday he [[told]] me about his life.",
+       "w": "TELL"
+      },
+      {
+       "t": "\"When I was young, I [[didn't learn]] any foreign languages,\" he said.",
+       "w": "NOT LEARN"
+      },
+      {
+       "t": "\"Now I wish I [[had learnt / had learned]] English. I could talk to people all over the world.\"",
+       "w": "LEARN"
+      },
+      {
+       "t": "\"I also wish I [[had travelled / had traveled]] more when I was young.\"",
+       "w": "TRAVEL"
+      },
+      {
+       "t": "He went abroad for the [[first]] time when he was sixty!",
+       "w": "ONE"
+      },
+      {
+       "t": "\"Your generation is [[luckier]] than mine,\" he said.",
+       "w": "LUCKY"
+      },
+      {
+       "t": "\"If I [[were]] you, I would see as much of the world as possible.\"",
+       "w": "BE"
+      },
+      {
+       "t": "I think it was the [[best]] advice I have ever had.",
+       "w": "GOOD"
+      },
+      {
+       "t": "Next summer my family and I [[are going to travel]] to Turkey — and Grandpa is coming too!",
+       "w": "TRAVEL"
+      }
+     ]
+    }
+   ]
   }
-  ]
+ ]
 };
 
 // Rules ("Правила") and marker games ("Волшебные слова") for every topic.

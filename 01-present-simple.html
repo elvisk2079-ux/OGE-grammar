@@ -236,310 +236,916 @@ nav.tabs button.spec[aria-current="true"] .num{background:var(--green);color:var
 // Answer syntax:  "a / b" = alternatives;  "(x|y)" = inline variants;  "(word |)" = optional word.
 // Contractions are accepted automatically (doesn't = does not).
 window.PS_DATA = {
-  title: "Present Simple",
-  subtitle: "10 страниц практики · уровень B1 · подготовка к ОГЭ",
-  pages: [
-  /* ---------------- 1 ---------------- */
+ "title": "Present Simple",
+ "subtitle": "10 страниц практики · уровень B1 · подготовка к ОГЭ",
+ "pages": [
   {
-    n: 1, title: "The -s Detective", ru: "Третье лицо: he / she / it + -s",
-    tip: [
-      "<b>he / she / it</b> + V<b>-s</b>: work → work<b>s</b>",
-      "-sh, -ch, -ss, -x, -o → <b>-es</b>: watch → watch<b>es</b>, go → go<b>es</b>",
-      "согласная + y → <b>-ies</b>: study → stud<b>ies</b>; но гласная + y → <b>-s</b>: play → play<b>s</b>",
-      "have → <b>has</b>, do → <b>does</b>"
-    ],
-    parts: [
-      { type: "gaps", label: "A", ru: "Напишите форму глагола для he / she / it.", en: "Write the he / she / it form.",
-        cols: 4,
-        items: [
-          "watch → [[watches]]", "fix → [[fixes]]", "go → [[goes]]", "do → [[does]]",
-          "have → [[has]]", "try → [[tries]]", "play → [[plays]]", "study → [[studies]]",
-          "enjoy → [[enjoys]]", "carry → [[carries]]", "buy → [[buys]]", "worry → [[worries]]",
-          "kiss → [[kisses]]", "relax → [[relaxes]]", "say → [[says]]", "fly → [[flies]]"
-        ] },
-      { type: "full", label: "B", ru: "Перепишите предложение, начав его со слов в скобках. Следите за окончанием -s и за местоимениями (my → his / her).", en: "Rewrite the sentences with the new subject.",
-        items: [
-          { p: "I usually do my homework after dinner.", cue: "My brother", a: ["My brother usually does his homework after dinner."] },
-          { p: "We don't have lunch at school.", cue: "Kate", a: ["Kate doesn't have lunch at school."] },
-          { p: "Do you play any musical instruments?", cue: "your sister", a: ["Does your sister play any musical instruments?"] },
-          { p: "They fly to Sochi every summer.", cue: "My aunt", a: ["My aunt flies to Sochi every summer."] },
-          { p: "I never worry about tests.", cue: "Ben", a: ["Ben never worries about tests."] },
-          { p: "My friends don't watch TV. They watch YouTube.", cue: "My dad", a: ["My dad doesn't watch TV. He watches YouTube."] },
-          { p: "Where do you buy your clothes?", cue: "your mum", a: ["Where does your (mum|mom) buy her clothes?"] },
-          { p: "We go to the gym and then we relax at home.", cue: "Lena", a: ["Lena goes to the gym and then (she |)relaxes at home."] }
-        ] }
-    ]
+   "n": 1,
+   "title": "The -s Detective",
+   "ru": "Третье лицо: he / she / it + -s",
+   "tip": [
+    "<b>he / she / it</b> + V<b>-s</b>: work → work<b>s</b>",
+    "-sh, -ch, -ss, -x, -o → <b>-es</b>: watch → watch<b>es</b>, go → go<b>es</b>",
+    "согласная + y → <b>-ies</b>: study → stud<b>ies</b>; но гласная + y → <b>-s</b>: play → play<b>s</b>",
+    "have → <b>has</b>, do → <b>does</b>"
+   ],
+   "parts": [
+    {
+     "type": "gaps",
+     "label": "A",
+     "ru": "Напишите форму глагола для he / she / it.",
+     "en": "Write the he / she / it form.",
+     "cols": 4,
+     "items": [
+      "watch → [[watches]]",
+      "fix → [[fixes]]",
+      "go → [[goes]]",
+      "do → [[does]]",
+      "have → [[has]]",
+      "try → [[tries]]",
+      "play → [[plays]]",
+      "study → [[studies]]",
+      "enjoy → [[enjoys]]",
+      "carry → [[carries]]",
+      "buy → [[buys]]",
+      "worry → [[worries]]",
+      "kiss → [[kisses]]",
+      "relax → [[relaxes]]",
+      "say → [[says]]",
+      "fly → [[flies]]"
+     ]
+    },
+    {
+     "type": "full",
+     "label": "B",
+     "ru": "Перепишите предложение, начав его со слов в скобках. Следите за окончанием -s и за местоимениями (my → his / her).",
+     "en": "Rewrite the sentences with the new subject.",
+     "items": [
+      {
+       "p": "I usually do my homework after dinner.",
+       "cue": "My brother",
+       "a": [
+        "My brother usually does his homework after dinner."
+       ]
+      },
+      {
+       "p": "We don't have lunch at school.",
+       "cue": "Kate",
+       "a": [
+        "Kate doesn't have lunch at school."
+       ]
+      },
+      {
+       "p": "Do you play any musical instruments?",
+       "cue": "your sister",
+       "a": [
+        "Does your sister play any musical instruments?"
+       ]
+      },
+      {
+       "p": "They fly to Sochi every summer.",
+       "cue": "My aunt",
+       "a": [
+        "My aunt flies to Sochi every summer."
+       ]
+      },
+      {
+       "p": "I never worry about tests.",
+       "cue": "Ben",
+       "a": [
+        "Ben never worries about tests."
+       ]
+      },
+      {
+       "p": "My friends don't watch TV. They watch YouTube.",
+       "cue": "My dad",
+       "a": [
+        "My dad doesn't watch TV. He watches YouTube."
+       ]
+      },
+      {
+       "p": "Where do you buy your clothes?",
+       "cue": "your mum",
+       "a": [
+        "Where does your (mum|mom) buy her clothes?"
+       ]
+      },
+      {
+       "p": "We go to the gym and then we relax at home.",
+       "cue": "Lena",
+       "a": [
+        "Lena goes to the gym and then (she |)relaxes at home."
+       ]
+      },
+      {
+       "p": "I watch cartoons with my little brother.",
+       "cue": "Anna",
+       "a": [
+        "Anna watches cartoons with her little brother."
+       ]
+      },
+      {
+       "p": "We don't go to school on Saturdays.",
+       "cue": "Max",
+       "a": [
+        "Max doesn't go to school on Saturdays."
+       ]
+      }
+     ]
+    }
+   ]
   },
-  /* ---------------- 2 ---------------- */
   {
-    n: 2, title: "Spot the Mistake", ru: "Найди и исправь ошибку",
-    tip: [
-      "В каждом предложении <b>не больше одной</b> ошибки. Два предложения правильные.",
-      "После <b>does / doesn't</b> глагол <b>без -s</b>: Does she <b>like</b>…? He doesn't <b>go</b>…",
-      "<b>never</b> уже отрицание: I never eat… (не «I don't never»)"
-    ],
-    parts: [
-      { type: "errors", label: "", ru: "Нажмите на неправильное слово и впишите правильный вариант. Если ошибки нет, нажмите «Ошибки нет». (Чтобы удалить лишнее слово, поставьте «—».)", en: "Find and correct the mistake. Two sentences are correct.",
-        items: [
-          "My little brother *go|goes* to a swimming club twice a week.",
-          "*Do|Does* your best friend live near you?",
-          "Our teacher *don't|doesn't* give us homework on Fridays.",
-          "Does Max *likes|like* horror films?",
-          "She *haves|has* two older sisters and a cat.",
-          "Everybody in my class *know|knows* the answer.",
-          "My parents *doesn't|don't* let me stay out late.",
-          "The shop on the corner doesn't open until ten.",
-          "He *watchs|watches* football every Saturday.",
-          "Anna *studys|studies* Spanish online.",
-          "Why *do|does* your dad work at night?",
-          "He doesn't *goes|go* to bed before midnight.",
-          "What time does the film start?",
-          "I *don't|—* never eat fast food."
-        ] }
-    ]
+   "n": 2,
+   "title": "Spot the Mistake",
+   "ru": "Найди и исправь ошибку",
+   "tip": [
+    "В каждом предложении <b>не больше одной</b> ошибки. Два предложения правильные.",
+    "После <b>does / doesn't</b> глагол <b>без -s</b>: Does she <b>like</b>…? He doesn't <b>go</b>…",
+    "<b>never</b> уже отрицание: I never eat… (не «I don't never»)"
+   ],
+   "parts": [
+    {
+     "type": "errors",
+     "label": "",
+     "ru": "Нажмите на неправильное слово и впишите правильный вариант. Если ошибки нет, нажмите «Ошибки нет». (Чтобы удалить лишнее слово, поставьте «—».)",
+     "en": "Find and correct the mistake. Two sentences are correct.",
+     "items": [
+      "My little brother *go|goes* to a swimming club twice a week.",
+      "*Do|Does* your best friend live near you?",
+      "Our teacher *don't|doesn't* give us homework on Fridays.",
+      "Does Max *likes|like* horror films?",
+      "She *haves|has* two older sisters and a cat.",
+      "Everybody in my class *know|knows* the answer.",
+      "My parents *doesn't|don't* let me stay out late.",
+      "The shop on the corner doesn't open until ten.",
+      "He *watchs|watches* football every Saturday.",
+      "Anna *studys|studies* Spanish online.",
+      "Why *do|does* your dad work at night?",
+      "He doesn't *goes|go* to bed before midnight.",
+      "What time does the film start?",
+      "I *don't|—* never eat fast food."
+     ]
+    }
+   ]
   },
-  /* ---------------- 3 ---------------- */
   {
-    n: 3, title: "Who's the Subject?", ru: "Ловушки с подлежащим",
-    tip: [
-      "<b>everybody, everyone, nobody, somebody, each of…, one of…</b> → как <b>he / she</b>: Everybody <b>knows</b>.",
-      "<b>people, the police, my friend and I</b> → как <b>they / we</b>: People <b>know</b>.",
-      "<b>Maths, the news</b> → единственное число: Maths <b>is</b>…",
-      "«My cousin, together with her parents, …» → подлежащее <b>my cousin</b>!"
-    ],
-    parts: [
-      { type: "gaps", label: "", ru: "Раскройте скобки. Сначала найдите подлежащее: это он/она или они?", en: "Put the verbs in the correct form. Find the subject first!",
-        items: [
-          "Everyone in our family [[loves::love]] pizza.",
-          "My friend and I [[go::go]] to the same art school.",
-          "Nobody [[wants::want]] to sit at the front.",
-          "People in my town [[don't use::not / use]] the bus much.",
-          "Each of my classmates [[has::have]] a nickname.",
-          "The people next door [[keep::keep]] bees in their garden.",
-          "One of my teachers [[speaks::speak]] four languages.",
-          "[[Does::do]] anybody [[know::know]] the Wi-Fi password?",
-          "My cousin, together with her parents, [[lives::live]] in Kazan.",
-          "Maths [[doesn't seem::not / seem]] difficult to me.",
-          "The police usually [[arrive::arrive]] very quickly.",
-          "Somebody in our building [[plays::play]] the piano every evening.",
-          "The children in this video [[don't speak::not / speak]] English.",
-          "Bad news [[travels::travel]] fast."
-        ] }
-    ]
+   "n": 3,
+   "title": "Who's the Subject?",
+   "ru": "Ловушки с подлежащим",
+   "tip": [
+    "<b>everybody, everyone, nobody, somebody, each of…, one of…</b> → как <b>he / she</b>: Everybody <b>knows</b>.",
+    "<b>people, the police, my friend and I</b> → как <b>they / we</b>: People <b>know</b>.",
+    "<b>Maths, the news</b> → единственное число: Maths <b>is</b>…",
+    "«My cousin, together with her parents, …» → подлежащее <b>my cousin</b>!"
+   ],
+   "parts": [
+    {
+     "type": "gaps",
+     "label": "",
+     "ru": "Раскройте скобки. Сначала найдите подлежащее: это он/она или они?",
+     "en": "Put the verbs in the correct form. Find the subject first!",
+     "items": [
+      "Everyone in our family [[loves::love]] pizza.",
+      "My friend and I [[go::go]] to the same art school.",
+      "Nobody [[wants::want]] to sit at the front.",
+      "People in my town [[don't use::not / use]] the bus much.",
+      "Each of my classmates [[has::have]] a nickname.",
+      "The people next door [[keep::keep]] bees in their garden.",
+      "One of my teachers [[speaks::speak]] four languages.",
+      "[[Does::do]] anybody [[know::know]] the Wi-Fi password?",
+      "My cousin, together with her parents, [[lives::live]] in Kazan.",
+      "Maths [[doesn't seem::not / seem]] difficult to me.",
+      "The police usually [[arrive::arrive]] very quickly.",
+      "Somebody in our building [[plays::play]] the piano every evening.",
+      "The children in this video [[don't speak::not / speak]] English.",
+      "Bad news [[travels::travel]] fast."
+     ]
+    }
+   ]
   },
-  /* ---------------- 4 ---------------- */
   {
-    n: 4, title: "Did You Know?", ru: "Удивительные факты: раскройте скобки",
-    tip: [
-      "he / she / it: She work<b>s</b>. · She <b>doesn't</b> work. · <b>Does</b> she work?",
-      "I / you / we / they: They work. · They <b>don't</b> work. · <b>Do</b> they work?",
-      "Краткий ответ: Yes, it <b>does</b>. / No, it <b>doesn't</b>."
-    ],
-    parts: [
-      { type: "gaps", label: "", ru: "Раскройте скобки: утверждение, отрицание или вопрос. Все факты настоящие!", en: "Put the verbs in the correct form. All the facts are true!",
-        items: [
-          "An octopus [[has::have]] three hearts.",
-          "Sharks [[don't have::not / have]] bones.",
-          "Light from the Sun [[takes::take]] about eight minutes to reach the Earth.",
-          "[[Does::do]] the Moon [[produce::produce]] its own light? — No, it [[doesn't]]. It [[reflects::reflect]] light from the Sun.",
-          "Koalas [[don't drink::not / drink]] much water. They [[get::get]] most of it from leaves.",
-          "A day on Venus [[lasts::last]] longer than a year on Venus.",
-          "Your heart [[beats::beat]] about 100,000 times a day.",
-          "Elephants [[don't jump::not / jump]].",
-          "How long [[does::do]] a giraffe [[sleep::sleep]] a day? — Only a few hours!",
-          "Honey [[doesn't go::not / go]] bad if you keep it in a closed jar.",
-          "Hummingbirds [[flap::flap]] their wings up to 80 times a second.",
-          "Why [[do::do]] onions [[make::make]] us cry? — They [[release::release]] a gas that [[irritates::irritate]] our eyes."
-        ] }
-    ]
+   "n": 4,
+   "title": "Did You Know?",
+   "ru": "Удивительные факты: раскройте скобки",
+   "tip": [
+    "he / she / it: She work<b>s</b>. · She <b>doesn't</b> work. · <b>Does</b> she work?",
+    "I / you / we / they: They work. · They <b>don't</b> work. · <b>Do</b> they work?",
+    "Краткий ответ: Yes, it <b>does</b>. / No, it <b>doesn't</b>."
+   ],
+   "parts": [
+    {
+     "type": "gaps",
+     "label": "",
+     "ru": "Раскройте скобки: утверждение, отрицание или вопрос. Все факты настоящие!",
+     "en": "Put the verbs in the correct form. All the facts are true!",
+     "items": [
+      "An octopus [[has::have]] three hearts.",
+      "Sharks [[don't have::not / have]] bones.",
+      "Light from the Sun [[takes::take]] about eight minutes to reach the Earth.",
+      "[[Does::do]] the Moon [[produce::produce]] its own light? — No, it [[doesn't]]. It [[reflects::reflect]] light from the Sun.",
+      "Koalas [[don't drink::not / drink]] much water. They [[get::get]] most of it from leaves.",
+      "A day on Venus [[lasts::last]] longer than a year on Venus.",
+      "Your heart [[beats::beat]] about 100,000 times a day.",
+      "Elephants [[don't jump::not / jump]].",
+      "How long [[does::do]] a giraffe [[sleep::sleep]] a day? — Only a few hours!",
+      "Honey [[doesn't go::not / go]] bad if you keep it in a closed jar.",
+      "Hummingbirds [[flap::flap]] their wings up to 80 times a second.",
+      "Why [[do::do]] onions [[make::make]] us cry? — They [[release::release]] a gas that [[irritates::irritate]] our eyes."
+     ]
+    }
+   ]
   },
-  /* ---------------- 5 ---------------- */
   {
-    n: 5, title: "Adverbs of Frequency I", ru: "Наречия частоты: шкала и место в предложении",
-    tip: [
-      "<b>ПЕРЕД</b> смысловым глаголом: She <b>always</b> reads. I <b>don't usually</b> drink coffee. <b>Do</b> you <b>often</b> travel?",
-      "<b>ПОСЛЕ</b> глагола be: He <b>is never</b> late. <b>Are</b> you <b>usually</b> tired?",
-      "<b>sometimes</b> можно поставить в начало или в конец: <b>Sometimes</b> I walk. I walk <b>sometimes</b>."
-    ],
-    parts: [
-      { type: "scale", label: "A", ru: "Расставьте наречия на шкале от 100% до 0%.", en: "Put the adverbs on the scale.",
-        words: ["always", "usually", "often", "sometimes", "rarely", "hardly ever", "never"],
-        marks: ["100%", "≈ 75%", "≈ 50%", "≈ 25%", "≈ 10%", "≈ 5%", "0%"] },
-      { type: "full", label: "B", ru: "Поставьте наречие в правильное место и перепишите предложение.", en: "Put the adverb in the correct place.",
-        items: [
-          { p: "I am late for school.", cue: "never", a: ["I am never late for school."] },
-          { p: "My sister checks her phone at dinner.", cue: "always", a: ["My sister always checks her phone at dinner."] },
-          { p: "We don't go out on school nights.", cue: "usually", a: ["We don't usually go out on school nights.", "Usually we don't go out on school nights.", "We usually don't go out on school nights."] },
-          { p: "Do you have breakfast at home?", cue: "always", a: ["Do you always have breakfast at home?"] },
-          { p: "Max is in a good mood in the morning.", cue: "rarely", a: ["Max is rarely in a good mood in the morning."] },
-          { p: "My parents argue about money.", cue: "hardly ever", a: ["My parents hardly ever argue about money."] },
-          { p: "Does your teacher give you tests on Mondays?", cue: "often", a: ["Does your teacher often give you tests on Mondays?"] },
-          { p: "Are you nervous before exams?", cue: "usually", a: ["Are you usually nervous before exams?"] },
-          { p: "He doesn't eat meat.", cue: "often", a: ["He doesn't often eat meat."] },
-          { p: "They are tired after training.", cue: "always", a: ["They are always tired after training."] },
-          { p: "Our cat sleeps on my bed.", cue: "sometimes", a: ["Our cat sometimes sleeps on my bed.", "Sometimes our cat sleeps on my bed.", "Our cat sleeps on my bed sometimes."] }
-        ] }
-    ]
+   "n": 5,
+   "title": "Adverbs of Frequency I",
+   "ru": "Наречия частоты: шкала и место в предложении",
+   "tip": [
+    "<b>ПЕРЕД</b> смысловым глаголом: She <b>always</b> reads. I <b>don't usually</b> drink coffee. <b>Do</b> you <b>often</b> travel?",
+    "<b>ПОСЛЕ</b> глагола be: He <b>is never</b> late. <b>Are</b> you <b>usually</b> tired?",
+    "<b>sometimes</b> можно поставить в начало или в конец: <b>Sometimes</b> I walk. I walk <b>sometimes</b>."
+   ],
+   "parts": [
+    {
+     "type": "scale",
+     "label": "A",
+     "ru": "Расставьте наречия на шкале от 100% до 0%.",
+     "en": "Put the adverbs on the scale.",
+     "words": [
+      "always",
+      "usually",
+      "often",
+      "sometimes",
+      "rarely",
+      "hardly ever",
+      "never"
+     ],
+     "marks": [
+      "100%",
+      "≈ 75%",
+      "≈ 50%",
+      "≈ 25%",
+      "≈ 10%",
+      "≈ 5%",
+      "0%"
+     ]
+    },
+    {
+     "type": "full",
+     "label": "B",
+     "ru": "Поставьте наречие в правильное место и перепишите предложение.",
+     "en": "Put the adverb in the correct place.",
+     "items": [
+      {
+       "p": "I am late for school.",
+       "cue": "never",
+       "a": [
+        "I am never late for school."
+       ]
+      },
+      {
+       "p": "My sister checks her phone at dinner.",
+       "cue": "always",
+       "a": [
+        "My sister always checks her phone at dinner."
+       ]
+      },
+      {
+       "p": "We don't go out on school nights.",
+       "cue": "usually",
+       "a": [
+        "We don't usually go out on school nights.",
+        "Usually we don't go out on school nights.",
+        "We usually don't go out on school nights."
+       ]
+      },
+      {
+       "p": "Do you have breakfast at home?",
+       "cue": "always",
+       "a": [
+        "Do you always have breakfast at home?"
+       ]
+      },
+      {
+       "p": "Max is in a good mood in the morning.",
+       "cue": "rarely",
+       "a": [
+        "Max is rarely in a good mood in the morning."
+       ]
+      },
+      {
+       "p": "My parents argue about money.",
+       "cue": "hardly ever",
+       "a": [
+        "My parents hardly ever argue about money."
+       ]
+      },
+      {
+       "p": "Does your teacher give you tests on Mondays?",
+       "cue": "often",
+       "a": [
+        "Does your teacher often give you tests on Mondays?"
+       ]
+      },
+      {
+       "p": "Are you nervous before exams?",
+       "cue": "usually",
+       "a": [
+        "Are you usually nervous before exams?"
+       ]
+      },
+      {
+       "p": "He doesn't eat meat.",
+       "cue": "often",
+       "a": [
+        "He doesn't often eat meat."
+       ]
+      },
+      {
+       "p": "They are tired after training.",
+       "cue": "always",
+       "a": [
+        "They are always tired after training."
+       ]
+      },
+      {
+       "p": "Our cat sleeps on my bed.",
+       "cue": "sometimes",
+       "a": [
+        "Our cat sometimes sleeps on my bed.",
+        "Sometimes our cat sleeps on my bed.",
+        "Our cat sleeps on my bed sometimes."
+       ]
+      }
+     ]
+    }
+   ]
   },
-  /* ---------------- 6 ---------------- */
   {
-    n: 6, title: "Adverbs of Frequency II", ru: "Как часто? Наречия частоты в речи",
-    tip: [
-      "<b>How often</b> <b>does</b> she…? — <b>every day / twice a week / once a month</b> (в конце предложения)",
-      "always · usually · often · sometimes · rarely · hardly ever · never",
-      "В переводе: «почти никогда» = <b>hardly ever</b>, «редко» = <b>rarely</b>"
-    ],
-    parts: [
-      { type: "gaps", label: "A", ru: "Прочитайте факты и впишите подходящее наречие частоты.", en: "Read the facts. Write the best adverb.",
-        bank: ["always", "usually", "often", "sometimes", "hardly ever", "never"],
-        items: [
-          "Liza goes to the gym every single day. → Liza [[always]] goes to the gym.",
-          "Tim plays chess once or twice a year. → Tim [[hardly ever / rarely]] plays chess.",
-          "Olga hates sweets and doesn't eat them at all. → Olga [[never]] eats sweets.",
-          "On most school days Mum drives me, but not every day. → Mum [[usually]] drives me to school.",
-          "Dan walks to school about half the time; the other days he takes the bus. → Dan [[sometimes]] walks to school.",
-          "Kirill goes swimming four or five times a week. → Kirill [[often]] goes swimming."
-        ] },
-      { type: "translate", label: "B", ru: "Переведите на английский язык.", en: "Translate into English.",
-        items: [
-          { p: "Она почти никогда не опаздывает.", a: ["She is hardly ever late."] },
-          { p: "Мой папа обычно не работает по субботам.", a: ["My (dad|father) doesn't usually work on Saturdays.", "My (dad|father) usually doesn't work on Saturdays."] },
-          { p: "Ты часто играешь в компьютерные игры?", a: ["Do you often play computer games?"] },
-          { p: "Как часто твоя сестра ходит в бассейн?", a: ["How often does your sister go to the (swimming |)pool?", "How often does your sister go swimming?"] },
-          { p: "Мы иногда ужинаем в кафе.", a: ["We sometimes have dinner (in|at) a (cafe|café).", "Sometimes we have dinner (in|at) a (cafe|café).", "We sometimes eat (dinner |)(in|at) a (cafe|café)."] },
-          { p: "Он всегда устаёт после тренировки.", a: ["He is always tired after training.", "He always gets tired after training."] },
-          { p: "Мой кот никогда не ест рыбу.", a: ["My cat never eats fish."] },
-          { p: "Она обычно делает уроки в библиотеке?", a: ["Does she usually do her homework in the library?"] }
-        ] },
-      { type: "survey", label: "C", ru: "Говорение (на уроке). Спросите партнёра и напишите о нём 3 предложения: She hardly ever… He usually…", en: "Ask your partner: How often do you…?",
-        items: ["…eat breakfast?", "…read paper books?", "…argue with your family?", "…go to bed after midnight?", "…check your phone in class?", "…do sport?"] }
-    ]
+   "n": 6,
+   "title": "Adverbs of Frequency II",
+   "ru": "Как часто? Наречия частоты в речи",
+   "tip": [
+    "<b>How often</b> <b>does</b> she…? — <b>every day / twice a week / once a month</b> (в конце предложения)",
+    "always · usually · often · sometimes · rarely · hardly ever · never",
+    "В переводе: «почти никогда» = <b>hardly ever</b>, «редко» = <b>rarely</b>"
+   ],
+   "parts": [
+    {
+     "type": "gaps",
+     "label": "A",
+     "ru": "Прочитайте факты и впишите подходящее наречие частоты.",
+     "en": "Read the facts. Write the best adverb.",
+     "bank": [
+      "always",
+      "usually",
+      "often",
+      "sometimes",
+      "hardly ever",
+      "never"
+     ],
+     "items": [
+      "Liza goes to the gym every single day. → Liza [[always]] goes to the gym.",
+      "Tim plays chess once or twice a year. → Tim [[hardly ever / rarely]] plays chess.",
+      "Olga hates sweets and doesn't eat them at all. → Olga [[never]] eats sweets.",
+      "On most school days Mum drives me, but not every day. → Mum [[usually]] drives me to school.",
+      "Dan walks to school about half the time; the other days he takes the bus. → Dan [[sometimes]] walks to school.",
+      "Kirill goes swimming four or five times a week. → Kirill [[often]] goes swimming.",
+      "Anna eats porridge for breakfast five or six days a week, but not every day. → Anna [[usually]] eats porridge for breakfast.",
+      "Grandpa doesn't like planes and doesn't fly at all. → Grandpa [[never]] flies.",
+      "Sasha reads comics now and then, about once a week. → Sasha [[sometimes]] reads comics.",
+      "Mark is late for school only two or three times a year. → Mark is [[rarely / hardly ever]] late for school."
+     ]
+    },
+    {
+     "type": "translate",
+     "label": "B",
+     "ru": "Переведите на английский язык.",
+     "en": "Translate into English.",
+     "items": [
+      {
+       "p": "Она почти никогда не опаздывает.",
+       "a": [
+        "She is hardly ever late."
+       ]
+      },
+      {
+       "p": "Мой папа обычно не работает по субботам.",
+       "a": [
+        "My (dad|father) doesn't usually work on Saturdays.",
+        "My (dad|father) usually doesn't work on Saturdays."
+       ]
+      },
+      {
+       "p": "Ты часто играешь в компьютерные игры?",
+       "a": [
+        "Do you often play computer games?"
+       ]
+      },
+      {
+       "p": "Как часто твоя сестра ходит в бассейн?",
+       "a": [
+        "How often does your sister go to the (swimming |)pool?",
+        "How often does your sister go swimming?"
+       ]
+      },
+      {
+       "p": "Мы иногда ужинаем в кафе.",
+       "a": [
+        "We sometimes have dinner (in|at) a (cafe|café).",
+        "Sometimes we have dinner (in|at) a (cafe|café).",
+        "We sometimes eat (dinner |)(in|at) a (cafe|café)."
+       ]
+      },
+      {
+       "p": "Он всегда устаёт после тренировки.",
+       "a": [
+        "He is always tired after training.",
+        "He always gets tired after training."
+       ]
+      },
+      {
+       "p": "Мой кот никогда не ест рыбу.",
+       "a": [
+        "My cat never eats fish."
+       ]
+      },
+      {
+       "p": "Она обычно делает уроки в библиотеке?",
+       "a": [
+        "Does she usually do her homework in the library?"
+       ]
+      },
+      {
+       "p": "Я никогда не пью кофе.",
+       "a": [
+        "I never drink coffee."
+       ]
+      },
+      {
+       "p": "Мы редко смотрим телевизор.",
+       "a": [
+        "We (rarely|seldom|hardly ever) watch (TV|television)."
+       ]
+      }
+     ]
+    },
+    {
+     "type": "survey",
+     "label": "C",
+     "ru": "Говорение (на уроке). Спросите партнёра и напишите о нём 3 предложения: She hardly ever… He usually…",
+     "en": "Ask your partner: How often do you…?",
+     "items": [
+      "…eat breakfast?",
+      "…read paper books?",
+      "…argue with your family?",
+      "…go to bed after midnight?",
+      "…check your phone in class?",
+      "…do sport?"
+     ]
+    }
+   ]
   },
-  /* ---------------- 7 ---------------- */
   {
-    n: 7, title: "Fact Check", ru: "Отрицания и вопросы",
-    profile: {
-      name: "Mia Carter", lines: [
-        "15 years old, lives in <b>Bristol</b>",
-        "lives with her <b>mum</b> and her twin brother <b>Jack</b>",
-        "pet: a rabbit called <b>Toast</b> (he sleeps in the kitchen)",
-        "speaks English and <b>French</b>",
-        "goes climbing <b>twice a week</b>; bakes cakes for her friends",
-        "walks the neighbours' dogs on <b>Saturdays</b>",
-        "hates early mornings 😴",
-        "Jack plays the <b>drums</b>; Mum works at a <b>hospital</b>"
-      ] },
-    tip: [
-      "Исправляем: <b>doesn't + V</b>, затем верный факт: She <b>doesn't live</b> in London. She <b>lives</b> in Bristol.",
-      "Вопрос к подлежащему <b>без does</b>: <b>Who plays</b> the drums?",
-      "Вопрос к остальным членам <b>с does</b>: <b>What does</b> Jack <b>play</b>?"
-    ],
-    parts: [
-      { type: "full", label: "A", ru: "Прочитайте анкету Мии. Исправьте неверные утверждения: отрицание + правильный факт.", en: "Correct the false sentences.",
-        items: [
-          { p: "Mia lives in London.", a: ["(Mia|She) doesn't live in London. She lives in Bristol."] },
-          { p: "She lives with her dad.", a: ["(Mia|She) doesn't live with her dad. She lives with her (mum|mom) and (her twin brother|her brother|Jack|her twin brother Jack)."] },
-          { p: "Mia and Jack have a dog.", a: ["(Mia and Jack|They) don't have a dog. They have a rabbit."] },
-          { p: "Mia likes early mornings.", a: ["(Mia|She) doesn't like early mornings. She hates them."] },
-          { p: "She walks the neighbours' dogs on Sundays.", a: ["(Mia|She) doesn't walk the neighbours' dogs on Sundays. She walks them on Saturdays.", "(Mia|She) doesn't walk the (neighbours'|neighbors') dogs on Sundays. She walks (them|the dogs) on Saturdays."] },
-          { p: "Mia speaks Spanish.", a: ["(Mia|She) doesn't speak Spanish. She speaks French."] }
-        ] },
-      { type: "full", label: "B", ru: "Задайте вопрос к подчёркнутой части. Внимание: вопрос к подлежащему (кто? что?) задаётся без does!", en: "Ask about the underlined words.",
-        items: [
-          { p: "<u>Mia</u> bakes cakes for her friends.", a: ["Who bakes cakes for her friends?"] },
-          { p: "Mia bakes <u>cakes</u> for her friends.", a: ["What does (Mia|she) bake for her friends?"] },
-          { p: "<u>Jack</u> plays the drums.", a: ["Who plays the drums?"] },
-          { p: "Jack plays <u>the drums</u>.", a: ["What does (Jack|he) play?"] },
-          { p: "Toast sleeps <u>in the kitchen</u>.", a: ["Where does (Toast|he|it) sleep?"] },
-          { p: "Mia goes climbing <u>twice a week</u>.", a: ["How often does (Mia|she) go climbing?"] },
-          { p: "Mia's mum works <u>at a hospital</u>.", a: ["Where does Mia's (mum|mom) work?", "Where does her (mum|mom) work?"] }
-        ] }
+   "n": 7,
+   "title": "Fact Check",
+   "ru": "Отрицания и вопросы",
+   "profile": {
+    "name": "Mia Carter",
+    "lines": [
+     "15 years old, lives in <b>Bristol</b>",
+     "lives with her <b>mum</b> and her twin brother <b>Jack</b>",
+     "pet: a rabbit called <b>Toast</b> (he sleeps in the kitchen)",
+     "speaks English and <b>French</b>",
+     "goes climbing <b>twice a week</b>; bakes cakes for her friends",
+     "walks the neighbours' dogs on <b>Saturdays</b>",
+     "hates early mornings 😴",
+     "Jack plays the <b>drums</b>; Mum works at a <b>hospital</b>"
     ]
+   },
+   "tip": [
+    "Исправляем: <b>doesn't + V</b>, затем верный факт: She <b>doesn't live</b> in London. She <b>lives</b> in Bristol.",
+    "Вопрос к подлежащему <b>без does</b>: <b>Who plays</b> the drums?",
+    "Вопрос к остальным членам <b>с does</b>: <b>What does</b> Jack <b>play</b>?"
+   ],
+   "parts": [
+    {
+     "type": "full",
+     "label": "A",
+     "ru": "Прочитайте анкету Мии. Исправьте неверные утверждения: отрицание + правильный факт.",
+     "en": "Correct the false sentences.",
+     "items": [
+      {
+       "p": "Mia lives in London.",
+       "a": [
+        "(Mia|She) doesn't live in London. She lives in Bristol."
+       ]
+      },
+      {
+       "p": "She lives with her dad.",
+       "a": [
+        "(Mia|She) doesn't live with her dad. She lives with her (mum|mom) and (her twin brother|her brother|Jack|her twin brother Jack)."
+       ]
+      },
+      {
+       "p": "Mia and Jack have a dog.",
+       "a": [
+        "(Mia and Jack|They) don't have a dog. They have a rabbit."
+       ]
+      },
+      {
+       "p": "Mia likes early mornings.",
+       "a": [
+        "(Mia|She) doesn't like early mornings. She hates them."
+       ]
+      },
+      {
+       "p": "She walks the neighbours' dogs on Sundays.",
+       "a": [
+        "(Mia|She) doesn't walk the neighbours' dogs on Sundays. She walks them on Saturdays.",
+        "(Mia|She) doesn't walk the (neighbours'|neighbors') dogs on Sundays. She walks (them|the dogs) on Saturdays."
+       ]
+      },
+      {
+       "p": "Mia speaks Spanish.",
+       "a": [
+        "(Mia|She) doesn't speak Spanish. She speaks French."
+       ]
+      },
+      {
+       "p": "Mia goes climbing once a week.",
+       "a": [
+        "(Mia|She) doesn't go climbing once a week. She goes (climbing |)twice a week."
+       ]
+      },
+      {
+       "p": "Jack plays the guitar.",
+       "a": [
+        "(Jack|He) doesn't play the guitar. He plays the drums."
+       ]
+      },
+      {
+       "p": "Mia's mum works at a school.",
+       "a": [
+        "(Mia's|Her) (mum|mom) doesn't work at a school. She works at a hospital."
+       ]
+      },
+      {
+       "p": "Toast sleeps in the garden.",
+       "a": [
+        "(Toast|He|It) doesn't sleep in the garden. (He|It) sleeps in the kitchen."
+       ]
+      }
+     ]
+    },
+    {
+     "type": "full",
+     "label": "B",
+     "ru": "Задайте вопрос к подчёркнутой части. Внимание: вопрос к подлежащему (кто? что?) задаётся без does!",
+     "en": "Ask about the underlined words.",
+     "items": [
+      {
+       "p": "<u>Mia</u> bakes cakes for her friends.",
+       "a": [
+        "Who bakes cakes for her friends?"
+       ]
+      },
+      {
+       "p": "Mia bakes <u>cakes</u> for her friends.",
+       "a": [
+        "What does (Mia|she) bake for her friends?"
+       ]
+      },
+      {
+       "p": "<u>Jack</u> plays the drums.",
+       "a": [
+        "Who plays the drums?"
+       ]
+      },
+      {
+       "p": "Jack plays <u>the drums</u>.",
+       "a": [
+        "What does (Jack|he) play?"
+       ]
+      },
+      {
+       "p": "Toast sleeps <u>in the kitchen</u>.",
+       "a": [
+        "Where does (Toast|he|it) sleep?"
+       ]
+      },
+      {
+       "p": "Mia goes climbing <u>twice a week</u>.",
+       "a": [
+        "How often does (Mia|she) go climbing?"
+       ]
+      },
+      {
+       "p": "Mia's mum works <u>at a hospital</u>.",
+       "a": [
+        "Where does Mia's (mum|mom) work?",
+        "Where does her (mum|mom) work?"
+       ]
+      },
+      {
+       "p": "Mia lives <u>in Bristol</u>.",
+       "a": [
+        "Where does (Mia|she) live?"
+       ]
+      },
+      {
+       "p": "Mia walks the neighbours' dogs <u>on Saturdays</u>.",
+       "a": [
+        "When does (Mia|she) walk the (neighbours'|neighbors') dogs?",
+        "When does (Mia|she) walk (the dogs|them)?"
+       ]
+      },
+      {
+       "p": "<u>Mia's mum</u> works at a hospital.",
+       "a": [
+        "Who works at a hospital?"
+       ]
+      }
+     ]
+    }
+   ]
   },
-  /* ---------------- 8 ---------------- */
   {
-    n: 8, title: "Lost in Translation", ru: "Перевод с русского на английский",
-    tip: [
-      "В русском нет do / does, а в английском они <b>обязательны</b> в вопросе и отрицании.",
-      "«Где работает твоя мама?» → Where <b>does</b> your mum <b>work</b>?",
-      "«Кто живёт…?» → <b>Who lives</b>…? (без does)"
-    ],
-    parts: [
-      { type: "translate", label: "A", ru: "Переведите предложения.", en: "Translate the sentences.",
-        items: [
-          { p: "Мой брат не любит рано вставать.", a: ["My brother doesn't like (getting up|to get up|waking up) early."] },
-          { p: "Где работает твоя мама?", a: ["Where does your (mum|mom|mother) work?"] },
-          { p: "Она говорит по-английски, но не говорит по-немецки.", a: ["She speaks English(,|) but (she |)doesn't speak German."] },
-          { p: "Кто живёт в этом доме?", a: ["Who lives in this house?"] },
-          { p: "Твой друг занимается спортом?", a: ["Does your friend do (sport|sports)?"] },
-          { p: "Наш учитель никогда не кричит на нас.", a: ["Our teacher never (shouts|yells) at us."] },
-          { p: "Сколько стоит этот рюкзак?", a: ["How much does this (backpack|rucksack) cost?", "How much is this (backpack|rucksack)?"] },
-          { p: "Мои родители не смотрят телевизор, а бабушка смотрит его каждый вечер.", a: ["My parents don't watch TV(,|) but my (granny|grandma|grandmother) watches it every evening."] },
-          { p: "Что означает это слово?", a: ["What does this word mean?"] },
-          { p: "Урок начинается в 8:30 и заканчивается в 9:15.", a: ["The lesson (starts|begins) at 8:30 and (finishes|ends) at 9:15."] }
-        ] },
-      { type: "translate", label: "B", ru: "Переведите диалог.", en: "Translate the dialogue.",
-        items: [
-          { p: "— Чем занимается твоя сестра?", a: ["What does your sister do?"] },
-          { p: "— Она работает в IT-компании и пишет код для мобильных приложений.", a: ["She works (for|at|in) an IT company and (she |)writes code for mobile (apps|applications)."] },
-          { p: "— Ей нравится её работа?", a: ["Does she like her job?", "Does she like her work?"] },
-          { p: "— Да, очень. Но она не любит долгие встречи.", a: ["Yes(,|) (a lot|very much). But she doesn't like long meetings."] },
-          { p: "— Она работает из дома?", a: ["Does she work from home?"] },
-          { p: "— Нет. Она ездит в офис на метро каждый день.", a: ["No(,|) (she doesn't|she does not|). She (goes|travels|gets) to the office by (metro|underground|subway) every day.", "No(,|) (she doesn't|she does not|). She takes the (metro|underground|subway) to the office every day."] }
-        ] }
-    ]
+   "n": 8,
+   "title": "Lost in Translation",
+   "ru": "Перевод с русского на английский",
+   "tip": [
+    "В русском нет do / does, а в английском они <b>обязательны</b> в вопросе и отрицании.",
+    "«Где работает твоя мама?» → Where <b>does</b> your mum <b>work</b>?",
+    "«Кто живёт…?» → <b>Who lives</b>…? (без does)"
+   ],
+   "parts": [
+    {
+     "type": "translate",
+     "label": "A",
+     "ru": "Переведите предложения.",
+     "en": "Translate the sentences.",
+     "items": [
+      {
+       "p": "Мой брат не любит рано вставать.",
+       "a": [
+        "My brother doesn't like (getting up|to get up|waking up) early."
+       ]
+      },
+      {
+       "p": "Где работает твоя мама?",
+       "a": [
+        "Where does your (mum|mom|mother) work?"
+       ]
+      },
+      {
+       "p": "Она говорит по-английски, но не говорит по-немецки.",
+       "a": [
+        "She speaks English(,|) but (she |)doesn't speak German."
+       ]
+      },
+      {
+       "p": "Кто живёт в этом доме?",
+       "a": [
+        "Who lives in this house?"
+       ]
+      },
+      {
+       "p": "Твой друг занимается спортом?",
+       "a": [
+        "Does your friend do (sport|sports)?"
+       ]
+      },
+      {
+       "p": "Наш учитель никогда не кричит на нас.",
+       "a": [
+        "Our teacher never (shouts|yells) at us."
+       ]
+      },
+      {
+       "p": "Сколько стоит этот рюкзак?",
+       "a": [
+        "How much does this (backpack|rucksack) cost?",
+        "How much is this (backpack|rucksack)?"
+       ]
+      },
+      {
+       "p": "Мои родители не смотрят телевизор, а бабушка смотрит его каждый вечер.",
+       "a": [
+        "My parents don't watch TV(,|) but my (granny|grandma|grandmother) watches it every evening."
+       ]
+      },
+      {
+       "p": "Что означает это слово?",
+       "a": [
+        "What does this word mean?"
+       ]
+      },
+      {
+       "p": "Урок начинается в 8:30 и заканчивается в 9:15.",
+       "a": [
+        "The lesson (starts|begins) at 8:30 and (finishes|ends) at 9:15."
+       ]
+      }
+     ]
+    },
+    {
+     "type": "translate",
+     "label": "B",
+     "ru": "Переведите диалог.",
+     "en": "Translate the dialogue.",
+     "items": [
+      {
+       "p": "— Чем занимается твоя сестра?",
+       "a": [
+        "What does your sister do?"
+       ]
+      },
+      {
+       "p": "— Она работает в IT-компании и пишет код для мобильных приложений.",
+       "a": [
+        "She works (for|at|in) an IT company and (she |)writes code for mobile (apps|applications)."
+       ]
+      },
+      {
+       "p": "— Ей нравится её работа?",
+       "a": [
+        "Does she like her job?",
+        "Does she like her work?"
+       ]
+      },
+      {
+       "p": "— Да, очень. Но она не любит долгие встречи.",
+       "a": [
+        "Yes(,|) (a lot|very much). But she doesn't like long meetings."
+       ]
+      },
+      {
+       "p": "— Она работает из дома?",
+       "a": [
+        "Does she work from home?"
+       ]
+      },
+      {
+       "p": "— Нет. Она ездит в офис на метро каждый день.",
+       "a": [
+        "No(,|) (she doesn't|she does not|). She (goes|travels|gets) to the office by (metro|underground|subway) every day.",
+        "No(,|) (she doesn't|she does not|). She takes the (metro|underground|subway) to the office every day."
+       ]
+      },
+      {
+       "p": "— Во сколько она начинает работу?",
+       "a": [
+        "What time does she start (work|her work|working)?",
+        "When does she start (work|her work|working)?"
+       ]
+      },
+      {
+       "p": "— Она начинает в девять и заканчивает в шесть.",
+       "a": [
+        "She starts at (nine|9) and finishes at (six|6).",
+        "She starts (work |)at (nine|9) and finishes at (six|6)."
+       ]
+      },
+      {
+       "p": "— А что она делает по выходным?",
+       "a": [
+        "(And |)what does she do (at the weekend|at weekends|on weekends|on the weekend|at the weekends)?"
+       ]
+      },
+      {
+       "p": "— Она играет в теннис и ходит в кино с друзьями.",
+       "a": [
+        "She plays tennis and goes to the (cinema|movies) with (her |)friends."
+       ]
+      }
+     ]
+    }
+   ]
   },
-  /* ---------------- 9 ---------------- */
   {
-    n: 9, title: "ОГЭ-формат: The Night Baker", ru: "Текст с пропусками в формате ОГЭ",
-    tip: [
-      "Прочитайте весь текст, а потом заполняйте пропуски.",
-      "Каждый раз спрашивайте себя: <b>кто</b> делает? он/она → <b>-s</b>; они → без -s.",
-      "NOT + глагол → don't / doesn't + глагол. DO в начале вопроса → Do / Does."
-    ],
-    parts: [
-      { type: "oge", label: "", ru: "Преобразуйте слова справа так, чтобы они грамматически соответствовали содержанию текста. Все глаголы — в Present Simple.", en: "Use the words on the right to complete the text.",
-        start: 1,
-        items: [
-          { t: "Leo is sixteen. He [[lives]] above a small bakery in York with his family.", w: "LIVE" },
-          { t: "Their day [[begins]] when most people are still asleep.", w: "BEGIN" },
-          { t: "Leo's dad [[gets]] up at three o'clock in the morning to make bread.", w: "GET" },
-          { t: "Leo [[doesn't help]] him on school days,", w: "NOT HELP" },
-          { t: "but at the weekends he [[works]] in the bakery too.", w: "WORK" },
-          { t: "\"My friends often [[ask]] me how I can get up so early,\" Leo says.", w: "ASK" },
-          { t: "\"But I [[don't mind]] it at all. I love the smell of fresh bread!\"", w: "NOT MIND" },
-          { t: "His mum [[runs]] the shop and knows every customer by name.", w: "RUN" },
-          { t: "\"[[Do]] you want the usual?\" she asks an old man every morning.", w: "DO" },
-          { t: "He always [[smiles]] and says, \"Of course! Why change a good thing?\"", w: "SMILE" }
-        ] }
-    ]
+   "n": 9,
+   "title": "ОГЭ-формат: The Night Baker",
+   "ru": "Текст с пропусками в формате ОГЭ",
+   "tip": [
+    "Прочитайте весь текст, а потом заполняйте пропуски.",
+    "Каждый раз спрашивайте себя: <b>кто</b> делает? он/она → <b>-s</b>; они → без -s.",
+    "NOT + глагол → don't / doesn't + глагол. DO в начале вопроса → Do / Does."
+   ],
+   "parts": [
+    {
+     "type": "oge",
+     "label": "",
+     "ru": "Преобразуйте слова справа так, чтобы они грамматически соответствовали содержанию текста. Все глаголы — в Present Simple.",
+     "en": "Use the words on the right to complete the text.",
+     "start": 1,
+     "items": [
+      {
+       "t": "Leo is sixteen. He [[lives]] above a small bakery in York with his family.",
+       "w": "LIVE"
+      },
+      {
+       "t": "Their day [[begins]] when most people are still asleep.",
+       "w": "BEGIN"
+      },
+      {
+       "t": "Leo's dad [[gets]] up at three o'clock in the morning to make bread.",
+       "w": "GET"
+      },
+      {
+       "t": "Leo [[doesn't help]] him on school days,",
+       "w": "NOT HELP"
+      },
+      {
+       "t": "but at the weekends he [[works]] in the bakery too.",
+       "w": "WORK"
+      },
+      {
+       "t": "\"My friends often [[ask]] me how I can get up so early,\" Leo says.",
+       "w": "ASK"
+      },
+      {
+       "t": "\"But I [[don't mind]] it at all. I love the smell of fresh bread!\"",
+       "w": "NOT MIND"
+      },
+      {
+       "t": "His mum [[runs]] the shop and knows every customer by name.",
+       "w": "RUN"
+      },
+      {
+       "t": "\"[[Do]] you want the usual?\" she asks an old man every morning.",
+       "w": "DO"
+      },
+      {
+       "t": "He always [[smiles]] and says, \"Of course! Why change a good thing?\"",
+       "w": "SMILE"
+      }
+     ]
+    }
+   ]
   },
-  /* ---------------- 10 ---------------- */
   {
-    n: 10, title: "ОГЭ-формат: Grandma the Gamer", ru: "Текст с пропусками в формате ОГЭ",
-    tip: [
-      "BE в Present Simple: I <b>am</b>, he/she/it <b>is</b>, we/you/they <b>are</b>.",
-      "Подлежащее во множественном числе (her teammates) → глагол без -s.",
-      "Краткий ответ: Yes, she <b>does</b>."
-    ],
-    parts: [
-      { type: "oge", label: "", ru: "Преобразуйте слова справа так, чтобы они грамматически соответствовали содержанию текста. Все глаголы — в Present Simple.", en: "Use the words on the right to complete the text.",
-        start: 1,
-        items: [
-          { t: "Most grandmothers [[knit]] or watch TV in the evening.", w: "KNIT" },
-          { t: "My grandma Vera [[doesn't do]] either of these things.", w: "NOT DO" },
-          { t: "She [[is]] seventy-two, and she plays online games every night!", w: "BE" },
-          { t: "Her teammates [[come]] from five different countries,", w: "COME" },
-          { t: "and they [[talk]] to each other in English.", w: "TALK" },
-          { t: "\"[[Does]] she really understand everything they say?\" people ask me.", w: "DO" },
-          { t: "Yes, she [[does]]. Her English is better than mine!", w: "DO" },
-          { t: "Grandma [[doesn't worry]] about her age. \"Age is just a number,\" she says.", w: "NOT WORRY" },
-          { t: "Every Sunday she [[teaches]] me how to win at strategy games.", w: "TEACH" },
-          { t: "And my little brother [[hopes]] to beat her one day.", w: "HOPE" }
-        ] }
-    ]
+   "n": 10,
+   "title": "ОГЭ-формат: Grandma the Gamer",
+   "ru": "Текст с пропусками в формате ОГЭ",
+   "tip": [
+    "BE в Present Simple: I <b>am</b>, he/she/it <b>is</b>, we/you/they <b>are</b>.",
+    "Подлежащее во множественном числе (her teammates) → глагол без -s.",
+    "Краткий ответ: Yes, she <b>does</b>."
+   ],
+   "parts": [
+    {
+     "type": "oge",
+     "label": "",
+     "ru": "Преобразуйте слова справа так, чтобы они грамматически соответствовали содержанию текста. Все глаголы — в Present Simple.",
+     "en": "Use the words on the right to complete the text.",
+     "start": 1,
+     "items": [
+      {
+       "t": "Most grandmothers [[knit]] or watch TV in the evening.",
+       "w": "KNIT"
+      },
+      {
+       "t": "My grandma Vera [[doesn't do]] either of these things.",
+       "w": "NOT DO"
+      },
+      {
+       "t": "She [[is]] seventy-two, and she plays online games every night!",
+       "w": "BE"
+      },
+      {
+       "t": "Her teammates [[come]] from five different countries,",
+       "w": "COME"
+      },
+      {
+       "t": "and they [[talk]] to each other in English.",
+       "w": "TALK"
+      },
+      {
+       "t": "\"[[Does]] she really understand everything they say?\" people ask me.",
+       "w": "DO"
+      },
+      {
+       "t": "Yes, she [[does]]. Her English is better than mine!",
+       "w": "DO"
+      },
+      {
+       "t": "Grandma [[doesn't worry]] about her age. \"Age is just a number,\" she says.",
+       "w": "NOT WORRY"
+      },
+      {
+       "t": "Every Sunday she [[teaches]] me how to win at strategy games.",
+       "w": "TEACH"
+      },
+      {
+       "t": "And my little brother [[hopes]] to beat her one day.",
+       "w": "HOPE"
+      }
+     ]
+    }
+   ]
   }
-  ]
+ ]
 };
 
 // Rules ("Правила") and marker games ("Волшебные слова") for every topic.

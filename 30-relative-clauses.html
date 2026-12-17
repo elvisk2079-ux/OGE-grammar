@@ -233,182 +233,492 @@ nav.tabs button.spec[aria-current="true"] .num{background:var(--green);color:var
 </style>
 <div class="wrap backbar" style="padding-block:14px 0"><a href="index.html" style="color:var(--deep);font-family:var(--display);font-weight:800;text-decoration:none">← Все темы</a> &nbsp;·&nbsp; <a href="pdf/30-relative-clauses.pdf" style="color:var(--deep);font-family:var(--display);font-weight:800;text-decoration:none">PDF для печати</a></div><div class="wrap" id="app"></div>
 <script>window.PS_DATA = {
-  title: "Relative Clauses",
-  subtitle: "10 страниц практики · уровень B1–B1+ · подготовка к ОГЭ",
-  pages: [
+ "title": "Relative Clauses",
+ "subtitle": "10 страниц практики · уровень B1–B1+ · подготовка к ОГЭ",
+ "pages": [
   {
-    n: 1, title: "Who or Which?", ru: "Люди или предметы",
-    tip: ["<b>who</b> — люди · <b>which</b> — предметы, животные · <b>that</b> — и то, и другое",
-          "The girl <b>who</b> lives next door… · The book <b>which</b> I'm reading…"],
-    parts: [
-      { type: "gaps", label: "", ru: "Вставьте who или which.", en: "who or which?",
-        items: ["The man [[who]] lives next door is a pilot.",
-                "This is the book [[which]] I told you about.",
-                "I have a friend [[who]] speaks five languages.",
-                "The cake [[which]] Mum made was delicious.",
-                "Do you know the girl [[who]] is talking to Tom?",
-                "We stayed in a hotel [[which]] had a big pool.",
-                "The dog [[which]] bit me belongs to our neighbour.",
-                "A dentist is a person [[who]] looks after your teeth.",
-                "Where are the keys [[which]] were on the table?",
-                "The students [[who]] studied hard passed the exam."] }
-    ]
+   "n": 1,
+   "title": "Who or Which?",
+   "ru": "Люди или предметы",
+   "tip": [
+    "<b>who</b> — люди · <b>which</b> — предметы, животные · <b>that</b> — и то, и другое",
+    "The girl <b>who</b> lives next door… · The book <b>which</b> I'm reading…"
+   ],
+   "parts": [
+    {
+     "type": "gaps",
+     "label": "",
+     "ru": "Вставьте who или which.",
+     "en": "who or which?",
+     "items": [
+      "The man [[who]] lives next door is a pilot.",
+      "This is the book [[which]] I told you about.",
+      "I have a friend [[who]] speaks five languages.",
+      "The cake [[which]] Mum made was delicious.",
+      "Do you know the girl [[who]] is talking to Tom?",
+      "We stayed in a hotel [[which]] had a big pool.",
+      "The dog [[which]] bit me belongs to our neighbour.",
+      "A dentist is a person [[who]] looks after your teeth.",
+      "Where are the keys [[which]] were on the table?",
+      "The students [[who]] studied hard passed the exam."
+     ]
+    }
+   ]
   },
   {
-    n: 2, title: "Whose, Where, When", ru: "чей · где · когда",
-    tip: ["<b>whose</b> — чей: the boy <b>whose</b> dog is lost",
-          "<b>where</b> — где (место): the house <b>where</b> I was born",
-          "<b>when</b> — когда (время): the day <b>when</b> we met"],
-    parts: [
-      { type: "gaps", label: "", ru: "Вставьте who, which, whose, where или when.", en: "Choose the relative word.",
-        bank: ["who","which","whose","where","when"],
-        items: ["This is the café [[where]] we first met.",
-                "That's the girl [[whose]] brother is a famous footballer.",
-                "I'll never forget the day [[when]] I got my first dog.",
-                "The woman [[who]] teaches us maths is very kind.",
-                "Is this the town [[where]] your grandparents live?",
-                "He's the boy [[whose]] bike was stolen.",
-                "The film [[which]] we watched last night was scary.",
-                "Summer is the season [[when]] we go to the sea.",
-                "That's the man [[whose]] car is parked outside our house.",
-                "The shop [[where]] I buy my books has closed."] }
-    ]
+   "n": 2,
+   "title": "Whose, Where, When",
+   "ru": "чей · где · когда",
+   "tip": [
+    "<b>whose</b> — чей: the boy <b>whose</b> dog is lost",
+    "<b>where</b> — где (место): the house <b>where</b> I was born",
+    "<b>when</b> — когда (время): the day <b>when</b> we met"
+   ],
+   "parts": [
+    {
+     "type": "gaps",
+     "label": "",
+     "ru": "Вставьте who, which, whose, where или when.",
+     "en": "Choose the relative word.",
+     "bank": [
+      "who",
+      "which",
+      "whose",
+      "where",
+      "when"
+     ],
+     "items": [
+      "This is the café [[where]] we first met.",
+      "That's the girl [[whose]] brother is a famous footballer.",
+      "I'll never forget the day [[when]] I got my first dog.",
+      "The woman [[who]] teaches us maths is very kind.",
+      "Is this the town [[where]] your grandparents live?",
+      "He's the boy [[whose]] bike was stolen.",
+      "The film [[which]] we watched last night was scary.",
+      "Summer is the season [[when]] we go to the sea.",
+      "That's the man [[whose]] car is parked outside our house.",
+      "The shop [[where]] I buy my books has closed."
+     ]
+    }
+   ]
   },
   {
-    n: 3, title: "Join the Sentences", ru: "Соедините предложения",
-    tip: ["I have a friend. He lives in London. → I have a friend <b>who</b> lives in London.",
-          "This is the café. We met there. → This is the café <b>where</b> we met."],
-    parts: [
-      { type: "full", label: "", ru: "Соедините два предложения в одно.", en: "Join the sentences.",
-        items: [
-          { p: "I have a cousin. She lives in Canada.", a: ["I have a cousin who lives in Canada.", "I have a cousin that lives in Canada."] },
-          { p: "This is the phone. I bought it yesterday.", a: ["This is the phone (which|that|) I bought yesterday."] },
-          { p: "That's the park. We play football there.", a: ["That's the park where we play football.", "That is the park where we play football."] },
-          { p: "I know a boy. His father is an astronaut.", a: ["I know a boy whose father is an astronaut."] },
-          { p: "The film was boring. We saw it last night.", a: ["The film (which|that|) we saw last night was boring."] },
-          { p: "The woman is my aunt. She is wearing a red hat.", a: ["The woman who is wearing a red hat is my aunt.", "The woman that is wearing a red hat is my aunt."] },
-          { p: "I remember the day. We moved to this city then.", a: ["I remember the day when we moved to this city."] },
-          { p: "The girl is very clever. I sit next to her.", a: ["The girl (who|that|) I sit next to is very clever."] }
-        ] }
-    ]
+   "n": 3,
+   "title": "Join the Sentences",
+   "ru": "Соедините предложения",
+   "tip": [
+    "I have a friend. He lives in London. → I have a friend <b>who</b> lives in London.",
+    "This is the café. We met there. → This is the café <b>where</b> we met."
+   ],
+   "parts": [
+    {
+     "type": "full",
+     "label": "",
+     "ru": "Соедините два предложения в одно.",
+     "en": "Join the sentences.",
+     "items": [
+      {
+       "p": "I have a cousin. She lives in Canada.",
+       "a": [
+        "I have a cousin who lives in Canada.",
+        "I have a cousin that lives in Canada."
+       ]
+      },
+      {
+       "p": "This is the phone. I bought it yesterday.",
+       "a": [
+        "This is the phone (which|that|) I bought yesterday."
+       ]
+      },
+      {
+       "p": "That's the park. We play football there.",
+       "a": [
+        "That's the park where we play football.",
+        "That is the park where we play football."
+       ]
+      },
+      {
+       "p": "I know a boy. His father is an astronaut.",
+       "a": [
+        "I know a boy whose father is an astronaut."
+       ]
+      },
+      {
+       "p": "The film was boring. We saw it last night.",
+       "a": [
+        "The film (which|that|) we saw last night was boring."
+       ]
+      },
+      {
+       "p": "The woman is my aunt. She is wearing a red hat.",
+       "a": [
+        "The woman who is wearing a red hat is my aunt.",
+        "The woman that is wearing a red hat is my aunt."
+       ]
+      },
+      {
+       "p": "I remember the day. We moved to this city then.",
+       "a": [
+        "I remember the day when we moved to this city."
+       ]
+      },
+      {
+       "p": "The girl is very clever. I sit next to her.",
+       "a": [
+        "The girl (who|that|) I sit next to is very clever."
+       ]
+      },
+      {
+       "p": "This is the town. I was born there.",
+       "a": [
+        "This is the town where I was born."
+       ]
+      },
+      {
+       "p": "I met a man. His dog can dance.",
+       "a": [
+        "I met a man whose dog can dance."
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
-    n: 4, title: "Commas or Not?", ru: "Определяющие и описательные",
-    tip: ["Определяющие (нужны, чтобы понять, о ком речь) — <b>без запятых</b>, можно that",
-          "Описательные (доп. информация) — <b>с запятыми</b>, <b>that нельзя</b>: My mum, <b>who</b> is a doctor, …"],
-    parts: [
-      { type: "gaps", label: "", ru: "Выберите правильный вариант.", en: "Choose the correct option.",
-        items: ["My father, {{who|that}} is a doctor, works at night.",
-                "Moscow, {{which|that}} is the capital of Russia, is huge.",
-                "The book {{that|, that}} I'm reading now is very exciting.",
-                "Our teacher, {{whose|who's}} husband is a pilot, has been to many countries.",
-                "The Volga, {{which|that}} is the longest river in Europe, flows into the Caspian Sea.",
-                "The boy {{who|which}} won the race is my brother."] }
-    ]
+   "n": 4,
+   "title": "Commas or Not?",
+   "ru": "Определяющие и описательные",
+   "tip": [
+    "Определяющие (нужны, чтобы понять, о ком речь) — <b>без запятых</b>, можно that",
+    "Описательные (доп. информация) — <b>с запятыми</b>, <b>that нельзя</b>: My mum, <b>who</b> is a doctor, …"
+   ],
+   "parts": [
+    {
+     "type": "gaps",
+     "label": "",
+     "ru": "Выберите правильный вариант.",
+     "en": "Choose the correct option.",
+     "items": [
+      "My father, {{who|that}} is a doctor, works at night.",
+      "Moscow, {{which|that}} is the capital of Russia, is huge.",
+      "The book {{that|, that}} I'm reading now is very exciting.",
+      "Our teacher, {{whose|who's}} husband is a pilot, has been to many countries.",
+      "The Volga, {{which|that}} is the longest river in Europe, flows into the Caspian Sea.",
+      "The boy {{who|which}} won the race is my brother.",
+      "The cake {{that|, that}} Mum baked was delicious.",
+      "My grandma, {{who|that}} is 80, still goes skiing.",
+      "The girl {{whose|who's}} bag was stolen called the police.",
+      "Lake Baikal, {{which|that}} is in Siberia, is very deep."
+     ]
+    }
+   ]
   },
   {
-    n: 5, title: "Can We Leave It Out?", ru: "Когда можно опустить who / which / that",
-    tip: ["Можно, если после него <b>новое подлежащее</b>: The film (that) <b>we</b> saw was boring.",
-          "Нельзя, если это подлежащее: The girl <b>who called</b> me… (who обязательно)"],
-    parts: [
-      { type: "gaps", label: "", ru: "Можно ли опустить союзное слово? Впишите да или нет.", en: "Can we leave out the relative pronoun? (да / нет)",
-        items: ["The book <u>which</u> I bought is great. → [[да]]",
-                "The man <u>who</u> called you is my dad. → [[нет]]",
-                "The pizza <u>that</u> we ordered was cold. → [[да]]",
-                "The girl <u>who</u> lives upstairs plays the violin. → [[нет]]",
-                "The song <u>that</u> you sang was beautiful. → [[да]]",
-                "The bus <u>which</u> goes to the centre is number 5. → [[нет]]"] }
-    ]
+   "n": 5,
+   "title": "Can We Leave It Out?",
+   "ru": "Когда можно опустить who / which / that",
+   "tip": [
+    "Можно, если после него <b>новое подлежащее</b>: The film (that) <b>we</b> saw was boring.",
+    "Нельзя, если это подлежащее: The girl <b>who called</b> me… (who обязательно)"
+   ],
+   "parts": [
+    {
+     "type": "gaps",
+     "label": "",
+     "ru": "Можно ли опустить союзное слово? Впишите да или нет.",
+     "en": "Can we leave out the relative pronoun? (да / нет)",
+     "items": [
+      "The book <u>which</u> I bought is great. → [[да]]",
+      "The man <u>who</u> called you is my dad. → [[нет]]",
+      "The pizza <u>that</u> we ordered was cold. → [[да]]",
+      "The girl <u>who</u> lives upstairs plays the violin. → [[нет]]",
+      "The song <u>that</u> you sang was beautiful. → [[да]]",
+      "The bus <u>which</u> goes to the centre is number 5. → [[нет]]",
+      "The film <u>that</u> we watched was funny. → [[да]]",
+      "The dog <u>which</u> barks all night belongs to my neighbour. → [[нет]]",
+      "The teacher <u>who</u> we met yesterday is from London. → [[да]]",
+      "The man <u>who</u> fixed my bike was very kind. → [[нет]]"
+     ]
+    }
+   ]
   },
   {
-    n: 6, title: "Definitions", ru: "Дайте определение",
-    tip: ["A ... is a person <b>who</b>… · A ... is a thing <b>which</b>… · A ... is a place <b>where</b>…"],
-    parts: [
-      { type: "full", label: "", ru: "Дайте определение, используя who, which или where.", en: "Write definitions.",
-        items: [
-          { p: "a pilot / a person / fly planes", a: ["A pilot is a person who flies planes."] },
-          { p: "a library / a place / you can borrow books", a: ["A library is a place where you can borrow books."] },
-          { p: "a fridge / a machine / keeps food cold", a: ["A fridge is a machine (which|that) keeps food cold."] },
-          { p: "a vet / a doctor / treat animals", a: ["A vet is a doctor who treats animals."] },
-          { p: "a museum / a place / people can see old things", a: ["A museum is a place where people can see old things."] },
-          { p: "a dictionary / a book / explains words", a: ["A dictionary is a book (which|that) explains words."] }
-        ] }
-    ]
+   "n": 6,
+   "title": "Definitions",
+   "ru": "Дайте определение",
+   "tip": [
+    "A ... is a person <b>who</b>… · A ... is a thing <b>which</b>… · A ... is a place <b>where</b>…"
+   ],
+   "parts": [
+    {
+     "type": "full",
+     "label": "",
+     "ru": "Дайте определение, используя who, which или where.",
+     "en": "Write definitions.",
+     "items": [
+      {
+       "p": "a pilot / a person / fly planes",
+       "a": [
+        "A pilot is a person who flies planes."
+       ]
+      },
+      {
+       "p": "a library / a place / you can borrow books",
+       "a": [
+        "A library is a place where you can borrow books."
+       ]
+      },
+      {
+       "p": "a fridge / a machine / keeps food cold",
+       "a": [
+        "A fridge is a machine (which|that) keeps food cold."
+       ]
+      },
+      {
+       "p": "a vet / a doctor / treat animals",
+       "a": [
+        "A vet is a doctor who treats animals."
+       ]
+      },
+      {
+       "p": "a museum / a place / people can see old things",
+       "a": [
+        "A museum is a place where people can see old things."
+       ]
+      },
+      {
+       "p": "a dictionary / a book / explains words",
+       "a": [
+        "A dictionary is a book (which|that) explains words."
+       ]
+      },
+      {
+       "p": "a teacher / a person / teach children",
+       "a": [
+        "A teacher is a person who teaches children."
+       ]
+      },
+      {
+       "p": "a hospital / a place / doctors treat ill people",
+       "a": [
+        "A hospital is a place where doctors treat (ill|sick) people."
+       ]
+      },
+      {
+       "p": "a key / a thing / opens doors",
+       "a": [
+        "A key is a thing (which|that) opens doors."
+       ]
+      },
+      {
+       "p": "a baker / a person / make bread",
+       "a": [
+        "A baker is a person who makes bread."
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
-    n: 7, title: "Spot the Mistake", ru: "Найди и исправь ошибку",
-    tip: ["В каждом предложении <b>не больше одной</b> ошибки. Два предложения правильные."],
-    parts: [
-      { type: "errors", label: "", ru: "Нажмите на неправильное слово и впишите правильный вариант. Если ошибки нет, нажмите «Ошибки нет».", en: "Find and correct the mistake. Two sentences are correct.",
-        items: ["The man *which|who* lives here is a doctor.",
-                "The book *what|which* I read was boring.",
-                "The girl who *she|—* lives here is my friend.",
-                "This is the house *which|where* I was born.",
-                "The boy *who|whose* bike was stolen is crying.",
-                "I have a friend who speaks Chinese.",
-                "My mum, *that|who* is a teacher, loves books.",
-                "The film *who|which* we saw was great.",
-                "That's the café where we met.",
-                "The dog *who|which* barks all night belongs to my neighbour.",
-                "I remember the day *where|when* we met.",
-                "The cake which Mum made *it|—* was delicious.",
-                "The students *which|who* passed the test were happy.",
-                "This is the town *when|where* my grandma lives."] }
-    ]
+   "n": 7,
+   "title": "Spot the Mistake",
+   "ru": "Найди и исправь ошибку",
+   "tip": [
+    "В каждом предложении <b>не больше одной</b> ошибки. Два предложения правильные."
+   ],
+   "parts": [
+    {
+     "type": "errors",
+     "label": "",
+     "ru": "Нажмите на неправильное слово и впишите правильный вариант. Если ошибки нет, нажмите «Ошибки нет».",
+     "en": "Find and correct the mistake. Two sentences are correct.",
+     "items": [
+      "The man *which|who* lives here is a doctor.",
+      "The book *what|which* I read was boring.",
+      "The girl who *she|—* lives here is my friend.",
+      "This is the house *which|where* I was born.",
+      "The boy *who|whose* bike was stolen is crying.",
+      "I have a friend who speaks Chinese.",
+      "My mum, *that|who* is a teacher, loves books.",
+      "The film *who|which* we saw was great.",
+      "That's the café where we met.",
+      "The dog *who|which* barks all night belongs to my neighbour.",
+      "I remember the day *where|when* we met.",
+      "The cake which Mum made *it|—* was delicious.",
+      "The students *which|who* passed the test were happy.",
+      "This is the town *when|where* my grandma lives."
+     ]
+    }
+   ]
   },
   {
-    n: 8, title: "Lost in Translation", ru: "Перевод",
-    tip: ["«который» → who (люди) / which (предметы) / that",
-          "«чей» → whose · «где» → where · «когда» → when"],
-    parts: [
-      { type: "translate", label: "", ru: "Переведите на английский язык.", en: "Translate into English.",
-        items: [
-          { p: "Девочка, которая живёт рядом, — моя подруга.", a: ["The girl who lives next door is my friend.", "The girl that lives next door is my friend."] },
-          { p: "Это книга, которую я читаю.", a: ["This is the book (which|that|) I am reading.", "It is the book (which|that|) I am reading."] },
-          { p: "Это дом, где я родился.", a: ["This is the house where I was born."] },
-          { p: "Я знаю мальчика, чей папа — космонавт.", a: ["I know a boy whose (dad|father) is an (astronaut|cosmonaut)."] },
-          { p: "Фильм, который мы смотрели, был смешной.", a: ["The film (which|that|) we watched was funny.", "The (film|movie) (which|that|) we (watched|saw) was funny."] },
-          { p: "Мой брат, который живёт в Москве, — врач.", a: ["My brother, who lives in Moscow, is a doctor."] },
-          { p: "Я помню день, когда мы встретились.", a: ["I remember the day (when|) we met."] },
-          { p: "Врач — это человек, который лечит людей.", a: ["A doctor is a person who (treats|helps|cures) (people|sick people|ill people)."] }
-        ] }
-    ]
+   "n": 8,
+   "title": "Lost in Translation",
+   "ru": "Перевод",
+   "tip": [
+    "«который» → who (люди) / which (предметы) / that",
+    "«чей» → whose · «где» → where · «когда» → when"
+   ],
+   "parts": [
+    {
+     "type": "translate",
+     "label": "",
+     "ru": "Переведите на английский язык.",
+     "en": "Translate into English.",
+     "items": [
+      {
+       "p": "Девочка, которая живёт рядом, — моя подруга.",
+       "a": [
+        "The girl who lives next door is my friend.",
+        "The girl that lives next door is my friend."
+       ]
+      },
+      {
+       "p": "Это книга, которую я читаю.",
+       "a": [
+        "This is the book (which|that|) I am reading.",
+        "It is the book (which|that|) I am reading."
+       ]
+      },
+      {
+       "p": "Это дом, где я родился.",
+       "a": [
+        "This is the house where I was born."
+       ]
+      },
+      {
+       "p": "Я знаю мальчика, чей папа — космонавт.",
+       "a": [
+        "I know a boy whose (dad|father) is an (astronaut|cosmonaut)."
+       ]
+      },
+      {
+       "p": "Фильм, который мы смотрели, был смешной.",
+       "a": [
+        "The film (which|that|) we watched was funny.",
+        "The (film|movie) (which|that|) we (watched|saw) was funny."
+       ]
+      },
+      {
+       "p": "Мой брат, который живёт в Москве, — врач.",
+       "a": [
+        "My brother, who lives in Moscow, is a doctor."
+       ]
+      },
+      {
+       "p": "Я помню день, когда мы встретились.",
+       "a": [
+        "I remember the day (when|) we met."
+       ]
+      },
+      {
+       "p": "Врач — это человек, который лечит людей.",
+       "a": [
+        "A doctor is a person who (treats|helps|cures) (people|sick people|ill people)."
+       ]
+      },
+      {
+       "p": "Это магазин, где я покупаю хлеб.",
+       "a": [
+        "This is the shop where I buy bread."
+       ]
+      },
+      {
+       "p": "Мальчик, который выиграл, — мой брат.",
+       "a": [
+        "The boy who won is my brother.",
+        "The boy that won is my brother."
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
-    n: 9, title: "Text: The Man Who Planted Trees", ru: "Текст: вставьте союзные слова",
-    tip: ["who / which / whose / where / when — по смыслу."],
-    parts: [
-      { type: "gaps", label: "", ru: "Выберите правильное слово.", en: "Choose the correct word.",
-        items: ["Jadav Payeng is a man {{who|which}} lives in India.",
-                "In 1979, when he was sixteen, he found many snakes {{which|who}} had died on a sandy island.",
-                "The island was a place {{where|when}} no trees grew.",
-                "He decided to plant trees there — the trees {{which|who}} would give the animals shade.",
-                "Payeng, {{whose|who}} work took more than 30 years, created a forest of 550 hectares.",
-                "Today elephants, tigers and rhinos live in the forest {{which|where}} he planted.",
-                "People {{who|which}} visit the forest call it \"Molai Forest\" after his nickname.",
-                "2015 was the year {{when|where}} he received an important award from the government."] }
-    ]
+   "n": 9,
+   "title": "Text: The Man Who Planted Trees",
+   "ru": "Текст: вставьте союзные слова",
+   "tip": [
+    "who / which / whose / where / when — по смыслу."
+   ],
+   "parts": [
+    {
+     "type": "gaps",
+     "label": "",
+     "ru": "Выберите правильное слово.",
+     "en": "Choose the correct word.",
+     "items": [
+      "Jadav Payeng is a man {{who|which}} lives in India.",
+      "In 1979, when he was sixteen, he found many snakes {{which|who}} had died on a sandy island.",
+      "The island was a place {{where|when}} no trees grew.",
+      "He decided to plant trees there — the trees {{which|who}} would give the animals shade.",
+      "Payeng, {{whose|who}} work took more than 30 years, created a forest of 550 hectares.",
+      "Today elephants, tigers and rhinos live in the forest {{which|where}} he planted.",
+      "People {{who|which}} visit the forest call it \"Molai Forest\" after his nickname.",
+      "Payeng is a farmer {{who|which}} still lives near his forest.",
+      "2015 was the year {{when|where}} he received an important award from the government.",
+      "Now Payeng has a dream {{which|where}} is very simple: to plant a new forest."
+     ]
+    }
+   ]
   },
   {
-    n: 10, title: "ОГЭ-формат: The Girl Who Loved Books", ru: "Текст с пропусками в формате ОГЭ",
-    tip: ["Придаточные предложения + разные формы слов.",
-          "Подлежащее he / she → глагол с -s; степени: OLD → oldest."],
-    parts: [
-      { type: "oge", label: "", ru: "Преобразуйте слова справа так, чтобы они грамматически соответствовали содержанию текста.", en: "Use the words on the right to complete the text.",
-        items: [
-          { t: "There is a small library in our town which [[opened]] in 1905.", w: "OPEN" },
-          { t: "It is the [[oldest]] building on our street.", w: "OLD" },
-          { t: "The woman who [[works]] there is called Anna Petrovna.", w: "WORK" },
-          { t: "She knows every book which [[has]] ever been on the shelves.", w: "HAVE" },
-          { t: "Children whose parents are busy often come to [[her]] after school.", w: "SHE" },
-          { t: "She reads [[stories]] to them and helps them with their homework.", w: "STORY" },
-          { t: "Last year the library [[was]] almost closed because there was no money.", w: "BE" },
-          { t: "But the people who live in our town [[collected]] money to save it.", w: "COLLECT" },
-          { t: "Now it is [[busier]] than ever.", w: "BUSY" }
-        ] }
-    ]
+   "n": 10,
+   "title": "ОГЭ-формат: The Girl Who Loved Books",
+   "ru": "Текст с пропусками в формате ОГЭ",
+   "tip": [
+    "Придаточные предложения + разные формы слов.",
+    "Подлежащее he / she → глагол с -s; степени: OLD → oldest."
+   ],
+   "parts": [
+    {
+     "type": "oge",
+     "label": "",
+     "ru": "Преобразуйте слова справа так, чтобы они грамматически соответствовали содержанию текста.",
+     "en": "Use the words on the right to complete the text.",
+     "items": [
+      {
+       "t": "There is a small library in our town which [[opened]] in 1905.",
+       "w": "OPEN"
+      },
+      {
+       "t": "It is the [[oldest]] building on our street.",
+       "w": "OLD"
+      },
+      {
+       "t": "The woman who [[works]] there is called Anna Petrovna.",
+       "w": "WORK"
+      },
+      {
+       "t": "She knows every book which [[has]] ever been on the shelves.",
+       "w": "HAVE"
+      },
+      {
+       "t": "Children whose parents are busy often come to [[her]] after school.",
+       "w": "SHE"
+      },
+      {
+       "t": "She reads [[stories]] to them and helps them with their homework.",
+       "w": "STORY"
+      },
+      {
+       "t": "Last year the library [[was]] almost closed because there was no money.",
+       "w": "BE"
+      },
+      {
+       "t": "But the people who live in our town [[collected]] money to save it.",
+       "w": "COLLECT"
+      },
+      {
+       "t": "Now it is [[busier]] than ever.",
+       "w": "BUSY"
+      }
+     ]
+    }
+   ]
   }
-  ]
+ ]
 };
 
 // Rules ("Правила") and marker games ("Волшебные слова") for every topic.

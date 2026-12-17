@@ -233,194 +233,607 @@ nav.tabs button.spec[aria-current="true"] .num{background:var(--green);color:var
 </style>
 <div class="wrap backbar" style="padding-block:14px 0"><a href="index.html" style="color:var(--deep);font-family:var(--display);font-weight:800;text-decoration:none">← Все темы</a> &nbsp;·&nbsp; <a href="pdf/16-used-to.pdf" style="color:var(--deep);font-family:var(--display);font-weight:800;text-decoration:none">PDF для печати</a></div><div class="wrap" id="app"></div>
 <script>window.PS_DATA = {
-  title: "Used to · Would · Be used to",
-  subtitle: "10 страниц практики · уровень B1–B1+ · подготовка к ОГЭ",
-  pages: [
+ "title": "Used to · Would · Be used to",
+ "subtitle": "10 страниц практики · уровень B1–B1+ · подготовка к ОГЭ",
+ "pages": [
   {
-    n: 1, title: "Then and Now", ru: "used to + V: раньше, но не сейчас",
-    tip: ["<b>used to + V</b> — привычки и состояния в прошлом, которых больше нет",
-          "<b>−</b> didn't <b>use</b> to + V · <b>?</b> Did you <b>use</b> to + V? (без -d!)"],
-    parts: [
-      { type: "full", label: "", ru: "Напишите, как было раньше. Используйте used to или didn't use to.", en: "Write sentences with used to.",
-        items: [
-          { p: "Now I don't eat sweets. (eat a lot of sweets)", a: ["I used to eat a lot of sweets."] },
-          { p: "Now my dad doesn't smoke. (smoke)", a: ["He used to smoke.", "My (dad|father) used to smoke."] },
-          { p: "Now Anna likes fish. (not like fish)", a: ["She didn't use to like fish.", "Anna didn't use to like fish."] },
-          { p: "Now we live in a flat. (live in a house)", a: ["We used to live in a house."] },
-          { p: "Now Tom has short hair. (have long hair)", a: ["He used to have long hair.", "Tom used to have long hair."] },
-          { p: "Now I get up early. (not get up early)", a: ["I didn't use to get up early."] },
-          { p: "Now my sister wears glasses. (not wear glasses)", a: ["She didn't use to wear glasses.", "My sister didn't use to wear glasses."] },
-          { p: "Now there is a shopping centre here. (be a park here)", a: ["There used to be a park here."] }
-        ] }
-    ]
+   "n": 1,
+   "title": "Then and Now",
+   "ru": "used to + V: раньше, но не сейчас",
+   "tip": [
+    "<b>used to + V</b> — привычки и состояния в прошлом, которых больше нет",
+    "<b>−</b> didn't <b>use</b> to + V · <b>?</b> Did you <b>use</b> to + V? (без -d!)"
+   ],
+   "parts": [
+    {
+     "type": "full",
+     "label": "",
+     "ru": "Напишите, как было раньше. Используйте used to или didn't use to.",
+     "en": "Write sentences with used to.",
+     "items": [
+      {
+       "p": "Now I don't eat sweets. (eat a lot of sweets)",
+       "a": [
+        "I used to eat a lot of sweets."
+       ]
+      },
+      {
+       "p": "Now my dad doesn't smoke. (smoke)",
+       "a": [
+        "He used to smoke.",
+        "My (dad|father) used to smoke."
+       ]
+      },
+      {
+       "p": "Now Anna likes fish. (not like fish)",
+       "a": [
+        "She didn't use to like fish.",
+        "Anna didn't use to like fish."
+       ]
+      },
+      {
+       "p": "Now we live in a flat. (live in a house)",
+       "a": [
+        "We used to live in a house."
+       ]
+      },
+      {
+       "p": "Now Tom has short hair. (have long hair)",
+       "a": [
+        "He used to have long hair.",
+        "Tom used to have long hair."
+       ]
+      },
+      {
+       "p": "Now I get up early. (not get up early)",
+       "a": [
+        "I didn't use to get up early."
+       ]
+      },
+      {
+       "p": "Now my sister wears glasses. (not wear glasses)",
+       "a": [
+        "She didn't use to wear glasses.",
+        "My sister didn't use to wear glasses."
+       ]
+      },
+      {
+       "p": "Now there is a shopping centre here. (be a park here)",
+       "a": [
+        "There used to be a park here."
+       ]
+      },
+      {
+       "p": "Now Max plays the guitar. (not play any instrument)",
+       "a": [
+        "(He|Max) didn't use to play any (musical |)instrument(s|)."
+       ]
+      },
+      {
+       "p": "Now my grandparents live in the city. (live in a village)",
+       "a": [
+        "(They|My grandparents) used to live in a village."
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
-    n: 2, title: "Did You Use To…?", ru: "Вопросы с used to",
-    tip: ["<b>Did</b> you <b>use to</b> + V? — Yes, I did. / No, I didn't.",
-          "What <b>did</b> you <b>use to</b> play when you were little?"],
-    parts: [
-      { type: "full", label: "A", ru: "Задайте вопрос с used to.", en: "Make questions with used to.",
-        items: [
-          { p: "you / walk to school", a: ["Did you use to walk to school?"] },
-          { p: "your parents / read you stories", a: ["Did your parents use to read (to you|you stories|stories to you)?", "Did your parents use to read you stories?"] },
-          { p: "what / you / want to be", a: ["What did you use to want to be?"] },
-          { p: "where / your family / live", a: ["Where did your family use to live?"] },
-          { p: "you / be afraid of the dark", a: ["Did you use to be afraid of the dark?"] }
-        ] },
-      { type: "gaps", label: "B", ru: "Краткие ответы.", en: "Short answers.",
-        items: ["Did you use to play with dolls? — No, [[I didn't]].",
-                "Did your brother use to have a bike? — Yes, [[he did]].",
-                "Did they use to live in Omsk? — Yes, [[they did]]."] }
-    ]
+   "n": 2,
+   "title": "Did You Use To…?",
+   "ru": "Вопросы с used to",
+   "tip": [
+    "<b>Did</b> you <b>use to</b> + V? — Yes, I did. / No, I didn't.",
+    "What <b>did</b> you <b>use to</b> play when you were little?"
+   ],
+   "parts": [
+    {
+     "type": "full",
+     "label": "A",
+     "ru": "Задайте вопрос с used to.",
+     "en": "Make questions with used to.",
+     "items": [
+      {
+       "p": "you / walk to school",
+       "a": [
+        "Did you use to walk to school?"
+       ]
+      },
+      {
+       "p": "your parents / read you stories",
+       "a": [
+        "Did your parents use to read (to you|you stories|stories to you)?",
+        "Did your parents use to read you stories?"
+       ]
+      },
+      {
+       "p": "what / you / want to be",
+       "a": [
+        "What did you use to want to be?"
+       ]
+      },
+      {
+       "p": "where / your family / live",
+       "a": [
+        "Where did your family use to live?"
+       ]
+      },
+      {
+       "p": "you / be afraid of the dark",
+       "a": [
+        "Did you use to be afraid of the dark?"
+       ]
+      },
+      {
+       "p": "your grandma / make jam",
+       "a": [
+        "Did your (grandma|grandmother|granny) use to make jam?"
+       ]
+      },
+      {
+       "p": "what / you / watch on TV",
+       "a": [
+        "What did you use to watch on TV?"
+       ]
+      },
+      {
+       "p": "you / have a pet",
+       "a": [
+        "Did you use to have a pet?"
+       ]
+      },
+      {
+       "p": "where / you / spend your summers",
+       "a": [
+        "Where did you use to spend your summers?"
+       ]
+      },
+      {
+       "p": "your dad / play football",
+       "a": [
+        "Did your (dad|father) use to play football?"
+       ]
+      }
+     ]
+    },
+    {
+     "type": "gaps",
+     "label": "B",
+     "ru": "Краткие ответы.",
+     "en": "Short answers.",
+     "items": [
+      "Did you use to play with dolls? — No, [[I didn't]].",
+      "Did your brother use to have a bike? — Yes, [[he did]].",
+      "Did they use to live in Omsk? — Yes, [[they did]].",
+      "Did your grandma use to make jam? — Yes, [[she did]].",
+      "Did you use to have a pet? — No, [[I didn't]].",
+      "Did your dad use to play football? — Yes, [[he did]].",
+      "Did your parents use to work at the factory? — No, [[they didn't]].",
+      "Did the old cinema use to show cartoons? — Yes, [[it did]].",
+      "Did you and your brother use to fight? — Yes, [[we did]].",
+      "Did your sister use to wear glasses? — No, [[she didn't]]."
+     ]
+    }
+   ]
   },
   {
-    n: 3, title: "Used to or Would?", ru: "Действия и состояния",
-    tip: ["<b>would + V</b> — повторяющиеся <b>действия</b> в прошлом: Grandma would tell me stories.",
-          "<b>used to</b> — и действия, и <b>состояния</b> (have, be, like, live, know)",
-          "✓ I used to have a dog. ✗ I would have a dog."],
-    parts: [
-      { type: "gaps", label: "", ru: "Выберите правильный вариант. Помните: would — только для действий.", en: "Choose the correct option.",
-        items: ["When I was little, I {{used to have|would have}} a big brown dog.",
-                "Every summer we {{would go|would be}} to the seaside.",
-                "My grandad {{used to be|would be}} a pilot.",
-                "In the evenings Grandma {{would read|would know}} us fairy tales.",
-                "We {{used to live|would live}} in a small village.",
-                "I {{used to love|would love}} chocolate ice cream when I was a kid.",
-                "Every morning Dad {{would make|would have}} pancakes for breakfast.",
-                "There {{used to be|would be}} a cinema on this street."] }
-    ]
+   "n": 3,
+   "title": "Used to or Would?",
+   "ru": "Действия и состояния",
+   "tip": [
+    "<b>would + V</b> — повторяющиеся <b>действия</b> в прошлом: Grandma would tell me stories.",
+    "<b>used to</b> — и действия, и <b>состояния</b> (have, be, like, live, know)",
+    "✓ I used to have a dog. ✗ I would have a dog."
+   ],
+   "parts": [
+    {
+     "type": "gaps",
+     "label": "",
+     "ru": "Выберите правильный вариант. Помните: would — только для действий.",
+     "en": "Choose the correct option.",
+     "items": [
+      "When I was little, I {{used to have|would have}} a big brown dog.",
+      "Every summer we {{would go|would be}} to the seaside.",
+      "My grandad {{used to be|would be}} a pilot.",
+      "In the evenings Grandma {{would read|would know}} us fairy tales.",
+      "We {{used to live|would live}} in a small village.",
+      "I {{used to love|would love}} chocolate ice cream when I was a kid.",
+      "Every morning Dad {{would make|would have}} pancakes for breakfast.",
+      "There {{used to be|would be}} a cinema on this street.",
+      "When I was a child, I {{used to know|would know}} the names of all the dinosaurs.",
+      "On Sundays we {{would visit|would like}} our grandparents."
+     ]
+    }
+   ]
   },
   {
-    n: 4, title: "Be Used To", ru: "Быть привычным к чему-то",
-    tip: ["<b>be used to + V-ing / сущ.</b> — привычно, нормально для меня",
-          "I <b>am used to getting</b> up early. She <b>isn't used to</b> the cold.",
-          "После to — <b>V-ing</b>, не V!"],
-    parts: [
-      { type: "gaps", label: "", ru: "Раскройте скобки: be used to + V-ing.", en: "Use be used to + -ing.",
-        items: ["I [[am used to getting::get]] up at six. I do it every day.",
-                "My grandma [[isn't used to using::not / use]] a smartphone.",
-                "Are you [[used to living::live]] in a big city now?",
-                "We [[are used to walking::walk]] a lot — we don't have a car.",
-                "He's from Spain, so he [[isn't used to::not / be used to]] cold winters.",
-                "Teachers [[are used to answering::answer]] lots of questions.",
-                "I [[wasn't used to wearing::not / wear]] a uniform at my old school."] }
-    ]
+   "n": 4,
+   "title": "Be Used To",
+   "ru": "Быть привычным к чему-то",
+   "tip": [
+    "<b>be used to + V-ing / сущ.</b> — привычно, нормально для меня",
+    "I <b>am used to getting</b> up early. She <b>isn't used to</b> the cold.",
+    "После to — <b>V-ing</b>, не V!"
+   ],
+   "parts": [
+    {
+     "type": "gaps",
+     "label": "",
+     "ru": "Раскройте скобки: be used to + V-ing.",
+     "en": "Use be used to + -ing.",
+     "items": [
+      "I [[am used to getting::get]] up at six. I do it every day.",
+      "My grandma [[isn't used to using::not / use]] a smartphone.",
+      "Are you [[used to living::live]] in a big city now?",
+      "We [[are used to walking::walk]] a lot — we don't have a car.",
+      "He's from Spain, so he [[isn't used to::not / be used to]] cold winters.",
+      "Teachers [[are used to answering::answer]] lots of questions.",
+      "I [[wasn't used to wearing::not / wear]] a uniform at my old school.",
+      "My dad [[is used to working::work]] at night.",
+      "I [[am not used to eating::not / eat]] such spicy food.",
+      "The children from the north [[are used to::be used to]] cold weather."
+     ]
+    }
+   ]
   },
   {
-    n: 5, title: "Get Used To", ru: "Привыкать к чему-то",
-    tip: ["<b>get used to + V-ing / сущ.</b> — постепенно привыкать",
-          "I'm <b>getting used to</b> my new school. You'll soon <b>get used to</b> it."],
-    parts: [
-      { type: "gaps", label: "", ru: "Маша переехала в Лондон. Раскройте скобки: get used to + V-ing / сущ.", en: "Use get used to.",
-        items: ["At first, Masha couldn't [[get used to driving::drive]] on the left.",
-                "Now she [[is getting used to::get]] the food.",
-                "It took her a month to [[get used to speaking::speak]] English all day.",
-                "\"You'll soon [[get used to::get]] the rain,\" her friend said.",
-                "She [[has got used to::get]] her new school and loves it."] },
-      { type: "full", label: "B", ru: "Переведите на английский язык.", en: "Translate.",
-        items: [
-          { p: "Я никак не могу привыкнуть к новой школе.", a: ["I can't get used to (my|the) new school."] },
-          { p: "Ты скоро привыкнешь.", a: ["You will soon get used to it.", "You'll soon get used to it."] }
-        ] }
-    ]
+   "n": 5,
+   "title": "Get Used To",
+   "ru": "Привыкать к чему-то",
+   "tip": [
+    "<b>get used to + V-ing / сущ.</b> — постепенно привыкать",
+    "I'm <b>getting used to</b> my new school. You'll soon <b>get used to</b> it."
+   ],
+   "parts": [
+    {
+     "type": "gaps",
+     "label": "",
+     "ru": "Маша переехала в Лондон. Раскройте скобки: get used to + V-ing / сущ.",
+     "en": "Use get used to.",
+     "items": [
+      "At first, Masha couldn't [[get used to driving::drive]] on the left.",
+      "Now she [[is getting used to::get]] the food.",
+      "It took her a month to [[get used to speaking::speak]] English all day.",
+      "\"You'll soon [[get used to::get]] the rain,\" her friend said.",
+      "She [[has got used to::get]] her new school and loves it.",
+      "She [[is getting used to living::live]] in a big city.",
+      "At first she couldn't [[get used to::get]] the English weather.",
+      "Now she [[has got used to taking / has gotten used to taking::take]] the underground.",
+      "Her parents [[are getting used to talking / have got used to talking::talk]] to her on video calls.",
+      "Soon she [[will get used to::get]] everything!"
+     ]
+    },
+    {
+     "type": "full",
+     "label": "B",
+     "ru": "Переведите на английский язык.",
+     "en": "Translate.",
+     "items": [
+      {
+       "p": "Я никак не могу привыкнуть к новой школе.",
+       "a": [
+        "I can't get used to (my|the) new school."
+       ]
+      },
+      {
+       "p": "Ты скоро привыкнешь.",
+       "a": [
+        "You will soon get used to it.",
+        "You'll soon get used to it."
+       ]
+      },
+      {
+       "p": "Я привыкаю к новому городу.",
+       "a": [
+        "I am getting used to (the|my|this) new (city|town)."
+       ]
+      },
+      {
+       "p": "Она быстро привыкла к школьной форме.",
+       "a": [
+        "She quickly got used to (the|her|wearing the|wearing a|wearing her) school uniform.",
+        "She got used to (the|her|wearing the|wearing a|wearing her) school uniform quickly."
+       ]
+      },
+      {
+       "p": "Мы никак не можем привыкнуть к холоду.",
+       "a": [
+        "We (just |still |)(can't|cannot) get used to the cold."
+       ]
+      },
+      {
+       "p": "Я привык вставать рано.",
+       "a": [
+        "I (have got|have gotten|got) used to getting up early.",
+        "I am used to getting up early."
+       ]
+      },
+      {
+       "p": "Тебе нужно привыкнуть к новому учителю.",
+       "a": [
+        "You (need to|have to|must) get used to (the|your) new teacher."
+       ]
+      },
+      {
+       "p": "Он не может привыкнуть к жизни в большом городе.",
+       "a": [
+        "He (can't|cannot) get used to (living|life) in a big city."
+       ]
+      },
+      {
+       "p": "Сколько времени тебе понадобилось, чтобы привыкнуть к этому?",
+       "a": [
+        "How long did it take you to get used to (it|this|that)?"
+       ]
+      },
+      {
+       "p": "Мои родители уже привыкли к моей музыке.",
+       "a": [
+        "My parents have (already |)(got|gotten) used to my music( already|).",
+        "My parents are (already |)used to my music( already|)."
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
-    n: 6, title: "Three Similar Phrases", ru: "used to · be used to · get used to",
-    tip: ["I <b>used to</b> live in a village. — раньше жил (сейчас нет)",
-          "I <b>am used to</b> living in a village. — привык жить",
-          "I'm <b>getting used to</b> living in a city. — привыкаю"],
-    parts: [
-      { type: "gaps", label: "", ru: "Выберите правильный вариант.", en: "Choose the correct option.",
-        items: ["I {{used to play|am used to playing}} the violin, but I stopped two years ago.",
-                "She lives in Norway, so she {{is used to|used to}} the cold.",
-                "Don't worry about your new job. You'll soon {{get used to|used to}} it.",
-                "My parents {{used to be|are used to being}} teachers. Now they run a café.",
-                "I {{am used to getting|used to get}} up early — I do it every day.",
-                "It's hard to {{get used to working|used to work}} at night.",
-                "Did you {{use to|used to}} have long hair?",
-                "We {{didn't use to|weren't used to}} have a TV when I was a child."] }
-    ]
+   "n": 6,
+   "title": "Three Similar Phrases",
+   "ru": "used to · be used to · get used to",
+   "tip": [
+    "I <b>used to</b> live in a village. — раньше жил (сейчас нет)",
+    "I <b>am used to</b> living in a village. — привык жить",
+    "I'm <b>getting used to</b> living in a city. — привыкаю"
+   ],
+   "parts": [
+    {
+     "type": "gaps",
+     "label": "",
+     "ru": "Выберите правильный вариант.",
+     "en": "Choose the correct option.",
+     "items": [
+      "I {{used to play|am used to playing}} the violin, but I stopped two years ago.",
+      "She lives in Norway, so she {{is used to|used to}} the cold.",
+      "Don't worry about your new job. You'll soon {{get used to|used to}} it.",
+      "My parents {{used to be|are used to being}} teachers. Now they run a café.",
+      "I {{am used to getting|used to get}} up early — I do it every day.",
+      "It's hard to {{get used to working|used to work}} at night.",
+      "Did you {{use to|used to}} have long hair?",
+      "We {{didn't use to|weren't used to}} have a TV when I was a child.",
+      "We {{used to go|are used to going}} camping every summer, but now we go to the seaside.",
+      "My grandma lives alone, so she {{is used to|used to}} being on her own."
+     ]
+    }
+   ]
   },
   {
-    n: 7, title: "Spot the Mistake", ru: "Найди и исправь ошибку",
-    tip: ["В каждом предложении <b>не больше одной</b> ошибки. Два предложения правильные.",
-          "didn't / did … <b>use</b> to · be / get used to + <b>V-ing</b>"],
-    parts: [
-      { type: "errors", label: "", ru: "Нажмите на неправильное слово и впишите правильный вариант. Если ошибки нет, нажмите «Ошибки нет».", en: "Find and correct the mistake. Two sentences are correct.",
-        items: ["I *use|used* to play football when I was a child.",
-                "Did you *used|use* to live here?",
-                "She didn't *used|use* to like vegetables.",
-                "I'm used to *get|getting* up early.",
-                "He is getting used to *live|living* alone.",
-                "We used to *going|go* camping every summer.",
-                "My grandad would *told|tell* us stories every evening.",
-                "I used to have a cat called Tiger.",
-                "They *are|—* used to live in Sochi before.",
-                "Are you used to the noise?",
-                "She *use|used* to be very shy.",
-                "Did he use to *smoked|smoke*?",
-                "I can't get used to *eat|eating* so late.",
-                "There *use|used* to be a lake here."] }
-    ]
+   "n": 7,
+   "title": "Spot the Mistake",
+   "ru": "Найди и исправь ошибку",
+   "tip": [
+    "В каждом предложении <b>не больше одной</b> ошибки. Два предложения правильные.",
+    "didn't / did … <b>use</b> to · be / get used to + <b>V-ing</b>"
+   ],
+   "parts": [
+    {
+     "type": "errors",
+     "label": "",
+     "ru": "Нажмите на неправильное слово и впишите правильный вариант. Если ошибки нет, нажмите «Ошибки нет».",
+     "en": "Find and correct the mistake. Two sentences are correct.",
+     "items": [
+      "I *use|used* to play football when I was a child.",
+      "Did you *used|use* to live here?",
+      "She didn't *used|use* to like vegetables.",
+      "I'm used to *get|getting* up early.",
+      "He is getting used to *live|living* alone.",
+      "We used to *going|go* camping every summer.",
+      "My grandad would *told|tell* us stories every evening.",
+      "I used to have a cat called Tiger.",
+      "They *are|—* used to live in Sochi before.",
+      "Are you used to the noise?",
+      "She *use|used* to be very shy.",
+      "Did he use to *smoked|smoke*?",
+      "I can't get used to *eat|eating* so late.",
+      "There *use|used* to be a lake here."
+     ]
+    }
+   ]
   },
   {
-    n: 8, title: "Lost in Translation", ru: "Перевод",
-    tip: ["«Раньше я…» → I <b>used to</b>…",
-          "«Я привык…» → I <b>am used to</b> + V-ing",
-          "«Привыкнуть к…» → <b>get used to</b>"],
-    parts: [
-      { type: "translate", label: "", ru: "Переведите на английский язык.", en: "Translate into English.",
-        items: [
-          { p: "Раньше я боялся собак.", a: ["I used to be (afraid|scared) of dogs."] },
-          { p: "Раньше здесь был парк.", a: ["There used to be a park here."] },
-          { p: "Ты раньше занимался спортом?", a: ["Did you use to do (sport|sports)?"] },
-          { p: "Мой папа раньше не пил кофе.", a: ["My (dad|father) didn't use to drink coffee."] },
-          { p: "Я привык рано вставать.", a: ["I am used to getting up early."] },
-          { p: "Она не привыкла к такой погоде.", a: ["She isn't used to (such|this) weather.", "She is not used to (such|this) weather."] },
-          { p: "Я постепенно привыкаю к новой школе.", a: ["I am (slowly|gradually|) getting used to (my|the) new school."] },
-          { p: "Каждое лето бабушка пекла нам пироги (используйте would).", a: ["Every summer (Grandma|my grandma|granny|my granny) would bake (us pies|pies for us).", "(Grandma|My grandma|Granny|My granny) would bake (us pies|pies for us) every summer."] }
-        ] }
-    ]
+   "n": 8,
+   "title": "Lost in Translation",
+   "ru": "Перевод",
+   "tip": [
+    "«Раньше я…» → I <b>used to</b>…",
+    "«Я привык…» → I <b>am used to</b> + V-ing",
+    "«Привыкнуть к…» → <b>get used to</b>"
+   ],
+   "parts": [
+    {
+     "type": "translate",
+     "label": "",
+     "ru": "Переведите на английский язык.",
+     "en": "Translate into English.",
+     "items": [
+      {
+       "p": "Раньше я боялся собак.",
+       "a": [
+        "I used to be (afraid|scared) of dogs."
+       ]
+      },
+      {
+       "p": "Раньше здесь был парк.",
+       "a": [
+        "There used to be a park here."
+       ]
+      },
+      {
+       "p": "Ты раньше занимался спортом?",
+       "a": [
+        "Did you use to do (sport|sports)?"
+       ]
+      },
+      {
+       "p": "Мой папа раньше не пил кофе.",
+       "a": [
+        "My (dad|father) didn't use to drink coffee."
+       ]
+      },
+      {
+       "p": "Я привык рано вставать.",
+       "a": [
+        "I am used to getting up early."
+       ]
+      },
+      {
+       "p": "Она не привыкла к такой погоде.",
+       "a": [
+        "She isn't used to (such|this) weather.",
+        "She is not used to (such|this) weather."
+       ]
+      },
+      {
+       "p": "Я постепенно привыкаю к новой школе.",
+       "a": [
+        "I am (slowly|gradually|) getting used to (my|the) new school."
+       ]
+      },
+      {
+       "p": "Каждое лето бабушка пекла нам пироги (используйте would).",
+       "a": [
+        "Every summer (Grandma|my grandma|granny|my granny) would bake (us pies|pies for us).",
+        "(Grandma|My grandma|Granny|My granny) would bake (us pies|pies for us) every summer."
+       ]
+      },
+      {
+       "p": "Раньше мы жили в деревне.",
+       "a": [
+        "We used to live in a village."
+       ]
+      },
+      {
+       "p": "Он никак не может привыкнуть к новой работе.",
+       "a": [
+        "He (just |still |)(can't|cannot) get used to (his|the) new job."
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
-    n: 9, title: "ОГЭ-формат: How Phones Changed", ru: "Текст с пропусками в формате ОГЭ",
-    tip: ["used to + V; be / get used to + V-ing.",
-          "Сравнение: BIG → bigger; существительные: PERSON → people."],
-    parts: [
-      { type: "oge", label: "", ru: "Преобразуйте слова справа так, чтобы они грамматически соответствовали содержанию текста.", en: "Use the words on the right to complete the text.",
-        items: [
-          { t: "Forty years ago, phones used to [[be]] very different.", w: "BE" },
-          { t: "They were [[bigger]] and heavier, and they had wires.", w: "BIG" },
-          { t: "People didn't use to [[carry]] phones in their pockets.", w: "CARRY" },
-          { t: "My grandma remembers how she [[waited]] for hours to call her sister in another city.", w: "WAIT" },
-          { t: "When mobile phones appeared, many [[people]] found them strange.", w: "PERSON" },
-          { t: "Grandma took a long time to get used to [[using]] a smartphone.", w: "USE" },
-          { t: "Now she [[sends]] me messages every day.", w: "SEND" },
-          { t: "She has even taught [[herself]] to make video calls!", w: "SHE" },
-          { t: "\"In 1985 I [[didn't believe]] that phones could have cameras,\" she laughs.", w: "NOT BELIEVE" }
-        ] }
-    ]
+   "n": 9,
+   "title": "ОГЭ-формат: How Phones Changed",
+   "ru": "Текст с пропусками в формате ОГЭ",
+   "tip": [
+    "used to + V; be / get used to + V-ing.",
+    "Сравнение: BIG → bigger; существительные: PERSON → people."
+   ],
+   "parts": [
+    {
+     "type": "oge",
+     "label": "",
+     "ru": "Преобразуйте слова справа так, чтобы они грамматически соответствовали содержанию текста.",
+     "en": "Use the words on the right to complete the text.",
+     "items": [
+      {
+       "t": "Forty years ago, phones used to [[be]] very different.",
+       "w": "BE"
+      },
+      {
+       "t": "They were [[bigger]] and heavier, and they had wires.",
+       "w": "BIG"
+      },
+      {
+       "t": "People didn't use to [[carry]] phones in their pockets.",
+       "w": "CARRY"
+      },
+      {
+       "t": "My grandma remembers how she [[waited]] for hours to call her sister in another city.",
+       "w": "WAIT"
+      },
+      {
+       "t": "When mobile phones appeared, many [[people]] found them strange.",
+       "w": "PERSON"
+      },
+      {
+       "t": "Grandma took a long time to get used to [[using]] a smartphone.",
+       "w": "USE"
+      },
+      {
+       "t": "Now she [[sends]] me messages every day.",
+       "w": "SEND"
+      },
+      {
+       "t": "She has even taught [[herself]] to make video calls!",
+       "w": "SHE"
+      },
+      {
+       "t": "\"In 1985 I [[didn't believe]] that phones could have cameras,\" she laughs.",
+       "w": "NOT BELIEVE"
+      }
+     ]
+    }
+   ]
   },
   {
-    n: 10, title: "ОГЭ-формат: Life in the Village", ru: "Текст с пропусками в формате ОГЭ",
-    tip: ["used to + V — раньше; Present Simple — сейчас.",
-          "Порядковые: THREE → third; сравнение: GOOD → better."],
-    parts: [
-      { type: "oge", label: "", ru: "Преобразуйте слова справа так, чтобы они грамматически соответствовали содержанию текста.", en: "Use the words on the right to complete the text.",
-        items: [
-          { t: "My grandad grew up in a small village. Life there used to [[be]] very simple.", w: "BE" },
-          { t: "Every morning he would [[get]] up at five to help his father.", w: "GET" },
-          { t: "He and his brothers used to [[feed]] the cows and chickens.", w: "FEED" },
-          { t: "There [[wasn't]] any electricity in the village until 1960.", w: "NOT BE" },
-          { t: "Grandad was the [[third]] of five children.", w: "THREE" },
-          { t: "The [[children]] used to walk five kilometres to school.", w: "CHILD" },
-          { t: "When he moved to the city, it was hard for him to get used to the busy [[streets]].", w: "STREET" },
-          { t: "Now he [[lives]] in a flat, but he often visits his old village.", w: "LIVE" },
-          { t: "He says village life was [[better]] in many ways.", w: "GOOD" }
-        ] }
-    ]
+   "n": 10,
+   "title": "ОГЭ-формат: Life in the Village",
+   "ru": "Текст с пропусками в формате ОГЭ",
+   "tip": [
+    "used to + V — раньше; Present Simple — сейчас.",
+    "Порядковые: THREE → third; сравнение: GOOD → better."
+   ],
+   "parts": [
+    {
+     "type": "oge",
+     "label": "",
+     "ru": "Преобразуйте слова справа так, чтобы они грамматически соответствовали содержанию текста.",
+     "en": "Use the words on the right to complete the text.",
+     "items": [
+      {
+       "t": "My grandad grew up in a small village. Life there used to [[be]] very simple.",
+       "w": "BE"
+      },
+      {
+       "t": "Every morning he would [[get]] up at five to help his father.",
+       "w": "GET"
+      },
+      {
+       "t": "He and his brothers used to [[feed]] the cows and chickens.",
+       "w": "FEED"
+      },
+      {
+       "t": "There [[wasn't]] any electricity in the village until 1960.",
+       "w": "NOT BE"
+      },
+      {
+       "t": "Grandad was the [[third]] of five children.",
+       "w": "THREE"
+      },
+      {
+       "t": "The [[children]] used to walk five kilometres to school.",
+       "w": "CHILD"
+      },
+      {
+       "t": "When he moved to the city, it was hard for him to get used to the busy [[streets]].",
+       "w": "STREET"
+      },
+      {
+       "t": "Now he [[lives]] in a flat, but he often visits his old village.",
+       "w": "LIVE"
+      },
+      {
+       "t": "He says village life was [[better]] in many ways.",
+       "w": "GOOD"
+      }
+     ]
+    }
+   ]
   }
-  ]
+ ]
 };
 
 // Rules ("Правила") and marker games ("Волшебные слова") for every topic.

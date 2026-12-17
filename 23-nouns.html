@@ -233,195 +233,478 @@ nav.tabs button.spec[aria-current="true"] .num{background:var(--green);color:var
 </style>
 <div class="wrap backbar" style="padding-block:14px 0"><a href="index.html" style="color:var(--deep);font-family:var(--display);font-weight:800;text-decoration:none">← Все темы</a> &nbsp;·&nbsp; <a href="pdf/23-nouns.pdf" style="color:var(--deep);font-family:var(--display);font-weight:800;text-decoration:none">PDF для печати</a></div><div class="wrap" id="app"></div>
 <script>window.PS_DATA = {
-  title: "Nouns: Plural & Uncountable",
-  subtitle: "10 страниц практики · уровень B1–B1+ · подготовка к ОГЭ",
-  pages: [
+ "title": "Nouns: Plural & Uncountable",
+ "subtitle": "10 страниц практики · уровень B1–B1+ · подготовка к ОГЭ",
+ "pages": [
   {
-    n: 1, title: "Plural Rules", ru: "Множественное число по правилам",
-    tip: ["+ <b>-s</b>: book → books · -s, -ss, -sh, -ch, -x → <b>-es</b>: box → boxes",
-          "согласная + y → <b>-ies</b>: city → cities · гласная + y → -s: boy → boys",
-          "-f / -fe → <b>-ves</b>: leaf → leaves · -o → <b>-es</b>: tomato → tomatoes (но photo → photos)"],
-    parts: [
-      { type: "gaps", label: "", ru: "Напишите множественное число.", en: "Write the plural.", cols: 4,
-        items: ["box → [[boxes]]","city → [[cities]]","key → [[keys]]","bus → [[buses]]",
-                "knife → [[knives]]","leaf → [[leaves]]","potato → [[potatoes]]","photo → [[photos]]",
-                "watch → [[watches]]","baby → [[babies]]","day → [[days]]","wife → [[wives]]",
-                "dish → [[dishes]]","hero → [[heroes]]","shelf → [[shelves]]","toy → [[toys]]",
-                "piano → [[pianos]]","party → [[parties]]","wolf → [[wolves]]","roof → [[roofs]]"] }
-    ]
+   "n": 1,
+   "title": "Plural Rules",
+   "ru": "Множественное число по правилам",
+   "tip": [
+    "+ <b>-s</b>: book → books · -s, -ss, -sh, -ch, -x → <b>-es</b>: box → boxes",
+    "согласная + y → <b>-ies</b>: city → cities · гласная + y → -s: boy → boys",
+    "-f / -fe → <b>-ves</b>: leaf → leaves · -o → <b>-es</b>: tomato → tomatoes (но photo → photos)"
+   ],
+   "parts": [
+    {
+     "type": "gaps",
+     "label": "",
+     "ru": "Напишите множественное число.",
+     "en": "Write the plural.",
+     "cols": 4,
+     "items": [
+      "box → [[boxes]]",
+      "city → [[cities]]",
+      "key → [[keys]]",
+      "bus → [[buses]]",
+      "knife → [[knives]]",
+      "leaf → [[leaves]]",
+      "potato → [[potatoes]]",
+      "photo → [[photos]]",
+      "watch → [[watches]]",
+      "baby → [[babies]]",
+      "day → [[days]]",
+      "wife → [[wives]]",
+      "dish → [[dishes]]",
+      "hero → [[heroes]]",
+      "shelf → [[shelves]]",
+      "toy → [[toys]]",
+      "piano → [[pianos]]",
+      "party → [[parties]]",
+      "wolf → [[wolves]]",
+      "roof → [[roofs]]"
+     ]
+    }
+   ]
   },
   {
-    n: 2, title: "Irregular Plurals", ru: "Исключения",
-    tip: ["man → <b>men</b> · woman → <b>women</b> · child → <b>children</b> · person → <b>people</b>",
-          "foot → <b>feet</b> · tooth → <b>teeth</b> · mouse → <b>mice</b> · goose → <b>geese</b>",
-          "одинаковые: sheep, fish, deer"],
-    parts: [
-      { type: "gaps", label: "A", ru: "Напишите множественное число.", en: "Write the plural.", cols: 4,
-        items: ["man → [[men]]","woman → [[women]]","child → [[children]]","person → [[people]]",
-                "foot → [[feet]]","tooth → [[teeth]]","mouse → [[mice]]","goose → [[geese]]",
-                "sheep → [[sheep]]","fish → [[fish]]","deer → [[deer]]","policeman → [[policemen]]"] },
-      { type: "gaps", label: "B", ru: "Раскройте скобки.", en: "Use the plural.",
-        items: ["There are thirty [[children::child]] in our class.",
-                "Brush your [[teeth::tooth]] twice a day!",
-                "Our cat caught two [[mice::mouse]] yesterday.",
-                "Many [[people::person]] came to the concert.",
-                "The farmer has a hundred [[sheep::sheep]].",
-                "My [[feet::foot]] hurt after the long walk."] }
-    ]
+   "n": 2,
+   "title": "Irregular Plurals",
+   "ru": "Исключения",
+   "tip": [
+    "man → <b>men</b> · woman → <b>women</b> · child → <b>children</b> · person → <b>people</b>",
+    "foot → <b>feet</b> · tooth → <b>teeth</b> · mouse → <b>mice</b> · goose → <b>geese</b>",
+    "одинаковые: sheep, fish, deer"
+   ],
+   "parts": [
+    {
+     "type": "gaps",
+     "label": "A",
+     "ru": "Напишите множественное число.",
+     "en": "Write the plural.",
+     "cols": 4,
+     "items": [
+      "man → [[men]]",
+      "woman → [[women]]",
+      "child → [[children]]",
+      "person → [[people]]",
+      "foot → [[feet]]",
+      "tooth → [[teeth]]",
+      "mouse → [[mice]]",
+      "goose → [[geese]]",
+      "sheep → [[sheep]]",
+      "fish → [[fish]]",
+      "deer → [[deer]]",
+      "policeman → [[policemen]]"
+     ]
+    },
+    {
+     "type": "gaps",
+     "label": "B",
+     "ru": "Раскройте скобки.",
+     "en": "Use the plural.",
+     "items": [
+      "There are thirty [[children::child]] in our class.",
+      "Brush your [[teeth::tooth]] twice a day!",
+      "Our cat caught two [[mice::mouse]] yesterday.",
+      "Many [[people::person]] came to the concert.",
+      "The farmer has a hundred [[sheep::sheep]].",
+      "My [[feet::foot]] hurt after the long walk.",
+      "The [[women::woman]] in the photo are my aunts.",
+      "I saw three [[geese::goose]] on the lake.",
+      "There are a lot of [[fish::fish]] in this river.",
+      "Two [[men::man]] were waiting at the bus stop."
+     ]
+    }
+   ]
   },
   {
-    n: 3, title: "Only Plural", ru: "Только множественное число",
-    tip: ["trousers, jeans, shorts, glasses, scissors, pyjamas, clothes — глагол во <b>мн. ч.</b>",
-          "My jeans <b>are</b> new. Where <b>are</b> my glasses?",
-          "Одна вещь: <b>a pair of</b> jeans / scissors"],
-    parts: [
-      { type: "gaps", label: "", ru: "Вставьте is или are.", en: "is or are?",
-        items: ["My new jeans [[are]] too long.",
-                "Where [[are]] my glasses? I can't see anything!",
-                "These scissors [[are]] very sharp.",
-                "Your clothes [[are]] on the chair.",
-                "This pair of shorts [[is]] too small for me.",
-                "His pyjamas [[are]] blue with white stars.",
-                "The trousers you bought [[are]] really nice.",
-                "A pair of sunglasses [[is]] in my bag."] }
-    ]
+   "n": 3,
+   "title": "Only Plural",
+   "ru": "Только множественное число",
+   "tip": [
+    "trousers, jeans, shorts, glasses, scissors, pyjamas, clothes — глагол во <b>мн. ч.</b>",
+    "My jeans <b>are</b> new. Where <b>are</b> my glasses?",
+    "Одна вещь: <b>a pair of</b> jeans / scissors"
+   ],
+   "parts": [
+    {
+     "type": "gaps",
+     "label": "",
+     "ru": "Вставьте is или are.",
+     "en": "is or are?",
+     "items": [
+      "My new jeans [[are]] too long.",
+      "Where [[are]] my glasses? I can't see anything!",
+      "These scissors [[are]] very sharp.",
+      "Your clothes [[are]] on the chair.",
+      "This pair of shorts [[is]] too small for me.",
+      "His pyjamas [[are]] blue with white stars.",
+      "The trousers you bought [[are]] really nice.",
+      "A pair of sunglasses [[is]] in my bag.",
+      "Your trousers [[are]] dirty. Put them in the washing machine.",
+      "These shorts [[are]] my favourite."
+     ]
+    }
+   ]
   },
   {
-    n: 4, title: "Uncountable Nouns", ru: "Неисчисляемые",
-    tip: ["water, money, time, bread, information, advice, news, furniture, homework, weather, luggage",
-          "без a / an и без -s; глагол в <b>ед. ч.</b>: The news <b>is</b> good.",
-          "a piece of advice · a glass of water · a slice of bread"],
-    parts: [
-      { type: "gaps", label: "", ru: "Выберите правильный вариант.", en: "Choose the correct option.",
-        items: ["The news {{is|are}} very exciting!",
-                "Can you give me some {{advice|advices}}?",
-                "We need some new {{furniture|furnitures}} for the living room.",
-                "I have a lot of {{homework|homeworks}} today.",
-                "The information {{was|were}} very useful.",
-                "How much {{money|moneys}} do you have?",
-                "The weather {{is|are}} terrible today.",
-                "My luggage {{is|are}} too heavy.",
-                "Could I have {{a glass of water|a water}}, please?",
-                "She gave me {{a piece of advice|an advice}}."] }
-    ]
+   "n": 4,
+   "title": "Uncountable Nouns",
+   "ru": "Неисчисляемые",
+   "tip": [
+    "water, money, time, bread, information, advice, news, furniture, homework, weather, luggage",
+    "без a / an и без -s; глагол в <b>ед. ч.</b>: The news <b>is</b> good.",
+    "a piece of advice · a glass of water · a slice of bread"
+   ],
+   "parts": [
+    {
+     "type": "gaps",
+     "label": "",
+     "ru": "Выберите правильный вариант.",
+     "en": "Choose the correct option.",
+     "items": [
+      "The news {{is|are}} very exciting!",
+      "Can you give me some {{advice|advices}}?",
+      "We need some new {{furniture|furnitures}} for the living room.",
+      "I have a lot of {{homework|homeworks}} today.",
+      "The information {{was|were}} very useful.",
+      "How much {{money|moneys}} do you have?",
+      "The weather {{is|are}} terrible today.",
+      "My luggage {{is|are}} too heavy.",
+      "Could I have {{a glass of water|a water}}, please?",
+      "She gave me {{a piece of advice|an advice}}."
+     ]
+    }
+   ]
   },
   {
-    n: 5, title: "Countable or Uncountable?", ru: "Можно ли посчитать?",
-    tip: ["Исчисляемые: a / an, -s, many, How many? · Неисчисляемые: some, much, How much?",
-          "Как посчитать неисчисляемое: a cup of tea, a bottle of milk, a bar of chocolate, a loaf of bread, a piece of information"],
-    parts: [
-      { type: "gaps", label: "", ru: "Вставьте подходящее слово: cup, bottle, bar, loaf, slice, piece.", en: "Complete the phrases.",
-        bank: ["cup","bottle","bar","loaf","slice","piece"],
-        items: ["a [[cup]] of tea",
-                "a [[bottle]] of milk",
-                "a [[bar]] of chocolate",
-                "a [[loaf]] of bread",
-                "a [[slice]] of pizza",
-                "a [[piece]] of advice"] },
-      { type: "gaps", label: "B", ru: "How much или How many?", en: "How much or How many?",
-        items: ["[[How many]] apples do you need?",
-                "[[How much]] sugar do you take in your tea?",
-                "[[How many]] people were at the party?",
-                "[[How much]] time do we have?",
-                "[[How much]] homework did the teacher give you?",
-                "[[How many]] children does she have?"] }
-    ]
+   "n": 5,
+   "title": "Countable or Uncountable?",
+   "ru": "Можно ли посчитать?",
+   "tip": [
+    "Исчисляемые: a / an, -s, many, How many? · Неисчисляемые: some, much, How much?",
+    "Как посчитать неисчисляемое: a cup of tea, a bottle of milk, a bar of chocolate, a loaf of bread, a piece of information"
+   ],
+   "parts": [
+    {
+     "type": "gaps",
+     "label": "",
+     "ru": "Вставьте подходящее слово: cup, bottle, bar, loaf, slice, piece.",
+     "en": "Complete the phrases.",
+     "bank": [
+      "cup",
+      "bottle",
+      "bar",
+      "loaf",
+      "slice",
+      "piece"
+     ],
+     "items": [
+      "a [[cup]] of tea",
+      "a [[bottle]] of milk",
+      "a [[bar]] of chocolate",
+      "a [[loaf]] of bread",
+      "a [[slice]] of pizza",
+      "a [[piece]] of advice",
+      "a [[piece / slice]] of cake",
+      "a [[bottle / cup]] of water",
+      "a [[bar]] of soap",
+      "a [[piece]] of information"
+     ]
+    },
+    {
+     "type": "gaps",
+     "label": "B",
+     "ru": "How much или How many?",
+     "en": "How much or How many?",
+     "items": [
+      "[[How many]] apples do you need?",
+      "[[How much]] sugar do you take in your tea?",
+      "[[How many]] people were at the party?",
+      "[[How much]] time do we have?",
+      "[[How much]] homework did the teacher give you?",
+      "[[How many]] children does she have?",
+      "[[How much]] money do you need?",
+      "[[How many]] books have you read this year?",
+      "[[How much]] milk is there in the fridge?",
+      "[[How many]] times have you been to Moscow?"
+     ]
+    }
+   ]
   },
   {
-    n: 6, title: "Collective Nouns", ru: "family, team, police",
-    tip: ["family / team / class — <b>is</b> (одно целое) или <b>are</b> (отдельные люди)",
-          "police — всегда <b>are</b>: The police <b>are</b> looking for him.",
-          "people — всегда <b>are</b>: People <b>are</b> friendly here."],
-    parts: [
-      { type: "gaps", label: "", ru: "Вставьте is или are.", en: "is or are?",
-        items: ["The police [[are]] asking questions about the accident.",
-                "My family [[is]] very big — there are twelve of us.",
-                "People in this town [[are]] very kind.",
-                "Our team [[is]] the best in the league.",
-                "The police [[are]] coming! Quick!",
-                "Everybody [[is]] here. Let's start.",
-                "My class [[is]] going on a trip next week.",
-                "The children [[are]] playing in the garden."] }
-    ]
+   "n": 6,
+   "title": "Collective Nouns",
+   "ru": "family, team, police",
+   "tip": [
+    "family / team / class — <b>is</b> (одно целое) или <b>are</b> (отдельные люди)",
+    "police — всегда <b>are</b>: The police <b>are</b> looking for him.",
+    "people — всегда <b>are</b>: People <b>are</b> friendly here."
+   ],
+   "parts": [
+    {
+     "type": "gaps",
+     "label": "",
+     "ru": "Вставьте is или are.",
+     "en": "is or are?",
+     "items": [
+      "The police [[are]] asking questions about the accident.",
+      "My family [[is]] very big — there are twelve of us.",
+      "People in this town [[are]] very kind.",
+      "Our team [[is]] the best in the league.",
+      "The police [[are]] coming! Quick!",
+      "Everybody [[is]] here. Let's start.",
+      "My class [[is]] going on a trip next week.",
+      "The children [[are]] playing in the garden.",
+      "The police [[are]] very helpful in our town.",
+      "Nobody [[is]] at home now."
+     ]
+    }
+   ]
   },
   {
-    n: 7, title: "Spot the Mistake", ru: "Найди и исправь ошибку",
-    tip: ["В каждом предложении <b>не больше одной</b> ошибки. Два предложения правильные."],
-    parts: [
-      { type: "errors", label: "", ru: "Нажмите на неправильное слово и впишите правильный вариант. Если ошибки нет, нажмите «Ошибки нет».", en: "Find and correct the mistake. Two sentences are correct.",
-        items: ["There are two *childs|children* in the garden.",
-                "Can you give me some *informations|information*?",
-                "The news *are|is* bad.",
-                "My *tooths|teeth* are white.",
-                "I need some *advices|advice*.",
-                "Two *womans|women* came to the meeting.",
-                "My jeans are too short.",
-                "We bought new *furnitures|furniture*.",
-                "There are many *peoples|people* here.",
-                "The police *is|are* here.",
-                "I saw three *mouses|mice* in the kitchen!",
-                "She has two cats and three fish.",
-                "These *knifes|knives* are very sharp.",
-                "I have a lot of *homeworks|homework*."] }
-    ]
+   "n": 7,
+   "title": "Spot the Mistake",
+   "ru": "Найди и исправь ошибку",
+   "tip": [
+    "В каждом предложении <b>не больше одной</b> ошибки. Два предложения правильные."
+   ],
+   "parts": [
+    {
+     "type": "errors",
+     "label": "",
+     "ru": "Нажмите на неправильное слово и впишите правильный вариант. Если ошибки нет, нажмите «Ошибки нет».",
+     "en": "Find and correct the mistake. Two sentences are correct.",
+     "items": [
+      "There are two *childs|children* in the garden.",
+      "Can you give me some *informations|information*?",
+      "The news *are|is* bad.",
+      "My *tooths|teeth* are white.",
+      "I need some *advices|advice*.",
+      "Two *womans|women* came to the meeting.",
+      "My jeans are too short.",
+      "We bought new *furnitures|furniture*.",
+      "There are many *peoples|people* here.",
+      "The police *is|are* here.",
+      "I saw three *mouses|mice* in the kitchen!",
+      "She has two cats and three fish.",
+      "These *knifes|knives* are very sharp.",
+      "I have a lot of *homeworks|homework*."
+     ]
+    }
+   ]
   },
   {
-    n: 8, title: "Lost in Translation", ru: "Перевод",
-    tip: ["«советы» → advice (неисч.) · «новости» → the news is · «деньги» → money is",
-          "«люди» → people are · «дети» → children"],
-    parts: [
-      { type: "translate", label: "", ru: "Переведите на английский язык.", en: "Translate into English.",
-        items: [
-          { p: "Это хорошие новости!", a: ["This is good news!", "It is good news!", "That is good news!", "This is good news.", "It's good news!"] },
-          { p: "Он дал мне хороший совет.", a: ["He gave me a (good piece of advice|piece of good advice).", "He gave me good advice.", "He gave me some good advice."] },
-          { p: "Где мои очки?", a: ["Where are my glasses?"] },
-          { p: "В нашем классе 25 детей.", a: ["There are (25|twenty-five) children in our class."] },
-          { p: "Деньги лежат на столе.", a: ["The money is on the table."] },
-          { p: "У меня болят зубы.", a: ["My teeth hurt.", "I have (a |)toothache."] },
-          { p: "Полиция ищет вора.", a: ["The police are looking for the thief.", "The police are looking for a thief."] },
-          { p: "Купи, пожалуйста, буханку хлеба и бутылку молока.", a: ["Please buy a loaf of bread and a bottle of milk.", "Buy a loaf of bread and a bottle of milk(,|) please."] }
-        ] }
-    ]
+   "n": 8,
+   "title": "Lost in Translation",
+   "ru": "Перевод",
+   "tip": [
+    "«советы» → advice (неисч.) · «новости» → the news is · «деньги» → money is",
+    "«люди» → people are · «дети» → children"
+   ],
+   "parts": [
+    {
+     "type": "translate",
+     "label": "",
+     "ru": "Переведите на английский язык.",
+     "en": "Translate into English.",
+     "items": [
+      {
+       "p": "Это хорошие новости!",
+       "a": [
+        "This is good news!",
+        "It is good news!",
+        "That is good news!",
+        "This is good news.",
+        "It's good news!"
+       ]
+      },
+      {
+       "p": "Он дал мне хороший совет.",
+       "a": [
+        "He gave me a (good piece of advice|piece of good advice).",
+        "He gave me good advice.",
+        "He gave me some good advice."
+       ]
+      },
+      {
+       "p": "Где мои очки?",
+       "a": [
+        "Where are my glasses?"
+       ]
+      },
+      {
+       "p": "В нашем классе 25 детей.",
+       "a": [
+        "There are (25|twenty-five) children in our class."
+       ]
+      },
+      {
+       "p": "Деньги лежат на столе.",
+       "a": [
+        "The money is on the table."
+       ]
+      },
+      {
+       "p": "У меня болят зубы.",
+       "a": [
+        "My teeth hurt.",
+        "I have (a |)toothache."
+       ]
+      },
+      {
+       "p": "Полиция ищет вора.",
+       "a": [
+        "The police are looking for the thief.",
+        "The police are looking for a thief."
+       ]
+      },
+      {
+       "p": "Купи, пожалуйста, буханку хлеба и бутылку молока.",
+       "a": [
+        "Please buy a loaf of bread and a bottle of milk.",
+        "Buy a loaf of bread and a bottle of milk(,|) please."
+       ]
+      },
+      {
+       "p": "У меня нет денег.",
+       "a": [
+        "I (have no|don't have any) money.",
+        "I haven't got any money."
+       ]
+      },
+      {
+       "p": "Мои джинсы слишком длинные.",
+       "a": [
+        "My jeans are too long."
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
-    n: 9, title: "ОГЭ-формат: The Farm Trip", ru: "Текст с пропусками в формате ОГЭ",
-    tip: ["Существительное справа → часто нужно множественное число!",
-          "SHEEP → sheep · GOOSE → geese · CHILD → children"],
-    parts: [
-      { type: "oge", label: "", ru: "Преобразуйте слова справа так, чтобы они грамматически соответствовали содержанию текста.", en: "Use the words on the right to complete the text.",
-        items: [
-          { t: "Last spring our class [[went]] on a trip to a farm.", w: "GO" },
-          { t: "There were about thirty [[children]] on the bus.", w: "CHILD" },
-          { t: "The farmer showed us his cows, pigs and [[sheep]].", w: "SHEEP" },
-          { t: "There were also some very noisy [[geese]] near the pond.", w: "GOOSE" },
-          { t: "One of them tried to bite my friend's [[feet]]!", w: "FOOT" },
-          { t: "Then the farmer's wife gave us fresh milk and [[strawberries]].", w: "STRAWBERRY" },
-          { t: "It was the [[tastiest]] food I had ever eaten.", w: "TASTY" },
-          { t: "We took lots of [[photos]] of the animals.", w: "PHOTO" },
-          { t: "Everybody [[agreed]] that it was the best trip of the year.", w: "AGREE" }
-        ] }
-    ]
+   "n": 9,
+   "title": "ОГЭ-формат: The Farm Trip",
+   "ru": "Текст с пропусками в формате ОГЭ",
+   "tip": [
+    "Существительное справа → часто нужно множественное число!",
+    "SHEEP → sheep · GOOSE → geese · CHILD → children"
+   ],
+   "parts": [
+    {
+     "type": "oge",
+     "label": "",
+     "ru": "Преобразуйте слова справа так, чтобы они грамматически соответствовали содержанию текста.",
+     "en": "Use the words on the right to complete the text.",
+     "items": [
+      {
+       "t": "Last spring our class [[went]] on a trip to a farm.",
+       "w": "GO"
+      },
+      {
+       "t": "There were about thirty [[children]] on the bus.",
+       "w": "CHILD"
+      },
+      {
+       "t": "The farmer showed us his cows, pigs and [[sheep]].",
+       "w": "SHEEP"
+      },
+      {
+       "t": "There were also some very noisy [[geese]] near the pond.",
+       "w": "GOOSE"
+      },
+      {
+       "t": "One of them tried to bite my friend's [[feet]]!",
+       "w": "FOOT"
+      },
+      {
+       "t": "Then the farmer's wife gave us fresh milk and [[strawberries]].",
+       "w": "STRAWBERRY"
+      },
+      {
+       "t": "It was the [[tastiest]] food I had ever eaten.",
+       "w": "TASTY"
+      },
+      {
+       "t": "We took lots of [[photos]] of the animals.",
+       "w": "PHOTO"
+      },
+      {
+       "t": "Everybody [[agreed]] that it was the best trip of the year.",
+       "w": "AGREE"
+      }
+     ]
+    }
+   ]
   },
   {
-    n: 10, title: "ОГЭ-формат: Autumn in the Forest", ru: "Текст с пропусками в формате ОГЭ",
-    tip: ["LEAF → leaves · WOLF → wolves · MOUSE → mice",
-          "Также следите за временами глаголов."],
-    parts: [
-      { type: "oge", label: "", ru: "Преобразуйте слова справа так, чтобы они грамматически соответствовали содержанию текста.", en: "Use the words on the right to complete the text.",
-        items: [
-          { t: "Autumn is my favourite season. The [[leaves]] turn red, yellow and orange.", w: "LEAF" },
-          { t: "Last weekend my dad and I [[went]] for a walk in the forest.", w: "GO" },
-          { t: "We saw two [[deer]] near the river.", w: "DEER" },
-          { t: "Dad told me that [[wolves]] also live in this forest, but they are very shy.", w: "WOLF" },
-          { t: "Under an old tree we found a family of [[mice]].", w: "MOUSE" },
-          { t: "We also picked lots of [[berries]] for Mum.", w: "BERRY" },
-          { t: "When we [[came]] home, Mum made a delicious pie.", w: "COME" },
-          { t: "My [[teeth]] were blue after eating it!", w: "TOOTH" },
-          { t: "Autumn walks are the [[best]] way to relax.", w: "GOOD" }
-        ] }
-    ]
+   "n": 10,
+   "title": "ОГЭ-формат: Autumn in the Forest",
+   "ru": "Текст с пропусками в формате ОГЭ",
+   "tip": [
+    "LEAF → leaves · WOLF → wolves · MOUSE → mice",
+    "Также следите за временами глаголов."
+   ],
+   "parts": [
+    {
+     "type": "oge",
+     "label": "",
+     "ru": "Преобразуйте слова справа так, чтобы они грамматически соответствовали содержанию текста.",
+     "en": "Use the words on the right to complete the text.",
+     "items": [
+      {
+       "t": "Autumn is my favourite season. The [[leaves]] turn red, yellow and orange.",
+       "w": "LEAF"
+      },
+      {
+       "t": "Last weekend my dad and I [[went]] for a walk in the forest.",
+       "w": "GO"
+      },
+      {
+       "t": "We saw two [[deer]] near the river.",
+       "w": "DEER"
+      },
+      {
+       "t": "Dad told me that [[wolves]] also live in this forest, but they are very shy.",
+       "w": "WOLF"
+      },
+      {
+       "t": "Under an old tree we found a family of [[mice]].",
+       "w": "MOUSE"
+      },
+      {
+       "t": "We also picked lots of [[berries]] for Mum.",
+       "w": "BERRY"
+      },
+      {
+       "t": "When we [[came]] home, Mum made a delicious pie.",
+       "w": "COME"
+      },
+      {
+       "t": "My [[teeth]] were blue after eating it!",
+       "w": "TOOTH"
+      },
+      {
+       "t": "Autumn walks are the [[best]] way to relax.",
+       "w": "GOOD"
+      }
+     ]
+    }
+   ]
   }
-  ]
+ ]
 };
 
 // Rules ("Правила") and marker games ("Волшебные слова") for every topic.

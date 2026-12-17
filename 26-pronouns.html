@@ -233,190 +233,483 @@ nav.tabs button.spec[aria-current="true"] .num{background:var(--green);color:var
 </style>
 <div class="wrap backbar" style="padding-block:14px 0"><a href="index.html" style="color:var(--deep);font-family:var(--display);font-weight:800;text-decoration:none">← Все темы</a> &nbsp;·&nbsp; <a href="pdf/26-pronouns.pdf" style="color:var(--deep);font-family:var(--display);font-weight:800;text-decoration:none">PDF для печати</a></div><div class="wrap" id="app"></div>
 <script>window.PS_DATA = {
-  title: "Pronouns",
-  subtitle: "10 страниц практики · уровень B1–B1+ · подготовка к ОГЭ",
-  pages: [
+ "title": "Pronouns",
+ "subtitle": "10 страниц практики · уровень B1–B1+ · подготовка к ОГЭ",
+ "pages": [
   {
-    n: 1, title: "The Pronoun Table", ru: "Заполните таблицу",
-    tip: ["I — me — my — mine — myself",
-          "Личное → подлежащее · Объектное → после глагола и предлога · Притяжательное → чей?"],
-    parts: [
-      { type: "gaps", label: "", ru: "Заполните пропуски: личное → объектное → притяжательное (+ сущ.) → притяжательное (без сущ.) → возвратное.", en: "Complete the table.",
-        items: ["I → [[me]] → [[my]] → [[mine]] → [[myself]]",
-                "you → you → [[your]] → [[yours]] → [[yourself]]",
-                "he → [[him]] → [[his]] → his → [[himself]]",
-                "she → [[her]] → her → [[hers]] → [[herself]]",
-                "it → it → [[its]] → — → [[itself]]",
-                "we → [[us]] → [[our]] → [[ours]] → [[ourselves]]",
-                "they → [[them]] → [[their]] → [[theirs]] → [[themselves]]"] }
-    ]
+   "n": 1,
+   "title": "The Pronoun Table",
+   "ru": "Заполните таблицу",
+   "tip": [
+    "I — me — my — mine — myself",
+    "Личное → подлежащее · Объектное → после глагола и предлога · Притяжательное → чей?"
+   ],
+   "parts": [
+    {
+     "type": "gaps",
+     "label": "",
+     "ru": "Заполните пропуски: личное → объектное → притяжательное (+ сущ.) → притяжательное (без сущ.) → возвратное.",
+     "en": "Complete the table.",
+     "items": [
+      "I → [[me]] → [[my]] → [[mine]] → [[myself]]",
+      "you → you → [[your]] → [[yours]] → [[yourself]]",
+      "he → [[him]] → [[his]] → his → [[himself]]",
+      "she → [[her]] → her → [[hers]] → [[herself]]",
+      "it → it → [[its]] → — → [[itself]]",
+      "we → [[us]] → [[our]] → [[ours]] → [[ourselves]]",
+      "they → [[them]] → [[their]] → [[theirs]] → [[themselves]]",
+      "you (вы) → you → [[your]] → [[yours]] → [[yourselves]]",
+      "[[he]] → him → [[his]] → his → [[himself]]",
+      "[[they]] → them → [[their]] → [[theirs]] → themselves"
+     ]
+    }
+   ]
   },
   {
-    n: 2, title: "Subject or Object?", ru: "Личные и объектные",
-    tip: ["Перед глаголом (кто?) → <b>I, he, she, we, they</b>",
-          "После глагола и предлога → <b>me, him, her, us, them</b>",
-          "My friend <b>and I</b> went… (не Me and my friend)"],
-    parts: [
-      { type: "gaps", label: "", ru: "Замените слово в скобках местоимением.", en: "Use a pronoun.",
-        items: ["I love my grandma. I visit [[her::my grandma]] every Sunday.",
-                "Tom and I are friends. [[We::Tom and I]] go to the same school.",
-                "Where are my glasses? I can't find [[them::my glasses]].",
-                "This present is for you and your sister. It's for [[you::you and your sister]].",
-                "Can you help [[me::I]] with my homework?",
-                "Our teacher is strict, but we like [[him::our teacher, Mr Ivanov]].",
-                "The kids are in the garden. Can you call [[them::the kids]]?",
-                "Kate called. [[She::Kate]] wants to talk to [[us::my brother and me]]."] }
-    ]
+   "n": 2,
+   "title": "Subject or Object?",
+   "ru": "Личные и объектные",
+   "tip": [
+    "Перед глаголом (кто?) → <b>I, he, she, we, they</b>",
+    "После глагола и предлога → <b>me, him, her, us, them</b>",
+    "My friend <b>and I</b> went… (не Me and my friend)"
+   ],
+   "parts": [
+    {
+     "type": "gaps",
+     "label": "",
+     "ru": "Замените слово в скобках местоимением.",
+     "en": "Use a pronoun.",
+     "items": [
+      "I love my grandma. I visit [[her::my grandma]] every Sunday.",
+      "Tom and I are friends. [[We::Tom and I]] go to the same school.",
+      "Where are my glasses? I can't find [[them::my glasses]].",
+      "This present is for you and your sister. It's for [[you::you and your sister]].",
+      "Can you help [[me::I]] with my homework?",
+      "Our teacher is strict, but we like [[him::our teacher, Mr Ivanov]].",
+      "The kids are in the garden. Can you call [[them::the kids]]?",
+      "Kate called. [[She::Kate]] wants to talk to [[us::my brother and me]].",
+      "My parents are at work. I'll call [[them::my parents]] later.",
+      "This is my cousin Anna. [[She::Anna]] lives in Omsk."
+     ]
+    }
+   ]
   },
   {
-    n: 3, title: "My or Mine?", ru: "Притяжательные местоимения",
-    tip: ["<b>my, your, his, her, our, their</b> + существительное: This is <b>my</b> book.",
-          "<b>mine, yours, his, hers, ours, theirs</b> — без существительного: This book is <b>mine</b>."],
-    parts: [
-      { type: "gaps", label: "", ru: "Выберите правильный вариант.", en: "Choose the correct option.",
-        items: ["Is this {{your|yours}} phone?",
-                "No, it isn't {{mine|my}}. Mine is black.",
-                "Kate lost {{her|hers}} keys yesterday.",
-                "Those bikes are {{ours|our}}.",
-                "The red car is {{theirs|their}}.",
-                "We love {{our|ours}} new house.",
-                "Is this pen {{yours|your}}?",
-                "He's a friend of {{mine|my}}.",
-                "The cat is playing with {{its|it's}} toy.",
-                "{{It's|Its}} cold today."] }
-    ]
+   "n": 3,
+   "title": "My or Mine?",
+   "ru": "Притяжательные местоимения",
+   "tip": [
+    "<b>my, your, his, her, our, their</b> + существительное: This is <b>my</b> book.",
+    "<b>mine, yours, his, hers, ours, theirs</b> — без существительного: This book is <b>mine</b>."
+   ],
+   "parts": [
+    {
+     "type": "gaps",
+     "label": "",
+     "ru": "Выберите правильный вариант.",
+     "en": "Choose the correct option.",
+     "items": [
+      "Is this {{your|yours}} phone?",
+      "No, it isn't {{mine|my}}. Mine is black.",
+      "Kate lost {{her|hers}} keys yesterday.",
+      "Those bikes are {{ours|our}}.",
+      "The red car is {{theirs|their}}.",
+      "We love {{our|ours}} new house.",
+      "Is this pen {{yours|your}}?",
+      "He's a friend of {{mine|my}}.",
+      "The cat is playing with {{its|it's}} toy.",
+      "{{It's|Its}} cold today."
+     ]
+    }
+   ]
   },
   {
-    n: 4, title: "Myself, Yourself…", ru: "Возвратные местоимения",
-    tip: ["Действие на себя: I hurt <b>myself</b>. Enjoy <b>yourselves</b>!",
-          "Сам, без помощи: She made the cake <b>herself</b>.",
-          "Без -self: feel, relax, wash, meet: I feel happy."],
-    parts: [
-      { type: "gaps", label: "", ru: "Вставьте возвратное местоимение.", en: "Use a reflexive pronoun.",
-        items: ["Be careful! Don't cut [[yourself]] with that knife.",
-                "My little brother can dress [[himself]] now.",
-                "We really enjoyed [[ourselves]] at the party.",
-                "She made this dress [[herself]].",
-                "The children did the project by [[themselves]].",
-                "I taught [[myself]] to play the guitar.",
-                "The cat is washing [[itself]].",
-                "Help [[yourselves]] to some cake, everyone!"] }
-    ]
+   "n": 4,
+   "title": "Myself, Yourself…",
+   "ru": "Возвратные местоимения",
+   "tip": [
+    "Действие на себя: I hurt <b>myself</b>. Enjoy <b>yourselves</b>!",
+    "Сам, без помощи: She made the cake <b>herself</b>.",
+    "Без -self: feel, relax, wash, meet: I feel happy."
+   ],
+   "parts": [
+    {
+     "type": "gaps",
+     "label": "",
+     "ru": "Вставьте возвратное местоимение.",
+     "en": "Use a reflexive pronoun.",
+     "items": [
+      "Be careful! Don't cut [[yourself]] with that knife.",
+      "My little brother can dress [[himself]] now.",
+      "We really enjoyed [[ourselves]] at the party.",
+      "She made this dress [[herself]].",
+      "The children did the project by [[themselves]].",
+      "I taught [[myself]] to play the guitar.",
+      "The cat is washing [[itself]].",
+      "Help [[yourselves]] to some cake, everyone!",
+      "Did you hurt [[yourself]] when you fell?",
+      "My dad built this house [[himself]]."
+     ]
+    }
+   ]
   },
   {
-    n: 5, title: "This, That, These, Those", ru: "Указательные местоимения",
-    tip: ["Близко: <b>this</b> (ед. ч.) — <b>these</b> (мн. ч.)",
-          "Далеко: <b>that</b> (ед. ч.) — <b>those</b> (мн. ч.)"],
-    parts: [
-      { type: "gaps", label: "", ru: "Вставьте this, that, these или those.", en: "this, that, these or those?",
-        items: ["Look at [[those]] birds in the sky!",
-                "[[This]] bag in my hand is very heavy.",
-                "Who is [[that]] man over there?",
-                "Are [[these]] your shoes here by the door?",
-                "[[These]] apples on my plate are delicious.",
-                "Can you see [[that]] castle on the hill?"] },
-      { type: "full", label: "B", ru: "Поставьте во множественное число.", en: "Make it plural.",
-        items: [
-          { p: "This is my book.", a: ["These are my books."] },
-          { p: "That girl is my sister.", a: ["Those girls are my sisters."] },
-          { p: "This child is very clever.", a: ["These children are very clever."] }
-        ] }
-    ]
+   "n": 5,
+   "title": "This, That, These, Those",
+   "ru": "Указательные местоимения",
+   "tip": [
+    "Близко: <b>this</b> (ед. ч.) — <b>these</b> (мн. ч.)",
+    "Далеко: <b>that</b> (ед. ч.) — <b>those</b> (мн. ч.)"
+   ],
+   "parts": [
+    {
+     "type": "gaps",
+     "label": "",
+     "ru": "Вставьте this, that, these или those.",
+     "en": "this, that, these or those?",
+     "items": [
+      "Look at [[those]] birds in the sky!",
+      "[[This]] bag in my hand is very heavy.",
+      "Who is [[that]] man over there?",
+      "Are [[these]] your shoes here by the door?",
+      "[[These]] apples on my plate are delicious.",
+      "Can you see [[that]] castle on the hill?",
+      "[[These]] flowers here are for you.",
+      "Can you pass me [[that]] book on the top shelf over there?",
+      "Who are [[those]] people across the street?",
+      "[[This]] phone in my hand is brand new."
+     ]
+    },
+    {
+     "type": "full",
+     "label": "B",
+     "ru": "Поставьте во множественное число.",
+     "en": "Make it plural.",
+     "items": [
+      {
+       "p": "This is my book.",
+       "a": [
+        "These are my books."
+       ]
+      },
+      {
+       "p": "That girl is my sister.",
+       "a": [
+        "Those girls are my sisters."
+       ]
+      },
+      {
+       "p": "This child is very clever.",
+       "a": [
+        "These children are very clever."
+       ]
+      },
+      {
+       "p": "That house is very old.",
+       "a": [
+        "Those houses are very old."
+       ]
+      },
+      {
+       "p": "This man is a doctor.",
+       "a": [
+        "These men are doctors."
+       ]
+      },
+      {
+       "p": "That woman is my teacher.",
+       "a": [
+        "Those women are my teachers."
+       ]
+      },
+      {
+       "p": "This is a new toy.",
+       "a": [
+        "These are new toys."
+       ]
+      },
+      {
+       "p": "That is my friend's dog.",
+       "a": [
+        "Those are my (friend's|friends') dogs."
+       ]
+      },
+      {
+       "p": "This box is heavy.",
+       "a": [
+        "These boxes are heavy."
+       ]
+      },
+      {
+       "p": "That mouse is grey.",
+       "a": [
+        "Those mice are (grey|gray)."
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
-    n: 6, title: "Other, Another, Both, All", ru: "Другие местоимения",
-    tip: ["<b>another</b> — ещё один (ед. ч.) · <b>other</b> + мн. ч. · <b>the other</b> — второй из двух",
-          "<b>both</b> — оба · <b>all</b> — все · <b>one / ones</b> — вместо сущ. · <b>each other</b> — друг друга"],
-    parts: [
-      { type: "gaps", label: "", ru: "Выберите правильный вариант.", en: "Choose the correct option.",
-        items: ["Can I have {{another|other}} piece of cake?",
-                "I have two brothers. One is a doctor, {{the other|another}} is a teacher.",
-                "{{Both|All}} my parents work at the hospital.",
-                "{{All|Both}} the students passed the test.",
-                "I don't like this T-shirt. Can I see the blue {{one|ones}}?",
-                "These shoes are too small. I need bigger {{ones|one}}.",
-                "Tom and Kate love {{each other|themselves}}.",
-                "Some people like tea, {{others|another}} prefer coffee."] }
-    ]
+   "n": 6,
+   "title": "Other, Another, Both, All",
+   "ru": "Другие местоимения",
+   "tip": [
+    "<b>another</b> — ещё один (ед. ч.) · <b>other</b> + мн. ч. · <b>the other</b> — второй из двух",
+    "<b>both</b> — оба · <b>all</b> — все · <b>one / ones</b> — вместо сущ. · <b>each other</b> — друг друга"
+   ],
+   "parts": [
+    {
+     "type": "gaps",
+     "label": "",
+     "ru": "Выберите правильный вариант.",
+     "en": "Choose the correct option.",
+     "items": [
+      "Can I have {{another|other}} piece of cake?",
+      "I have two brothers. One is a doctor, {{the other|another}} is a teacher.",
+      "{{Both|All}} my parents work at the hospital.",
+      "{{All|Both}} the students passed the test.",
+      "I don't like this T-shirt. Can I see the blue {{one|ones}}?",
+      "These shoes are too small. I need bigger {{ones|one}}.",
+      "Tom and Kate love {{each other|themselves}}.",
+      "Some people like tea, {{others|another}} prefer coffee.",
+      "We have two cats. {{Both|All}} of them are black.",
+      "I've lost my pen. Can you give me {{another|other}} one?"
+     ]
+    }
+   ]
   },
   {
-    n: 7, title: "Spot the Mistake", ru: "Найди и исправь ошибку",
-    tip: ["В каждом предложении <b>не больше одной</b> ошибки. Два предложения правильные."],
-    parts: [
-      { type: "errors", label: "", ru: "Нажмите на неправильное слово и впишите правильный вариант. Если ошибки нет, нажмите «Ошибки нет».", en: "Find and correct the mistake. Two sentences are correct.",
-        items: ["This book is *my|mine*.",
-                "Give *I|me* the ball, please!",
-                "*Me|I* and my friend went to the cinema.",
-                "The dog is eating *it's|its* dinner.",
-                "Is this bag *your|yours*?",
-                "*Them|They* live next door.",
-                "We enjoyed *us|ourselves* at the party.",
-                "I feel *myself|—* tired today.",
-                "She did the homework herself.",
-                "*This|These* shoes are new.",
-                "Can I have another cup of tea?",
-                "The children did it *themself|themselves*.",
-                "This is *their|theirs* house.",
-                "He hurt *him|himself* when he fell."] }
-    ]
+   "n": 7,
+   "title": "Spot the Mistake",
+   "ru": "Найди и исправь ошибку",
+   "tip": [
+    "В каждом предложении <b>не больше одной</b> ошибки. Два предложения правильные."
+   ],
+   "parts": [
+    {
+     "type": "errors",
+     "label": "",
+     "ru": "Нажмите на неправильное слово и впишите правильный вариант. Если ошибки нет, нажмите «Ошибки нет».",
+     "en": "Find and correct the mistake. Two sentences are correct.",
+     "items": [
+      "This book is *my|mine*.",
+      "Give *I|me* the ball, please!",
+      "*Me|I* and my friend went to the cinema.",
+      "The dog is eating *it's|its* dinner.",
+      "Is this bag *your|yours*?",
+      "*Them|They* live next door.",
+      "We enjoyed *us|ourselves* at the party.",
+      "I feel *myself|—* tired today.",
+      "She did the homework herself.",
+      "*This|These* shoes are new.",
+      "Can I have another cup of tea?",
+      "The children did it *themself|themselves*.",
+      "This is *their|theirs* house.",
+      "He hurt *him|himself* when he fell."
+     ]
+    }
+   ]
   },
   {
-    n: 8, title: "Lost in Translation", ru: "Перевод",
-    tip: ["«свой» → my / his / her / their… по смыслу · «сам» → myself / herself…",
-          "«Это моё» → It's <b>mine</b>."],
-    parts: [
-      { type: "translate", label: "", ru: "Переведите на английский язык.", en: "Translate into English.",
-        items: [
-          { p: "Это не моя сумка. Моя — красная.", a: ["This isn't my bag. Mine is red.", "It isn't my bag. Mine is red.", "That isn't my bag. Mine is red."] },
-          { p: "Позвони мне завтра.", a: ["(Call|Phone|Ring) me tomorrow."] },
-          { p: "Она сама испекла этот торт.", a: ["She baked this cake herself.", "She made this cake herself."] },
-          { p: "Мы с другом ходили в кино.", a: ["My friend and I went to the cinema.", "My friend and I went to the movies."] },
-          { p: "Мои родители оба работают.", a: ["Both my parents work.", "My parents both work.", "Both of my parents work."] },
-          { p: "Можно мне ещё одно яблоко?", a: ["Can I have another apple?", "May I have another apple?", "Could I have another apple?"] },
-          { p: "Эти книги — их.", a: ["These books are theirs."] },
-          { p: "Они любят друг друга.", a: ["They love each other."] }
-        ] }
-    ]
+   "n": 8,
+   "title": "Lost in Translation",
+   "ru": "Перевод",
+   "tip": [
+    "«свой» → my / his / her / their… по смыслу · «сам» → myself / herself…",
+    "«Это моё» → It's <b>mine</b>."
+   ],
+   "parts": [
+    {
+     "type": "translate",
+     "label": "",
+     "ru": "Переведите на английский язык.",
+     "en": "Translate into English.",
+     "items": [
+      {
+       "p": "Это не моя сумка. Моя — красная.",
+       "a": [
+        "This isn't my bag. Mine is red.",
+        "It isn't my bag. Mine is red.",
+        "That isn't my bag. Mine is red."
+       ]
+      },
+      {
+       "p": "Позвони мне завтра.",
+       "a": [
+        "(Call|Phone|Ring) me tomorrow."
+       ]
+      },
+      {
+       "p": "Она сама испекла этот торт.",
+       "a": [
+        "She baked this cake herself.",
+        "She made this cake herself."
+       ]
+      },
+      {
+       "p": "Мы с другом ходили в кино.",
+       "a": [
+        "My friend and I went to the cinema.",
+        "My friend and I went to the movies."
+       ]
+      },
+      {
+       "p": "Мои родители оба работают.",
+       "a": [
+        "Both my parents work.",
+        "My parents both work.",
+        "Both of my parents work."
+       ]
+      },
+      {
+       "p": "Можно мне ещё одно яблоко?",
+       "a": [
+        "Can I have another apple?",
+        "May I have another apple?",
+        "Could I have another apple?"
+       ]
+      },
+      {
+       "p": "Эти книги — их.",
+       "a": [
+        "These books are theirs."
+       ]
+      },
+      {
+       "p": "Они любят друг друга.",
+       "a": [
+        "They love each other."
+       ]
+      },
+      {
+       "p": "Это его телефон, а не её.",
+       "a": [
+        "(This|It) is his phone, not hers."
+       ]
+      },
+      {
+       "p": "Помоги мне, пожалуйста.",
+       "a": [
+        "(Please help me|Help me please)."
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
-    n: 9, title: "ОГЭ-формат: Twins", ru: "Текст с пропусками в формате ОГЭ",
-    tip: ["Местоимение справа меняет форму: I → me / my / mine / myself.",
-          "Также времена, мн. ч. и степени сравнения."],
-    parts: [
-      { type: "oge", label: "", ru: "Преобразуйте слова справа так, чтобы они грамматически соответствовали содержанию текста.", en: "Use the words on the right to complete the text.",
-        items: [
-          { t: "My name is Ilya, and I have a twin brother called Lev. People often mix [[us]] up.", w: "WE" },
-          { t: "Even our grandma sometimes [[calls]] me Lev!", w: "CALL" },
-          { t: "We look the same, but Lev is a bit [[taller]] than me.", w: "TALL" },
-          { t: "Lev loves sport, and [[his]] room is full of medals.", w: "HE" },
-          { t: "I prefer books. My room is [[quieter]] than his.", w: "QUIET" },
-          { t: "Last year we [[started]] learning Chinese together.", w: "START" },
-          { t: "We taught [[ourselves]] a lot of words with an app.", w: "WE" },
-          { t: "When people ask whose idea it was, I always say it was [[mine]].", w: "I" },
-          { t: "But Lev says it was [[his]]!", w: "HE" }
-        ] }
-    ]
+   "n": 9,
+   "title": "ОГЭ-формат: Twins",
+   "ru": "Текст с пропусками в формате ОГЭ",
+   "tip": [
+    "Местоимение справа меняет форму: I → me / my / mine / myself.",
+    "Также времена, мн. ч. и степени сравнения."
+   ],
+   "parts": [
+    {
+     "type": "oge",
+     "label": "",
+     "ru": "Преобразуйте слова справа так, чтобы они грамматически соответствовали содержанию текста.",
+     "en": "Use the words on the right to complete the text.",
+     "items": [
+      {
+       "t": "My name is Ilya, and I have a twin brother called Lev. People often mix [[us]] up.",
+       "w": "WE"
+      },
+      {
+       "t": "Even our grandma sometimes [[calls]] me Lev!",
+       "w": "CALL"
+      },
+      {
+       "t": "We look the same, but Lev is a bit [[taller]] than me.",
+       "w": "TALL"
+      },
+      {
+       "t": "Lev loves sport, and [[his]] room is full of medals.",
+       "w": "HE"
+      },
+      {
+       "t": "I prefer books. My room is [[quieter]] than his.",
+       "w": "QUIET"
+      },
+      {
+       "t": "Last year we [[started]] learning Chinese together.",
+       "w": "START"
+      },
+      {
+       "t": "We taught [[ourselves]] a lot of words with an app.",
+       "w": "WE"
+      },
+      {
+       "t": "When people ask whose idea it was, I always say it was [[mine]].",
+       "w": "I"
+      },
+      {
+       "t": "But Lev says it was [[his]]!",
+       "w": "HE"
+      }
+     ]
+    }
+   ]
   },
   {
-    n: 10, title: "ОГЭ-формат: The New Neighbours", ru: "Текст с пропусками в формате ОГЭ",
-    tip: ["Подлежащее → I / she / they; дополнение → me / her / them; чей? → my / her / their.",
-          "Порядковые: TWO → second."],
-    parts: [
-      { type: "oge", label: "", ru: "Преобразуйте слова справа так, чтобы они грамматически соответствовали содержанию текста.", en: "Use the words on the right to complete the text.",
-        items: [
-          { t: "Last month a new family [[moved]] into the flat next to ours.", w: "MOVE" },
-          { t: "They have two [[children]], a boy and a girl.", w: "CHILD" },
-          { t: "On the [[second]] day, Mum invited them for dinner.", w: "TWO" },
-          { t: "The girl, Alisa, is my age, and we [[became]] friends at once.", w: "BECOME" },
-          { t: "She told [[me]] that they had come from Murmansk.", w: "I" },
-          { t: "[[Their]] dog, Bim, is huge but very friendly.", w: "THEY" },
-          { t: "Now Alisa and I [[walk]] to school together every morning.", w: "WALK" },
-          { t: "Yesterday she showed me some photos of [[herself]] as a baby.", w: "SHE" },
-          { t: "I think she will become my [[best]] friend.", w: "GOOD" }
-        ] }
-    ]
+   "n": 10,
+   "title": "ОГЭ-формат: The New Neighbours",
+   "ru": "Текст с пропусками в формате ОГЭ",
+   "tip": [
+    "Подлежащее → I / she / they; дополнение → me / her / them; чей? → my / her / their.",
+    "Порядковые: TWO → second."
+   ],
+   "parts": [
+    {
+     "type": "oge",
+     "label": "",
+     "ru": "Преобразуйте слова справа так, чтобы они грамматически соответствовали содержанию текста.",
+     "en": "Use the words on the right to complete the text.",
+     "items": [
+      {
+       "t": "Last month a new family [[moved]] into the flat next to ours.",
+       "w": "MOVE"
+      },
+      {
+       "t": "They have two [[children]], a boy and a girl.",
+       "w": "CHILD"
+      },
+      {
+       "t": "On the [[second]] day, Mum invited them for dinner.",
+       "w": "TWO"
+      },
+      {
+       "t": "The girl, Alisa, is my age, and we [[became]] friends at once.",
+       "w": "BECOME"
+      },
+      {
+       "t": "She told [[me]] that they had come from Murmansk.",
+       "w": "I"
+      },
+      {
+       "t": "[[Their]] dog, Bim, is huge but very friendly.",
+       "w": "THEY"
+      },
+      {
+       "t": "Now Alisa and I [[walk]] to school together every morning.",
+       "w": "WALK"
+      },
+      {
+       "t": "Yesterday she showed me some photos of [[herself]] as a baby.",
+       "w": "SHE"
+      },
+      {
+       "t": "I think she will become my [[best]] friend.",
+       "w": "GOOD"
+      }
+     ]
+    }
+   ]
   }
-  ]
+ ]
 };
 
 // Rules ("Правила") and marker games ("Волшебные слова") for every topic.

@@ -233,175 +233,398 @@ nav.tabs button.spec[aria-current="true"] .num{background:var(--green);color:var
 </style>
 <div class="wrap backbar" style="padding-block:14px 0"><a href="index.html" style="color:var(--deep);font-family:var(--display);font-weight:800;text-decoration:none">← Все темы</a> &nbsp;·&nbsp; <a href="pdf/33-all-tenses.pdf" style="color:var(--deep);font-family:var(--display);font-weight:800;text-decoration:none">PDF для печати</a></div><div class="wrap" id="app"></div>
 <script>window.PS_DATA = {
-  title: "All Tenses",
-  subtitle: "10 страниц практики · уровень B1–B1+ · подготовка к ОГЭ",
-  pages: [
+ "title": "All Tenses",
+ "subtitle": "10 страниц практики · уровень B1–B1+ · подготовка к ОГЭ",
+ "pages": [
   {
-    n: 1, title: "Name the Tense", ru: "Какое это время?",
-    tip: ["Simple — V / V-s / V2 / will V · Continuous — be + V-ing · Perfect — have + V3",
-          "Perfect Continuous — have been + V-ing · Passive — be + V3"],
-    parts: [
-      { type: "gaps", label: "", ru: "Определите время выделенного глагола.", en: "Name the tense.",
-        bank: ["Present Simple","Present Continuous","Present Perfect","Present Perfect Continuous","Past Simple","Past Continuous","Past Perfect","Future Simple"],
-        items: ["She <u>has lost</u> her keys. → [[Present Perfect]]",
-                "I <u>was sleeping</u> when you called. → [[Past Continuous]]",
-                "He <u>plays</u> tennis every Sunday. → [[Present Simple]]",
-                "They <u>will arrive</u> tomorrow. → [[Future Simple]]",
-                "We <u>have been waiting</u> for an hour. → [[Present Perfect Continuous]]",
-                "The film <u>had started</u> before we came. → [[Past Perfect]]",
-                "Look! It <u>is snowing</u>. → [[Present Continuous]]",
-                "I <u>saw</u> him yesterday. → [[Past Simple]]"] }
-    ]
+   "n": 1,
+   "title": "Name the Tense",
+   "ru": "Какое это время?",
+   "tip": [
+    "Simple — V / V-s / V2 / will V · Continuous — be + V-ing · Perfect — have + V3",
+    "Perfect Continuous — have been + V-ing · Passive — be + V3"
+   ],
+   "parts": [
+    {
+     "type": "gaps",
+     "label": "",
+     "ru": "Определите время выделенного глагола.",
+     "en": "Name the tense.",
+     "bank": [
+      "Present Simple",
+      "Present Continuous",
+      "Present Perfect",
+      "Present Perfect Continuous",
+      "Past Simple",
+      "Past Continuous",
+      "Past Perfect",
+      "Future Simple"
+     ],
+     "items": [
+      "She <u>has lost</u> her keys. → [[Present Perfect]]",
+      "I <u>was sleeping</u> when you called. → [[Past Continuous]]",
+      "He <u>plays</u> tennis every Sunday. → [[Present Simple]]",
+      "They <u>will arrive</u> tomorrow. → [[Future Simple]]",
+      "We <u>have been waiting</u> for an hour. → [[Present Perfect Continuous]]",
+      "The film <u>had started</u> before we came. → [[Past Perfect]]",
+      "Look! It <u>is snowing</u>. → [[Present Continuous]]",
+      "I <u>saw</u> him yesterday. → [[Past Simple]]",
+      "My sister <u>is going to</u> study in Moscow. → [[be going to / going to / be going to future / going to future]]",
+      "When I came, they <u>had been talking</u> for an hour. → [[Past Perfect Continuous]]"
+     ]
+    }
+   ]
   },
   {
-    n: 2, title: "Markers Match", ru: "Маркер → время",
-    tip: ["every day, usually → Present Simple · now, Look! → Present Continuous",
-          "just, already, ever, since → Present Perfect · yesterday, ago → Past Simple",
-          "tomorrow, next week → Future · by the time, before (в прошлом) → Past Perfect"],
-    parts: [
-      { type: "gaps", label: "", ru: "Раскройте скобки. Время подскажут маркеры.", en: "Use the markers to choose the tense.",
-        items: ["She usually [[walks::walk]] to school.",
-                "Listen! Somebody [[is singing::sing]].",
-                "I [[have already done::already / do]] my homework.",
-                "We [[went::go]] to the zoo two days ago.",
-                "They [[will visit::visit]] us next summer.",
-                "At 8 p.m. yesterday I [[was having::have]] dinner.",
-                "By the time we arrived, the guests [[had left::leave]].",
-                "He [[has been working::work]] here since 2015.",
-                "[[Have::do]] you ever [[been::be]] to Spain?",
-                "Water [[boils::boil]] at 100°C."] }
-    ]
+   "n": 2,
+   "title": "Markers Match",
+   "ru": "Маркер → время",
+   "tip": [
+    "every day, usually → Present Simple · now, Look! → Present Continuous",
+    "just, already, ever, since → Present Perfect · yesterday, ago → Past Simple",
+    "tomorrow, next week → Future · by the time, before (в прошлом) → Past Perfect"
+   ],
+   "parts": [
+    {
+     "type": "gaps",
+     "label": "",
+     "ru": "Раскройте скобки. Время подскажут маркеры.",
+     "en": "Use the markers to choose the tense.",
+     "items": [
+      "She usually [[walks::walk]] to school.",
+      "Listen! Somebody [[is singing::sing]].",
+      "I [[have already done::already / do]] my homework.",
+      "We [[went::go]] to the zoo two days ago.",
+      "They [[will visit::visit]] us next summer.",
+      "At 8 p.m. yesterday I [[was having::have]] dinner.",
+      "By the time we arrived, the guests [[had left::leave]].",
+      "He [[has been working::work]] here since 2015.",
+      "[[Have::do]] you ever [[been::be]] to Spain?",
+      "Water [[boils::boil]] at 100°C."
+     ]
+    }
+   ]
   },
   {
-    n: 3, title: "Present Tenses Mix", ru: "Все настоящие времена",
-    tip: ["Обычно → Present Simple · сейчас → Present Continuous",
-          "результат, опыт → Present Perfect · как долго уже → Present Perfect Continuous"],
-    parts: [
-      { type: "gaps", label: "", ru: "Раскройте скобки, выбрав нужное настоящее время.", en: "Choose the correct present tense.",
-        items: ["My mum [[works::work]] in a hospital.",
-                "Right now she [[is talking::talk]] to a patient.",
-                "She [[has worked::work]] there for twenty years.",
-                "Today she [[has been working::work]] since 7 a.m. and she's very tired.",
-                "I [[don't know::not / know]] this word. What does it mean?",
-                "We [[have just bought::just / buy]] a new car.",
-                "Why [[are::be]] you [[laughing::laugh]]?",
-                "How long [[have::do]] you [[been learning::learn]] English?"] }
-    ]
+   "n": 3,
+   "title": "Present Tenses Mix",
+   "ru": "Все настоящие времена",
+   "tip": [
+    "Обычно → Present Simple · сейчас → Present Continuous",
+    "результат, опыт → Present Perfect · как долго уже → Present Perfect Continuous"
+   ],
+   "parts": [
+    {
+     "type": "gaps",
+     "label": "",
+     "ru": "Раскройте скобки, выбрав нужное настоящее время.",
+     "en": "Choose the correct present tense.",
+     "items": [
+      "My mum [[works::work]] in a hospital.",
+      "Right now she [[is talking::talk]] to a patient.",
+      "She [[has worked::work]] there for twenty years.",
+      "Today she [[has been working::work]] since 7 a.m. and she's very tired.",
+      "I [[don't know::not / know]] this word. What does it mean?",
+      "We [[have just bought::just / buy]] a new car.",
+      "Why [[are::be]] you [[laughing::laugh]]?",
+      "How long [[have::do]] you [[been learning::learn]] English?",
+      "Listen! Somebody [[is knocking::knock]] at the door.",
+      "Water [[boils::boil]] at 100 degrees."
+     ]
+    }
+   ]
   },
   {
-    n: 4, title: "Past Tenses Mix", ru: "Все прошедшие времена",
-    tip: ["Событие → Past Simple · фон, процесс → Past Continuous",
-          "раньше другого прошлого → Past Perfect"],
-    parts: [
-      { type: "gaps", label: "", ru: "Раскройте скобки, выбрав нужное прошедшее время.", en: "Choose the correct past tense.",
-        items: ["It [[was raining::rain]] when I [[left::leave]] home.",
-                "I [[forgot::forget]] my umbrella, so I [[got::get]] wet.",
-                "When I [[arrived::arrive]] at school, the lesson [[had already started::already / start]].",
-                "The teacher [[was writing::write]] on the board.",
-                "She [[looked::look]] at me and [[smiled::smile]].",
-                "I [[had never been::never / be]] late before, so she wasn't angry."] }
-    ]
+   "n": 4,
+   "title": "Past Tenses Mix",
+   "ru": "Все прошедшие времена",
+   "tip": [
+    "Событие → Past Simple · фон, процесс → Past Continuous",
+    "раньше другого прошлого → Past Perfect"
+   ],
+   "parts": [
+    {
+     "type": "gaps",
+     "label": "",
+     "ru": "Раскройте скобки, выбрав нужное прошедшее время.",
+     "en": "Choose the correct past tense.",
+     "items": [
+      "It [[was raining::rain]] when I [[left::leave]] home.",
+      "I [[forgot::forget]] my umbrella, so I [[got::get]] wet.",
+      "When I [[arrived::arrive]] at school, the lesson [[had already started::already / start]].",
+      "The teacher [[was writing::write]] on the board.",
+      "She [[looked::look]] at me and [[smiled::smile]].",
+      "I [[had never been::never / be]] late before, so she wasn't angry.",
+      "While we [[were walking::walk]] in the park, we [[met::meet]] our teacher.",
+      "By the time we [[got::get]] to the cinema, the film [[had begun::begin]].",
+      "Last summer we [[went::go]] to the sea.",
+      "At 8 o'clock yesterday I [[was doing::do]] my homework."
+     ]
+    }
+   ]
   },
   {
-    n: 5, title: "Future Mix", ru: "Будущее",
-    tip: ["Решение сейчас, мнение → will · план → going to",
-          "договорённость → Present Continuous · расписание → Present Simple · после when / if → Present Simple"],
-    parts: [
-      { type: "gaps", label: "", ru: "Раскройте скобки.", en: "Choose the correct future form.",
-        items: ["The train [[leaves::leave]] at 6:45 tomorrow morning.",
-                "We [[are going to visit::visit]] Grandma this weekend — we decided last week.",
-                "I'm thirsty. — I [[will get::get]] you some water.",
-                "I [[am meeting::meet]] Kate at the café at 5 — we arranged it yesterday.",
-                "I think it [[will be::be]] a great party.",
-                "I'll call you when I [[get::get]] home."] }
-    ]
+   "n": 5,
+   "title": "Future Mix",
+   "ru": "Будущее",
+   "tip": [
+    "Решение сейчас, мнение → will · план → going to",
+    "договорённость → Present Continuous · расписание → Present Simple · после when / if → Present Simple"
+   ],
+   "parts": [
+    {
+     "type": "gaps",
+     "label": "",
+     "ru": "Раскройте скобки.",
+     "en": "Choose the correct future form.",
+     "items": [
+      "The train [[leaves::leave]] at 6:45 tomorrow morning.",
+      "We [[are going to visit::visit]] Grandma this weekend — we decided last week.",
+      "I'm thirsty. — I [[will get::get]] you some water.",
+      "I [[am meeting::meet]] Kate at the café at 5 — we arranged it yesterday.",
+      "I think it [[will be::be]] a great party.",
+      "I'll call you when I [[get::get]] home.",
+      "Look at those dark clouds! It [[is going to rain::rain]].",
+      "If you [[come::come]] early, we'll go to the park.",
+      "By next June I [[will have finished::finish]] school.",
+      "This time tomorrow I [[will be flying::fly]] to Sochi."
+     ]
+    }
+   ]
   },
   {
-    n: 6, title: "Active and Passive", ru: "Залоги в разных временах",
-    tip: ["Present Simple Passive: is made · Past Simple Passive: was built",
-          "Present Perfect Passive: has been sold · Future Passive: will be opened"],
-    parts: [
-      { type: "gaps", label: "", ru: "Раскройте скобки: действительный или страдательный залог?", en: "Active or passive?",
-        items: ["This castle [[was built::build]] in the 15th century.",
-                "My grandad [[built::build]] our country house himself.",
-                "English [[is spoken::speak]] all over the world.",
-                "Look! Somebody [[has painted::paint]] the fence.",
-                "The new stadium [[will be opened::open]] next year.",
-                "All the tickets [[have been sold::sell]]."] }
-    ]
+   "n": 6,
+   "title": "Active and Passive",
+   "ru": "Залоги в разных временах",
+   "tip": [
+    "Present Simple Passive: is made · Past Simple Passive: was built",
+    "Present Perfect Passive: has been sold · Future Passive: will be opened"
+   ],
+   "parts": [
+    {
+     "type": "gaps",
+     "label": "",
+     "ru": "Раскройте скобки: действительный или страдательный залог?",
+     "en": "Active or passive?",
+     "items": [
+      "This castle [[was built::build]] in the 15th century.",
+      "My grandad [[built::build]] our country house himself.",
+      "English [[is spoken::speak]] all over the world.",
+      "Look! Somebody [[has painted::paint]] the fence.",
+      "The new stadium [[will be opened::open]] next year.",
+      "All the tickets [[have been sold::sell]].",
+      "Our school [[was founded::found]] in 1960.",
+      "My mum [[cooks::cook]] dinner every evening.",
+      "The letter [[will be sent::send]] tomorrow.",
+      "Millions of people [[visit::visit]] Moscow every year."
+     ]
+    }
+   ]
   },
   {
-    n: 7, title: "Same Verb, Different Tense", ru: "Один глагол — разные времена",
-    tip: ["Читайте каждое предложение целиком и ищите маркер."],
-    parts: [
-      { type: "gaps", label: "", ru: "Раскройте скобки (глагол read).", en: "Use the verb read.",
-        items: ["I [[read::read]] every evening before bed.",
-                "Shh! I [[am reading::read]].",
-                "I [[have read::read]] this book three times.",
-                "I [[read::read]] a great article yesterday.",
-                "I [[was reading::read]] when the lights went out.",
-                "I [[will read::read]] your essay tomorrow.",
-                "I [[have been reading::read]] for two hours — I need a break.",
-                "I [[had read::read]] the book before I saw the film."] }
-    ]
+   "n": 7,
+   "title": "Same Verb, Different Tense",
+   "ru": "Один глагол — разные времена",
+   "tip": [
+    "Читайте каждое предложение целиком и ищите маркер."
+   ],
+   "parts": [
+    {
+     "type": "gaps",
+     "label": "",
+     "ru": "Раскройте скобки (глагол read).",
+     "en": "Use the verb read.",
+     "items": [
+      "I [[read::read]] every evening before bed.",
+      "Shh! I [[am reading::read]].",
+      "I [[have read::read]] this book three times.",
+      "I [[read::read]] a great article yesterday.",
+      "I [[was reading::read]] when the lights went out.",
+      "I [[will read::read]] your essay tomorrow.",
+      "I [[have been reading::read]] for two hours — I need a break.",
+      "I [[had read::read]] the book before I saw the film.",
+      "I [[am going to read::read]] this book in the summer — I've already bought it.",
+      "Every year this book [[is read::read]] by millions of children all over the world."
+     ]
+    }
+   ]
   },
   {
-    n: 8, title: "Spot the Mistake", ru: "Найди и исправь ошибку",
-    tip: ["В каждом предложении <b>не больше одной</b> ошибки. Два предложения правильные."],
-    parts: [
-      { type: "errors", label: "", ru: "Нажмите на неправильное слово и впишите правильный вариант. Если ошибки нет, нажмите «Ошибки нет».", en: "Find and correct the mistake. Two sentences are correct.",
-        items: ["I *have|—* saw him yesterday.",
-                "She *live|lives* in Moscow.",
-                "Look! It is *rain|raining*.",
-                "I have lived here *since|for* five years.",
-                "When I came, they were *have|having* dinner.",
-                "If it *will|—* rains, we'll stay at home.",
-                "He *don't|doesn't* like coffee.",
-                "We were watching TV when the phone rang.",
-                "I *know|have* known her for ages.",
-                "The house *is|was* built in 1990.",
-                "Have you ever been to London?",
-                "She *has|had* left before I arrived.",
-                "I *am|have* been waiting for an hour.",
-                "Did you *went|go* to school yesterday?"] }
-    ]
+   "n": 8,
+   "title": "Spot the Mistake",
+   "ru": "Найди и исправь ошибку",
+   "tip": [
+    "В каждом предложении <b>не больше одной</b> ошибки. Два предложения правильные."
+   ],
+   "parts": [
+    {
+     "type": "errors",
+     "label": "",
+     "ru": "Нажмите на неправильное слово и впишите правильный вариант. Если ошибки нет, нажмите «Ошибки нет».",
+     "en": "Find and correct the mistake. Two sentences are correct.",
+     "items": [
+      "I *have|—* saw him yesterday.",
+      "She *live|lives* in Moscow.",
+      "Look! It is *rain|raining*.",
+      "I have lived here *since|for* five years.",
+      "When I came, they were *have|having* dinner.",
+      "If it *will|—* rains, we'll stay at home.",
+      "He *don't|doesn't* like coffee.",
+      "We were watching TV when the phone rang.",
+      "I *know|have* known her for ages.",
+      "The house *is|was* built in 1990.",
+      "Have you ever been to London?",
+      "She *has|had* left before I arrived.",
+      "I *am|have* been waiting for an hour.",
+      "Did you *went|go* to school yesterday?"
+     ]
+    }
+   ]
   },
   {
-    n: 9, title: "Lost in Translation", ru: "Перевод: все времена",
-    tip: ["Сначала определите время по смыслу и маркерам, потом переводите."],
-    parts: [
-      { type: "translate", label: "", ru: "Переведите на английский язык.", en: "Translate into English.",
-        items: [
-          { p: "Я обычно встаю в семь.", a: ["I usually get up at (seven|7)( o'clock|)."] },
-          { p: "Смотри! Дети играют в снегу.", a: ["Look! The children are playing in the snow.", "Look! The kids are playing in the snow."] },
-          { p: "Я уже прочитал эту книгу.", a: ["I have already read this book.", "I have read this book already."] },
-          { p: "Вчера мы ходили в театр.", a: ["We went to the theatre yesterday.", "Yesterday we went to the theatre.", "We went to the theater yesterday."] },
-          { p: "Когда я пришёл, мама готовила ужин.", a: ["When I (came|got|arrived) home(,|) (Mum|Mom|my mum|my mom|mother|my mother) was cooking dinner.", "When I (came|arrived)(,|) (Mum|Mom|my mum|my mom|mother|my mother) was cooking dinner.", "When I (came|got|arrived) home(,|) (Mum|Mom|my mum|my mom|mother|my mother) was making dinner."] },
-          { p: "Я учу английский пять лет.", a: ["I have been learning English for five years.", "I have been studying English for five years.", "I have learnt English for five years.", "I have learned English for five years."] },
-          { p: "Завтра я позвоню тебе.", a: ["I will (call|phone|ring) you tomorrow.", "Tomorrow I will (call|phone|ring) you."] },
-          { p: "Этот мост построили сто лет назад.", a: ["This bridge was built (a|one) hundred years ago."] }
-        ] }
-    ]
+   "n": 9,
+   "title": "Lost in Translation",
+   "ru": "Перевод: все времена",
+   "tip": [
+    "Сначала определите время по смыслу и маркерам, потом переводите."
+   ],
+   "parts": [
+    {
+     "type": "translate",
+     "label": "",
+     "ru": "Переведите на английский язык.",
+     "en": "Translate into English.",
+     "items": [
+      {
+       "p": "Я обычно встаю в семь.",
+       "a": [
+        "I usually get up at (seven|7)( o'clock|)."
+       ]
+      },
+      {
+       "p": "Смотри! Дети играют в снегу.",
+       "a": [
+        "Look! The children are playing in the snow.",
+        "Look! The kids are playing in the snow."
+       ]
+      },
+      {
+       "p": "Я уже прочитал эту книгу.",
+       "a": [
+        "I have already read this book.",
+        "I have read this book already."
+       ]
+      },
+      {
+       "p": "Вчера мы ходили в театр.",
+       "a": [
+        "We went to the theatre yesterday.",
+        "Yesterday we went to the theatre.",
+        "We went to the theater yesterday."
+       ]
+      },
+      {
+       "p": "Когда я пришёл, мама готовила ужин.",
+       "a": [
+        "When I (came|got|arrived) home(,|) (Mum|Mom|my mum|my mom|mother|my mother) was cooking dinner.",
+        "When I (came|arrived)(,|) (Mum|Mom|my mum|my mom|mother|my mother) was cooking dinner.",
+        "When I (came|got|arrived) home(,|) (Mum|Mom|my mum|my mom|mother|my mother) was making dinner."
+       ]
+      },
+      {
+       "p": "Я учу английский пять лет.",
+       "a": [
+        "I have been learning English for five years.",
+        "I have been studying English for five years.",
+        "I have learnt English for five years.",
+        "I have learned English for five years."
+       ]
+      },
+      {
+       "p": "Завтра я позвоню тебе.",
+       "a": [
+        "I will (call|phone|ring) you tomorrow.",
+        "Tomorrow I will (call|phone|ring) you."
+       ]
+      },
+      {
+       "p": "Этот мост построили сто лет назад.",
+       "a": [
+        "This bridge was built (a|one) hundred years ago."
+       ]
+      },
+      {
+       "p": "Я никогда не был в Лондоне.",
+       "a": [
+        "I have never been to London."
+       ]
+      },
+      {
+       "p": "К тому времени, как мы пришли, поезд уже ушёл.",
+       "a": [
+        "By the time we (came|arrived|got there), the train had already (left|gone).",
+        "When we (came|arrived|got there), the train had already (left|gone)."
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
-    n: 10, title: "ОГЭ-формат: A Day to Remember", ru: "Текст с пропусками в формате ОГЭ",
-    tip: ["В тексте все времена. Ищите маркеры!"],
-    parts: [
-      { type: "oge", label: "", ru: "Преобразуйте слова справа так, чтобы они грамматически соответствовали содержанию текста.", en: "Use the words on the right to complete the text.",
-        items: [
-          { t: "My name is Nastya, and I [[live]] in Pskov.", w: "LIVE" },
-          { t: "I [[have studied]] ballet since I was five.", w: "STUDY" },
-          { t: "Last month our school [[took]] part in a big dance competition in Moscow.", w: "TAKE" },
-          { t: "While we [[were dancing]] on stage, I suddenly forgot the steps!", w: "DANCE" },
-          { t: "Luckily, my partner [[had practised / had practiced]] the dance many times, so he helped me.", w: "PRACTISE" },
-          { t: "In the end, we [[won]] second prize.", w: "WIN" },
-          { t: "Our photo [[was published]] in the local newspaper.", w: "PUBLISH" },
-          { t: "Right now I [[am preparing]] for the next competition.", w: "PREPARE" },
-          { t: "I'm sure we [[will win]] first prize next time!", w: "WIN" }
-        ] }
-    ]
+   "n": 10,
+   "title": "ОГЭ-формат: A Day to Remember",
+   "ru": "Текст с пропусками в формате ОГЭ",
+   "tip": [
+    "В тексте все времена. Ищите маркеры!"
+   ],
+   "parts": [
+    {
+     "type": "oge",
+     "label": "",
+     "ru": "Преобразуйте слова справа так, чтобы они грамматически соответствовали содержанию текста.",
+     "en": "Use the words on the right to complete the text.",
+     "items": [
+      {
+       "t": "My name is Nastya, and I [[live]] in Pskov.",
+       "w": "LIVE"
+      },
+      {
+       "t": "I [[have studied]] ballet since I was five.",
+       "w": "STUDY"
+      },
+      {
+       "t": "Last month our school [[took]] part in a big dance competition in Moscow.",
+       "w": "TAKE"
+      },
+      {
+       "t": "While we [[were dancing]] on stage, I suddenly forgot the steps!",
+       "w": "DANCE"
+      },
+      {
+       "t": "Luckily, my partner [[had practised / had practiced]] the dance many times, so he helped me.",
+       "w": "PRACTISE"
+      },
+      {
+       "t": "In the end, we [[won]] second prize.",
+       "w": "WIN"
+      },
+      {
+       "t": "Our photo [[was published]] in the local newspaper.",
+       "w": "PUBLISH"
+      },
+      {
+       "t": "Right now I [[am preparing]] for the next competition.",
+       "w": "PREPARE"
+      },
+      {
+       "t": "I'm sure we [[will win]] first prize next time!",
+       "w": "WIN"
+      }
+     ]
+    }
+   ]
   }
-  ]
+ ]
 };
 
 // Rules ("Правила") and marker games ("Волшебные слова") for every topic.

@@ -233,197 +233,434 @@ nav.tabs button.spec[aria-current="true"] .num{background:var(--green);color:var
 </style>
 <div class="wrap backbar" style="padding-block:14px 0"><a href="index.html" style="color:var(--deep);font-family:var(--display);font-weight:800;text-decoration:none">← Все темы</a> &nbsp;·&nbsp; <a href="pdf/27-adjectives-adverbs.pdf" style="color:var(--deep);font-family:var(--display);font-weight:800;text-decoration:none">PDF для печати</a></div><div class="wrap" id="app"></div>
 <script>window.PS_DATA = {
-  title: "Adjectives & Adverbs",
-  subtitle: "10 страниц практики · уровень B1–B1+ · подготовка к ОГЭ",
-  pages: [
+ "title": "Adjectives & Adverbs",
+ "subtitle": "10 страниц практики · уровень B1–B1+ · подготовка к ОГЭ",
+ "pages": [
   {
-    n: 1, title: "Comparative & Superlative", ru: "Степени сравнения по правилу",
-    tip: ["Короткие и на -y: <b>-er / the -est</b>: cold → colder → the coldest; happy → happier → the happiest",
-          "Удвоение: big → bigger · -e: nice → nicer",
-          "Длинные: <b>more / the most</b>: interesting → more interesting → the most interesting"],
-    parts: [
-      { type: "gaps", label: "", ru: "Напишите сравнительную и превосходную степень.", en: "Write the comparative and superlative.",
-        items: ["cold → [[colder]] → [[the coldest]]",
-                "big → [[bigger]] → [[the biggest]]",
-                "nice → [[nicer]] → [[the nicest]]",
-                "happy → [[happier]] → [[the happiest]]",
-                "hot → [[hotter]] → [[the hottest]]",
-                "easy → [[easier]] → [[the easiest]]",
-                "famous → [[more famous]] → [[the most famous]]",
-                "beautiful → [[more beautiful]] → [[the most beautiful]]",
-                "thin → [[thinner]] → [[the thinnest]]",
-                "expensive → [[more expensive]] → [[the most expensive]]"] }
-    ]
+   "n": 1,
+   "title": "Comparative & Superlative",
+   "ru": "Степени сравнения по правилу",
+   "tip": [
+    "Короткие и на -y: <b>-er / the -est</b>: cold → colder → the coldest; happy → happier → the happiest",
+    "Удвоение: big → bigger · -e: nice → nicer",
+    "Длинные: <b>more / the most</b>: interesting → more interesting → the most interesting"
+   ],
+   "parts": [
+    {
+     "type": "gaps",
+     "label": "",
+     "ru": "Напишите сравнительную и превосходную степень.",
+     "en": "Write the comparative and superlative.",
+     "items": [
+      "cold → [[colder]] → [[the coldest]]",
+      "big → [[bigger]] → [[the biggest]]",
+      "nice → [[nicer]] → [[the nicest]]",
+      "happy → [[happier]] → [[the happiest]]",
+      "hot → [[hotter]] → [[the hottest]]",
+      "easy → [[easier]] → [[the easiest]]",
+      "famous → [[more famous]] → [[the most famous]]",
+      "beautiful → [[more beautiful]] → [[the most beautiful]]",
+      "thin → [[thinner]] → [[the thinnest]]",
+      "expensive → [[more expensive]] → [[the most expensive]]"
+     ]
+    }
+   ]
   },
   {
-    n: 2, title: "Irregular Forms", ru: "Исключения",
-    tip: ["good → <b>better</b> → <b>the best</b> · bad → <b>worse</b> → <b>the worst</b>",
-          "many / much → <b>more</b> → <b>the most</b> · little → <b>less</b> → <b>the least</b>",
-          "far → <b>farther / further</b> → <b>the farthest / furthest</b>"],
-    parts: [
-      { type: "gaps", label: "", ru: "Раскройте скобки, используя нужную степень.", en: "Use the correct form.",
-        items: ["This is the [[best::good]] pizza I have ever eaten!",
-                "My cold is [[worse::bad]] today than yesterday.",
-                "Who has [[more::many]] books, you or your brother?",
-                "Moscow is [[farther / further::far]] from London than Paris is.",
-                "This is the [[worst::bad]] film of the year.",
-                "I have [[less::little]] free time than last year.",
-                "Your English is getting [[better::good]] and better!",
-                "Which is the [[most::many]] popular sport in your country?"] }
-    ]
+   "n": 2,
+   "title": "Irregular Forms",
+   "ru": "Исключения",
+   "tip": [
+    "good → <b>better</b> → <b>the best</b> · bad → <b>worse</b> → <b>the worst</b>",
+    "many / much → <b>more</b> → <b>the most</b> · little → <b>less</b> → <b>the least</b>",
+    "far → <b>farther / further</b> → <b>the farthest / furthest</b>"
+   ],
+   "parts": [
+    {
+     "type": "gaps",
+     "label": "",
+     "ru": "Раскройте скобки, используя нужную степень.",
+     "en": "Use the correct form.",
+     "items": [
+      "This is the [[best::good]] pizza I have ever eaten!",
+      "My cold is [[worse::bad]] today than yesterday.",
+      "Who has [[more::many]] books, you or your brother?",
+      "Moscow is [[farther / further::far]] from London than Paris is.",
+      "This is the [[worst::bad]] film of the year.",
+      "I have [[less::little]] free time than last year.",
+      "Your English is getting [[better::good]] and better!",
+      "Which is the [[most::many]] popular sport in your country?",
+      "She is the [[best::good]] student in our class.",
+      "I ate [[less::little]] cake than you."
+     ]
+    }
+   ]
   },
   {
-    n: 3, title: "Than, The, As…As", ru: "Сравнение в предложении",
-    tip: ["<b>than</b> — чем: Kate is taller <b>than</b> Ann.",
-          "<b>the</b> + превосходная + <b>in / of</b>: the tallest <b>in</b> the class",
-          "<b>as … as</b> — такой же: as tall as · <b>not so / not as … as</b> — не такой"],
-    parts: [
-      { type: "gaps", label: "", ru: "Раскройте скобки.", en: "Use the correct form.",
-        items: ["An elephant is [[heavier::heavy]] than a horse.",
-                "The Volga is the [[longest::long]] river in Europe.",
-                "My brother is as [[tall::tall]] as my dad.",
-                "This test is not so [[difficult::difficult]] as the last one.",
-                "Today is the [[hottest::hot]] day of the year.",
-                "Cats are [[more independent::independent]] than dogs.",
-                "The more you read, the [[more::much]] you know.",
-                "This phone is much [[cheaper::cheap]] than that one."] },
-      { type: "full", label: "B", ru: "Перепишите, используя (not) as … as.", en: "Rewrite with as … as.",
-        items: [
-          { p: "Tom is 160 cm. Ben is 160 cm. (tall)", a: ["Tom is as tall as Ben.", "Ben is as tall as Tom."] },
-          { p: "The book is more interesting than the film. (the film / interesting)", a: ["The film is not (as|so) interesting as the book.", "The film isn't (as|so) interesting as the book."] }
-        ] }
-    ]
+   "n": 3,
+   "title": "Than, The, As…As",
+   "ru": "Сравнение в предложении",
+   "tip": [
+    "<b>than</b> — чем: Kate is taller <b>than</b> Ann.",
+    "<b>the</b> + превосходная + <b>in / of</b>: the tallest <b>in</b> the class",
+    "<b>as … as</b> — такой же: as tall as · <b>not so / not as … as</b> — не такой"
+   ],
+   "parts": [
+    {
+     "type": "gaps",
+     "label": "",
+     "ru": "Раскройте скобки.",
+     "en": "Use the correct form.",
+     "items": [
+      "An elephant is [[heavier::heavy]] than a horse.",
+      "The Volga is the [[longest::long]] river in Europe.",
+      "My brother is as [[tall::tall]] as my dad.",
+      "This test is not so [[difficult::difficult]] as the last one.",
+      "Today is the [[hottest::hot]] day of the year.",
+      "Cats are [[more independent::independent]] than dogs.",
+      "The more you read, the [[more::much]] you know.",
+      "This phone is much [[cheaper::cheap]] than that one.",
+      "Your bag is [[bigger::big]] than mine.",
+      "This is the [[most interesting::interesting]] book I have ever read."
+     ]
+    },
+    {
+     "type": "full",
+     "label": "B",
+     "ru": "Перепишите, используя (not) as … as.",
+     "en": "Rewrite with as … as.",
+     "items": [
+      {
+       "p": "Tom is 160 cm. Ben is 160 cm. (tall)",
+       "a": [
+        "Tom is as tall as Ben.",
+        "Ben is as tall as Tom."
+       ]
+      },
+      {
+       "p": "The book is more interesting than the film. (the film / interesting)",
+       "a": [
+        "The film is not (as|so) interesting as the book.",
+        "The film isn't (as|so) interesting as the book."
+       ]
+      },
+      {
+       "p": "Anna is 15. Kate is 15. (old)",
+       "a": [
+        "Anna is as old as Kate.",
+        "Kate is as old as Anna."
+       ]
+      },
+      {
+       "p": "A cat is smaller than a dog. (the dog / small)",
+       "a": [
+        "(A|The) dog (is not|isn't) (as|so) small as (a|the) cat."
+       ]
+      },
+      {
+       "p": "My room is 12 m². Your room is 12 m². (big)",
+       "a": [
+        "My room is as big as (your room|yours).",
+        "Your room is as big as (my room|mine)."
+       ]
+      },
+      {
+       "p": "Moscow is bigger than Kazan. (Kazan / big)",
+       "a": [
+        "Kazan (is not|isn't) (as|so) big as Moscow."
+       ]
+      },
+      {
+       "p": "Maths is more difficult than English for me. (English / difficult)",
+       "a": [
+        "English (is not|isn't) (as|so) difficult as maths( for me|).",
+        "For me English (is not|isn't) (as|so) difficult as maths."
+       ]
+      },
+      {
+       "p": "Tom runs fast. Max runs fast too. (fast)",
+       "a": [
+        "Tom runs as fast as Max.",
+        "Max runs as fast as Tom."
+       ]
+      },
+      {
+       "p": "Summer is warmer than spring. (spring / warm)",
+       "a": [
+        "Spring (is not|isn't) (as|so) warm as summer."
+       ]
+      },
+      {
+       "p": "The new phone is more expensive than the old one. (the old phone / expensive)",
+       "a": [
+        "The old phone (is not|isn't) (as|so) expensive as the new (one|phone)."
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
-    n: 4, title: "Adjective or Adverb?", ru: "Какой? или Как?",
-    tip: ["Прилагательное — какой?: She is a <b>careful</b> driver.",
-          "Наречие — как?: She drives <b>carefully</b>. good → <b>well</b>",
-          "fast, hard, early, late — без -ly! hardly = почти не"],
-    parts: [
-      { type: "gaps", label: "", ru: "Выберите правильный вариант.", en: "Choose the correct option.",
-        items: ["She sings {{beautifully|beautiful}}.",
-                "He is a {{good|well}} footballer. He plays {{well|good}}.",
-                "Please speak {{slowly|slow}}. I don't understand.",
-                "This soup is very {{hot|hotly}}.",
-                "My dad works very {{hard|hardly}}.",
-                "I can {{hardly|hard}} hear you. Speak louder!",
-                "The test was {{easy|easily}}. I did it {{easily|easy}}.",
-                "He runs very {{fast|fastly}}.",
-                "She arrived {{late|lately}} because of the traffic.",
-                "Drive {{carefully|careful}}! The road is wet."] }
-    ]
+   "n": 4,
+   "title": "Adjective or Adverb?",
+   "ru": "Какой? или Как?",
+   "tip": [
+    "Прилагательное — какой?: She is a <b>careful</b> driver.",
+    "Наречие — как?: She drives <b>carefully</b>. good → <b>well</b>",
+    "fast, hard, early, late — без -ly! hardly = почти не"
+   ],
+   "parts": [
+    {
+     "type": "gaps",
+     "label": "",
+     "ru": "Выберите правильный вариант.",
+     "en": "Choose the correct option.",
+     "items": [
+      "She sings {{beautifully|beautiful}}.",
+      "He is a {{good|well}} footballer. He plays {{well|good}}.",
+      "Please speak {{slowly|slow}}. I don't understand.",
+      "This soup is very {{hot|hotly}}.",
+      "My dad works very {{hard|hardly}}.",
+      "I can {{hardly|hard}} hear you. Speak louder!",
+      "The test was {{easy|easily}}. I did it {{easily|easy}}.",
+      "He runs very {{fast|fastly}}.",
+      "She arrived {{late|lately}} because of the traffic.",
+      "Drive {{carefully|careful}}! The road is wet."
+     ]
+    }
+   ]
   },
   {
-    n: 5, title: "-ed or -ing?", ru: "bored или boring?",
-    tip: ["<b>-ed</b> — что чувствует человек: I'm <b>bored</b>. She is <b>interested</b> in art.",
-          "<b>-ing</b> — какой предмет / ситуация: The film is <b>boring</b>. Art is <b>interesting</b>."],
-    parts: [
-      { type: "gaps", label: "", ru: "Выберите правильный вариант.", en: "Choose the correct option.",
-        items: ["The lesson was so {{boring|bored}} that I fell asleep.",
-                "I'm {{bored|boring}}. Let's do something!",
-                "She is {{interested|interesting}} in history.",
-                "That was an {{amazing|amazed}} concert!",
-                "We were {{tired|tiring}} after the long walk.",
-                "The journey was very {{tiring|tired}}.",
-                "I was {{surprised|surprising}} to see him there.",
-                "The news was really {{exciting|excited}}.",
-                "The children are {{excited|exciting}} about the holidays.",
-                "Are you {{frightened|frightening}} of spiders?"] }
-    ]
+   "n": 5,
+   "title": "-ed or -ing?",
+   "ru": "bored или boring?",
+   "tip": [
+    "<b>-ed</b> — что чувствует человек: I'm <b>bored</b>. She is <b>interested</b> in art.",
+    "<b>-ing</b> — какой предмет / ситуация: The film is <b>boring</b>. Art is <b>interesting</b>."
+   ],
+   "parts": [
+    {
+     "type": "gaps",
+     "label": "",
+     "ru": "Выберите правильный вариант.",
+     "en": "Choose the correct option.",
+     "items": [
+      "The lesson was so {{boring|bored}} that I fell asleep.",
+      "I'm {{bored|boring}}. Let's do something!",
+      "She is {{interested|interesting}} in history.",
+      "That was an {{amazing|amazed}} concert!",
+      "We were {{tired|tiring}} after the long walk.",
+      "The journey was very {{tiring|tired}}.",
+      "I was {{surprised|surprising}} to see him there.",
+      "The news was really {{exciting|excited}}.",
+      "The children are {{excited|exciting}} about the holidays.",
+      "Are you {{frightened|frightening}} of spiders?"
+     ]
+    }
+   ]
   },
   {
-    n: 6, title: "Comparing Adverbs", ru: "Степени сравнения наречий",
-    tip: ["fast → <b>faster</b> → <b>the fastest</b> · hard → harder → the hardest",
-          "-ly: carefully → <b>more carefully</b> → <b>the most carefully</b>",
-          "well → <b>better</b> → <b>the best</b> · badly → <b>worse</b> → <b>the worst</b>"],
-    parts: [
-      { type: "gaps", label: "", ru: "Раскройте скобки.", en: "Use the correct form of the adverb.",
-        items: ["Can you speak [[more slowly::slowly]], please?",
-                "Kate runs [[faster::fast]] than me.",
-                "Who in your class sings [[the best::well]]?",
-                "You should drive [[more carefully::carefully]].",
-                "My team played [[worse::badly]] than last week.",
-                "She works [[harder::hard]] than anyone else.",
-                "Of all the students, Max answered [[the most clearly::clearly]].",
-                "Please come [[earlier::early]] next time."] }
-    ]
+   "n": 6,
+   "title": "Comparing Adverbs",
+   "ru": "Степени сравнения наречий",
+   "tip": [
+    "fast → <b>faster</b> → <b>the fastest</b> · hard → harder → the hardest",
+    "-ly: carefully → <b>more carefully</b> → <b>the most carefully</b>",
+    "well → <b>better</b> → <b>the best</b> · badly → <b>worse</b> → <b>the worst</b>"
+   ],
+   "parts": [
+    {
+     "type": "gaps",
+     "label": "",
+     "ru": "Раскройте скобки.",
+     "en": "Use the correct form of the adverb.",
+     "items": [
+      "Can you speak [[more slowly::slowly]], please?",
+      "Kate runs [[faster::fast]] than me.",
+      "Who in your class sings [[the best::well]]?",
+      "You should drive [[more carefully::carefully]].",
+      "My team played [[worse::badly]] than last week.",
+      "She works [[harder::hard]] than anyone else.",
+      "Of all the students, Max answered [[the most clearly::clearly]].",
+      "Please come [[earlier::early]] next time.",
+      "Anna speaks English [[better::well]] than her brother.",
+      "Please write [[more neatly::neatly]] next time."
+     ]
+    }
+   ]
   },
   {
-    n: 7, title: "Word Order & Linking Verbs", ru: "Порядок прилагательных · look, feel, sound",
-    tip: ["Порядок: мнение → размер → возраст → форма → цвет → происхождение → материал",
-          "После <b>look, feel, seem, sound, taste, smell</b> — прилагательное: You look <b>tired</b>."],
-    parts: [
-      { type: "gaps", label: "", ru: "Выберите правильный порядок или форму.", en: "Choose the correct option.",
-        items: ["She has {{long blond|blond long}} hair.",
-                "We bought a {{big round wooden|wooden round big}} table.",
-                "He drives a {{beautiful old Italian|Italian old beautiful}} car.",
-                "This cake tastes {{good|well}}.",
-                "You look {{happy|happily}} today!",
-                "That sounds {{great|greatly}}!",
-                "I feel {{bad|badly}} about what I said.",
-                "The flowers smell {{lovely|lovelily}}."] }
-    ]
+   "n": 7,
+   "title": "Word Order & Linking Verbs",
+   "ru": "Порядок прилагательных · look, feel, sound",
+   "tip": [
+    "Порядок: мнение → размер → возраст → форма → цвет → происхождение → материал",
+    "После <b>look, feel, seem, sound, taste, smell</b> — прилагательное: You look <b>tired</b>."
+   ],
+   "parts": [
+    {
+     "type": "gaps",
+     "label": "",
+     "ru": "Выберите правильный порядок или форму.",
+     "en": "Choose the correct option.",
+     "items": [
+      "She has {{long blond|blond long}} hair.",
+      "We bought a {{big round wooden|wooden round big}} table.",
+      "He drives a {{beautiful old Italian|Italian old beautiful}} car.",
+      "This cake tastes {{good|well}}.",
+      "You look {{happy|happily}} today!",
+      "That sounds {{great|greatly}}!",
+      "I feel {{bad|badly}} about what I said.",
+      "The flowers smell {{lovely|lovelily}}.",
+      "She wore a {{lovely long red|red long lovely}} dress.",
+      "The music sounds {{loud|loudly}}."
+     ]
+    }
+   ]
   },
   {
-    n: 8, title: "Spot the Mistake", ru: "Найди и исправь ошибку",
-    tip: ["В каждом предложении <b>не больше одной</b> ошибки. Два предложения правильные."],
-    parts: [
-      { type: "errors", label: "", ru: "Нажмите на неправильное слово и впишите правильный вариант. Если ошибки нет, нажмите «Ошибки нет».", en: "Find and correct the mistake. Two sentences are correct.",
-        items: ["She is *tallest|taller* than me.",
-                "This is the *goodest|best* day ever!",
-                "He is taller *then|than* his father.",
-                "This is the *most|—* biggest city in Russia.",
-                "She sings very *good|well*.",
-                "I'm *boring|bored*. Let's go out.",
-                "My bag is heavier than yours.",
-                "He drives very *careful|carefully*.",
-                "Today is *worst|worse* than yesterday.",
-                "She is as tall *than|as* her mum.",
-                "You look tired.",
-                "He runs *fastly|fast*.",
-                "This is the *happyest|happiest* day of my life.",
-                "The film was very *interested|interesting*."] }
-    ]
+   "n": 8,
+   "title": "Spot the Mistake",
+   "ru": "Найди и исправь ошибку",
+   "tip": [
+    "В каждом предложении <b>не больше одной</b> ошибки. Два предложения правильные."
+   ],
+   "parts": [
+    {
+     "type": "errors",
+     "label": "",
+     "ru": "Нажмите на неправильное слово и впишите правильный вариант. Если ошибки нет, нажмите «Ошибки нет».",
+     "en": "Find and correct the mistake. Two sentences are correct.",
+     "items": [
+      "She is *tallest|taller* than me.",
+      "This is the *goodest|best* day ever!",
+      "He is taller *then|than* his father.",
+      "This is the *most|—* biggest city in Russia.",
+      "She sings very *good|well*.",
+      "I'm *boring|bored*. Let's go out.",
+      "My bag is heavier than yours.",
+      "He drives very *careful|carefully*.",
+      "Today is *worst|worse* than yesterday.",
+      "She is as tall *than|as* her mum.",
+      "You look tired.",
+      "He runs *fastly|fast*.",
+      "This is the *happyest|happiest* day of my life.",
+      "The film was very *interested|interesting*."
+     ]
+    }
+   ]
   },
   {
-    n: 9, title: "ОГЭ-формат: Record Breakers", ru: "Текст с пропусками в формате ОГЭ",
-    tip: ["Прилагательное справа: the … → превосходная; than → сравнительная.",
-          "Также времена глаголов и мн. ч."],
-    parts: [
-      { type: "oge", label: "", ru: "Преобразуйте слова справа так, чтобы они грамматически соответствовали содержанию текста.", en: "Use the words on the right to complete the text.",
-        items: [
-          { t: "The cheetah is the [[fastest]] land animal in the world.", w: "FAST" },
-          { t: "It can run [[faster]] than a car in a city.", w: "FAST" },
-          { t: "The blue whale is even [[bigger]] than the largest dinosaurs.", w: "BIG" },
-          { t: "Its tongue [[weighs]] as much as an elephant!", w: "WEIGH" },
-          { t: "The [[oldest]] tree on Earth is almost 5,000 years old.", w: "OLD" },
-          { t: "Scientists [[found]] it in California in the 1950s.", w: "FIND" },
-          { t: "Mount Everest is the [[highest]] mountain in the world.", w: "HIGH" },
-          { t: "Every year hundreds of [[people]] try to climb it.", w: "PERSON" },
-          { t: "But only the [[best]] climbers reach the top.", w: "GOOD" }
-        ] }
-    ]
+   "n": 9,
+   "title": "ОГЭ-формат: Record Breakers",
+   "ru": "Текст с пропусками в формате ОГЭ",
+   "tip": [
+    "Прилагательное справа: the … → превосходная; than → сравнительная.",
+    "Также времена глаголов и мн. ч."
+   ],
+   "parts": [
+    {
+     "type": "oge",
+     "label": "",
+     "ru": "Преобразуйте слова справа так, чтобы они грамматически соответствовали содержанию текста.",
+     "en": "Use the words on the right to complete the text.",
+     "items": [
+      {
+       "t": "The cheetah is the [[fastest]] land animal in the world.",
+       "w": "FAST"
+      },
+      {
+       "t": "It can run [[faster]] than a car in a city.",
+       "w": "FAST"
+      },
+      {
+       "t": "The blue whale is even [[bigger]] than the largest dinosaurs.",
+       "w": "BIG"
+      },
+      {
+       "t": "Its tongue [[weighs]] as much as an elephant!",
+       "w": "WEIGH"
+      },
+      {
+       "t": "The [[oldest]] tree on Earth is almost 5,000 years old.",
+       "w": "OLD"
+      },
+      {
+       "t": "Scientists [[found]] it in California in the 1950s.",
+       "w": "FIND"
+      },
+      {
+       "t": "Mount Everest is the [[highest]] mountain in the world.",
+       "w": "HIGH"
+      },
+      {
+       "t": "Every year hundreds of [[people]] try to climb it.",
+       "w": "PERSON"
+      },
+      {
+       "t": "But only the [[best]] climbers reach the top.",
+       "w": "GOOD"
+      }
+     ]
+    }
+   ]
   },
   {
-    n: 10, title: "ОГЭ-формат: Two Cities", ru: "Текст с пропусками в формате ОГЭ",
-    tip: ["Сравнение двух → -er / more + than; один из всех → the -est / the most.",
-          "BAD → worse / worst; GOOD → better / best."],
-    parts: [
-      { type: "oge", label: "", ru: "Преобразуйте слова справа так, чтобы они грамматически соответствовали содержанию текста.", en: "Use the words on the right to complete the text.",
-        items: [
-          { t: "Last year my family [[moved]] from a small town to St Petersburg.", w: "MOVE" },
-          { t: "Life in the big city is much [[busier]] than in our old town.", w: "BUSY" },
-          { t: "The traffic is [[worse]], and everything is more expensive.", w: "BAD" },
-          { t: "But there are [[more]] things to do here.", w: "MANY" },
-          { t: "I think the Hermitage is the [[most beautiful]] museum in the world.", w: "BEAUTIFUL" },
-          { t: "My new school is [[bigger]] than my old one.", w: "BIG" },
-          { t: "At first I [[felt]] lonely, but now I have a lot of friends.", w: "FEEL" },
-          { t: "My [[best]] friend here is called Katya.", w: "GOOD" },
-          { t: "We [[go]] to the park together every weekend.", w: "GO" }
-        ] }
-    ]
+   "n": 10,
+   "title": "ОГЭ-формат: Two Cities",
+   "ru": "Текст с пропусками в формате ОГЭ",
+   "tip": [
+    "Сравнение двух → -er / more + than; один из всех → the -est / the most.",
+    "BAD → worse / worst; GOOD → better / best."
+   ],
+   "parts": [
+    {
+     "type": "oge",
+     "label": "",
+     "ru": "Преобразуйте слова справа так, чтобы они грамматически соответствовали содержанию текста.",
+     "en": "Use the words on the right to complete the text.",
+     "items": [
+      {
+       "t": "Last year my family [[moved]] from a small town to St Petersburg.",
+       "w": "MOVE"
+      },
+      {
+       "t": "Life in the big city is much [[busier]] than in our old town.",
+       "w": "BUSY"
+      },
+      {
+       "t": "The traffic is [[worse]], and everything is more expensive.",
+       "w": "BAD"
+      },
+      {
+       "t": "But there are [[more]] things to do here.",
+       "w": "MANY"
+      },
+      {
+       "t": "I think the Hermitage is the [[most beautiful]] museum in the world.",
+       "w": "BEAUTIFUL"
+      },
+      {
+       "t": "My new school is [[bigger]] than my old one.",
+       "w": "BIG"
+      },
+      {
+       "t": "At first I [[felt]] lonely, but now I have a lot of friends.",
+       "w": "FEEL"
+      },
+      {
+       "t": "My [[best]] friend here is called Katya.",
+       "w": "GOOD"
+      },
+      {
+       "t": "We [[go]] to the park together every weekend.",
+       "w": "GO"
+      }
+     ]
+    }
+   ]
   }
-  ]
+ ]
 };
 
 // Rules ("Правила") and marker games ("Волшебные слова") for every topic.

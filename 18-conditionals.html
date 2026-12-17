@@ -233,185 +233,526 @@ nav.tabs button.spec[aria-current="true"] .num{background:var(--green);color:var
 </style>
 <div class="wrap backbar" style="padding-block:14px 0"><a href="index.html" style="color:var(--deep);font-family:var(--display);font-weight:800;text-decoration:none">← Все темы</a> &nbsp;·&nbsp; <a href="pdf/18-conditionals.pdf" style="color:var(--deep);font-family:var(--display);font-weight:800;text-decoration:none">PDF для печати</a></div><div class="wrap" id="app"></div>
 <script>window.PS_DATA = {
-  title: "Conditionals 0, 1, 2",
-  subtitle: "10 страниц практики · уровень B1–B1+ · подготовка к ОГЭ",
-  pages: [
+ "title": "Conditionals 0, 1, 2",
+ "subtitle": "10 страниц практики · уровень B1–B1+ · подготовка к ОГЭ",
+ "pages": [
   {
-    n: 1, title: "Zero Conditional", ru: "Всегда так: общие истины",
-    tip: ["<b>If + Present Simple, Present Simple</b>",
-          "If you heat ice, it <b>melts</b>. If I drink coffee at night, I <b>can't</b> sleep."],
-    parts: [
-      { type: "gaps", label: "", ru: "Раскройте скобки (Zero Conditional).", en: "Zero Conditional.",
-        items: ["If you [[heat::heat]] water to 100°C, it [[boils::boil]].",
-                "If you [[mix::mix]] red and yellow, you [[get::get]] orange.",
-                "Plants [[die::die]] if they [[don't get::not / get]] enough water.",
-                "If my cat [[is::be]] hungry, she [[sits::sit]] by the fridge.",
-                "If you [[press::press]] this button, the machine [[stops::stop]].",
-                "If I [[don't sleep::not / sleep]] enough, I [[feel::feel]] tired all day.",
-                "Ice [[melts::melt]] if you [[leave::leave]] it in the sun.",
-                "If it [[rains::rain]], the streets [[get::get]] wet."] }
-    ]
+   "n": 1,
+   "title": "Zero Conditional",
+   "ru": "Всегда так: общие истины",
+   "tip": [
+    "<b>If + Present Simple, Present Simple</b>",
+    "If you heat ice, it <b>melts</b>. If I drink coffee at night, I <b>can't</b> sleep."
+   ],
+   "parts": [
+    {
+     "type": "gaps",
+     "label": "",
+     "ru": "Раскройте скобки (Zero Conditional).",
+     "en": "Zero Conditional.",
+     "items": [
+      "If you [[heat::heat]] water to 100°C, it [[boils::boil]].",
+      "If you [[mix::mix]] red and yellow, you [[get::get]] orange.",
+      "Plants [[die::die]] if they [[don't get::not / get]] enough water.",
+      "If my cat [[is::be]] hungry, she [[sits::sit]] by the fridge.",
+      "If you [[press::press]] this button, the machine [[stops::stop]].",
+      "If I [[don't sleep::not / sleep]] enough, I [[feel::feel]] tired all day.",
+      "Ice [[melts::melt]] if you [[leave::leave]] it in the sun.",
+      "If it [[rains::rain]], the streets [[get::get]] wet.",
+      "If you [[don't water::not / water]] flowers, they [[die::die]].",
+      "If I [[eat::eat]] too much, I [[feel::feel]] sleepy."
+     ]
+    }
+   ]
   },
   {
-    n: 2, title: "First Conditional", ru: "Реальное будущее",
-    tip: ["<b>If + Present Simple, will + V</b>",
-          "После if — <b>НЕ will</b>: If it rains… (не If it will rain)",
-          "unless = if … not"],
-    parts: [
-      { type: "gaps", label: "", ru: "Раскройте скобки (First Conditional).", en: "First Conditional.",
-        items: ["If it [[rains::rain]] tomorrow, we [[will stay::stay]] at home.",
-                "If you [[don't hurry::not / hurry]], you [[will miss::miss]] the bus.",
-                "I [[will call::call]] you if I [[have::have]] time.",
-                "If she [[studies::study]] hard, she [[will pass::pass]] the exam.",
-                "We [[won't go::not / go]] to the beach if it [[is::be]] cold.",
-                "If you [[eat::eat]] all that cake, you [[will feel::feel]] sick.",
-                "What [[will::will]] you [[do::do]] if you [[don't get::not / get]] the tickets?",
-                "Unless you [[take::take]] an umbrella, you [[will get::get]] wet."] }
-    ]
+   "n": 2,
+   "title": "First Conditional",
+   "ru": "Реальное будущее",
+   "tip": [
+    "<b>If + Present Simple, will + V</b>",
+    "После if — <b>НЕ will</b>: If it rains… (не If it will rain)",
+    "unless = if … not"
+   ],
+   "parts": [
+    {
+     "type": "gaps",
+     "label": "",
+     "ru": "Раскройте скобки (First Conditional).",
+     "en": "First Conditional.",
+     "items": [
+      "If it [[rains::rain]] tomorrow, we [[will stay::stay]] at home.",
+      "If you [[don't hurry::not / hurry]], you [[will miss::miss]] the bus.",
+      "I [[will call::call]] you if I [[have::have]] time.",
+      "If she [[studies::study]] hard, she [[will pass::pass]] the exam.",
+      "We [[won't go::not / go]] to the beach if it [[is::be]] cold.",
+      "If you [[eat::eat]] all that cake, you [[will feel::feel]] sick.",
+      "What [[will::will]] you [[do::do]] if you [[don't get::not / get]] the tickets?",
+      "Unless you [[take::take]] an umbrella, you [[will get::get]] wet.",
+      "If Mum [[lets::let]] me, I [[will go::go]] to the cinema with you.",
+      "You [[will be::be]] tired tomorrow if you [[go::go]] to bed so late."
+     ]
+    }
+   ]
   },
   {
-    n: 3, title: "Chain Story", ru: "Цепочка последствий",
-    tip: ["Конец одного предложения → начало следующего.",
-          "If I <b>get</b> up late, I <b>will miss</b> the bus. If I <b>miss</b> the bus, I…"],
-    parts: [
-      { type: "full", label: "", ru: "Продолжите цепочку: начните каждое предложение с if и следующего события.", en: "Continue the chain.",
-        items: [
-          { p: "I get up late → I miss the bus", a: ["If I get up late(,|) I will miss the bus."] },
-          { p: "I miss the bus → I am late for school", a: ["If I miss the bus(,|) I will be late for school."] },
-          { p: "I am late for school → the teacher is angry", a: ["If I am late for school(,|) the teacher will be angry."] },
-          { p: "the teacher is angry → she calls my parents", a: ["If the teacher is angry(,|) she will (call|phone) my parents."] },
-          { p: "she calls my parents → they don't let me play computer games", a: ["If she (calls|phones) my parents(,|) they won't let me play computer games.", "If she (calls|phones) my parents(,|) they will not let me play computer games."] }
-        ] }
-    ]
+   "n": 3,
+   "title": "Chain Story",
+   "ru": "Цепочка последствий",
+   "tip": [
+    "Конец одного предложения → начало следующего.",
+    "If I <b>get</b> up late, I <b>will miss</b> the bus. If I <b>miss</b> the bus, I…"
+   ],
+   "parts": [
+    {
+     "type": "full",
+     "label": "",
+     "ru": "Продолжите цепочку: начните каждое предложение с if и следующего события.",
+     "en": "Continue the chain.",
+     "items": [
+      {
+       "p": "I get up late → I miss the bus",
+       "a": [
+        "If I get up late(,|) I will miss the bus."
+       ]
+      },
+      {
+       "p": "I miss the bus → I am late for school",
+       "a": [
+        "If I miss the bus(,|) I will be late for school."
+       ]
+      },
+      {
+       "p": "I am late for school → the teacher is angry",
+       "a": [
+        "If I am late for school(,|) the teacher will be angry."
+       ]
+      },
+      {
+       "p": "the teacher is angry → she calls my parents",
+       "a": [
+        "If the teacher is angry(,|) she will (call|phone) my parents."
+       ]
+      },
+      {
+       "p": "she calls my parents → they don't let me play computer games",
+       "a": [
+        "If she (calls|phones) my parents(,|) they won't let me play computer games.",
+        "If she (calls|phones) my parents(,|) they will not let me play computer games."
+       ]
+      },
+      {
+       "p": "they don't let me play computer games → I am bored",
+       "a": [
+        "If they don't let me play computer games(,|) I will be bored."
+       ]
+      },
+      {
+       "p": "I am bored → I go for a walk",
+       "a": [
+        "If I am bored(,|) I will go for a walk."
+       ]
+      },
+      {
+       "p": "I go for a walk → I meet my friends",
+       "a": [
+        "If I go for a walk(,|) I will meet my friends."
+       ]
+      },
+      {
+       "p": "I meet my friends → we play football",
+       "a": [
+        "If I meet my friends(,|) we will play football."
+       ]
+      },
+      {
+       "p": "we play football → I am happy",
+       "a": [
+        "If we play football(,|) I will be happy."
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
-    n: 4, title: "Second Conditional", ru: "Нереально сейчас",
-    tip: ["<b>If + Past Simple, would + V</b>",
-          "be → <b>were</b> для всех лиц: If I <b>were</b> you, I would…",
-          "If I had a million dollars, I <b>would travel</b> around the world."],
-    parts: [
-      { type: "gaps", label: "", ru: "Раскройте скобки (Second Conditional).", en: "Second Conditional.",
-        items: ["If I [[had::have]] a million dollars, I [[would buy::buy]] an island.",
-                "If I [[were::be]] you, I [[would talk::talk]] to her.",
-                "If we [[lived::live]] near the sea, we [[would swim::swim]] every day.",
-                "She [[would help::help]] you if she [[knew::know]] the answer.",
-                "If my dad [[didn't work::not / work]] so much, we [[would spend::spend]] more time together.",
-                "What [[would::will]] you [[do::do]] if you [[saw::see]] a ghost?",
-                "If I [[could::can]] fly, I [[would visit::visit]] every country in the world.",
-                "I [[wouldn't eat::not / eat]] that if I [[were::be]] you."] }
-    ]
+   "n": 4,
+   "title": "Second Conditional",
+   "ru": "Нереально сейчас",
+   "tip": [
+    "<b>If + Past Simple, would + V</b>",
+    "be → <b>were</b> для всех лиц: If I <b>were</b> you, I would…",
+    "If I had a million dollars, I <b>would travel</b> around the world."
+   ],
+   "parts": [
+    {
+     "type": "gaps",
+     "label": "",
+     "ru": "Раскройте скобки (Second Conditional).",
+     "en": "Second Conditional.",
+     "items": [
+      "If I [[had::have]] a million dollars, I [[would buy::buy]] an island.",
+      "If I [[were::be]] you, I [[would talk::talk]] to her.",
+      "If we [[lived::live]] near the sea, we [[would swim::swim]] every day.",
+      "She [[would help::help]] you if she [[knew::know]] the answer.",
+      "If my dad [[didn't work::not / work]] so much, we [[would spend::spend]] more time together.",
+      "What [[would::will]] you [[do::do]] if you [[saw::see]] a ghost?",
+      "If I [[could::can]] fly, I [[would visit::visit]] every country in the world.",
+      "I [[wouldn't eat::not / eat]] that if I [[were::be]] you.",
+      "If I [[spoke::speak]] Chinese, I [[would work::work]] in China.",
+      "If it [[weren't / wasn't::not / be]] so cold, we [[would go::go]] for a walk."
+     ]
+    }
+   ]
   },
   {
-    n: 5, title: "What Would You Do?", ru: "Ситуации",
-    tip: ["Нереальная ситуация → <b>If + Past Simple, would + V</b>",
-          "Вопрос: What <b>would</b> you <b>do</b> if you <b>found</b> a wallet?"],
-    parts: [
-      { type: "full", label: "", ru: "Составьте предложения во втором типе условных.", en: "Write Second Conditional sentences.",
-        items: [
-          { p: "I don't have a dog because I live in a small flat. (If I didn't…)", a: ["If I didn't live in a small flat(,|) I would have a dog.", "I would have a dog if I didn't live in a small flat."] },
-          { p: "I can't go to the party because I'm ill. (If I weren't…)", a: ["If I (were|was) not ill(,|) I would go to the party.", "If I weren't ill(,|) I would go to the party.", "If I wasn't ill(,|) I would go to the party.", "I would go to the party if I (weren't|wasn't) ill."] },
-          { p: "He doesn't know her number, so he doesn't call her. (If he knew…)", a: ["If he knew her number(,|) he would call her.", "He would call her if he knew her number."] },
-          { p: "We don't have a car, so we don't travel much. (If we had…)", a: ["If we had a car(,|) we would travel (more|a lot).", "We would travel (more|a lot) if we had a car."] },
-          { p: "You / find a wallet in the street / what / do? (question)", a: ["What would you do if you found a wallet in the street?"] }
-        ] }
-    ]
+   "n": 5,
+   "title": "What Would You Do?",
+   "ru": "Ситуации",
+   "tip": [
+    "Нереальная ситуация → <b>If + Past Simple, would + V</b>",
+    "Вопрос: What <b>would</b> you <b>do</b> if you <b>found</b> a wallet?"
+   ],
+   "parts": [
+    {
+     "type": "full",
+     "label": "",
+     "ru": "Составьте предложения во втором типе условных.",
+     "en": "Write Second Conditional sentences.",
+     "items": [
+      {
+       "p": "I don't have a dog because I live in a small flat. (If I didn't…)",
+       "a": [
+        "If I didn't live in a small flat(,|) I would have a dog.",
+        "I would have a dog if I didn't live in a small flat."
+       ]
+      },
+      {
+       "p": "I can't go to the party because I'm ill. (If I weren't…)",
+       "a": [
+        "If I (were|was) not ill(,|) I would go to the party.",
+        "If I weren't ill(,|) I would go to the party.",
+        "If I wasn't ill(,|) I would go to the party.",
+        "I would go to the party if I (weren't|wasn't) ill."
+       ]
+      },
+      {
+       "p": "He doesn't know her number, so he doesn't call her. (If he knew…)",
+       "a": [
+        "If he knew her number(,|) he would call her.",
+        "He would call her if he knew her number."
+       ]
+      },
+      {
+       "p": "We don't have a car, so we don't travel much. (If we had…)",
+       "a": [
+        "If we had a car(,|) we would travel (more|a lot).",
+        "We would travel (more|a lot) if we had a car."
+       ]
+      },
+      {
+       "p": "You / find a wallet in the street / what / do? (question)",
+       "a": [
+        "What would you do if you found a wallet in the street?"
+       ]
+      },
+      {
+       "p": "I'm tired, so I can't go for a run. (If I weren't…)",
+       "a": [
+        "If I (weren't|wasn't) tired(,|) I (would|could) go for a run.",
+        "I (would|could) go for a run if I (weren't|wasn't) tired."
+       ]
+      },
+      {
+       "p": "She doesn't have time, so she doesn't read much. (If she had…)",
+       "a": [
+        "If she had (more |)time(,|) she would read (more|a lot).",
+        "She would read (more|a lot) if she had (more |)time."
+       ]
+      },
+      {
+       "p": "They don't speak English, so they don't understand the film. (If they spoke…)",
+       "a": [
+        "If they spoke English(,|) they would understand the film.",
+        "They would understand the film if they spoke English."
+       ]
+      },
+      {
+       "p": "you / meet a famous singer / what / say? (question)",
+       "a": [
+        "What would you say if you met a famous singer?"
+       ]
+      },
+      {
+       "p": "you / can live anywhere / where / live? (question)",
+       "a": [
+        "Where would you live if you could live anywhere?"
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
-    n: 6, title: "Real or Unreal?", ru: "First или Second Conditional?",
-    tip: ["Реально, может случиться → <b>If + Present, will</b>",
-          "Нереально, маловероятно → <b>If + Past, would</b>",
-          "If I <b>have</b> time, I <b>will</b> help. / If I <b>had</b> time, I <b>would</b> help."],
-    parts: [
-      { type: "gaps", label: "", ru: "Выберите правильный вариант.", en: "Choose the correct option.",
-        items: ["If it {{is|were}} sunny tomorrow, we'll go to the park.",
-                "If I {{were|am}} a bird, I would fly to Africa.",
-                "If you heat ice, it {{melts|would melt}}.",
-                "I {{would buy|will buy}} a castle if I won the lottery.",
-                "If you {{study|studied}} hard, you'll pass the exam.",
-                "If I {{knew|know}} his address, I would send him a postcard.",
-                "We'll be late if we {{don't leave|didn't leave}} now.",
-                "If I lived in Paris, I {{would visit|will visit}} the Louvre every week."] }
-    ]
+   "n": 6,
+   "title": "Real or Unreal?",
+   "ru": "First или Second Conditional?",
+   "tip": [
+    "Реально, может случиться → <b>If + Present, will</b>",
+    "Нереально, маловероятно → <b>If + Past, would</b>",
+    "If I <b>have</b> time, I <b>will</b> help. / If I <b>had</b> time, I <b>would</b> help."
+   ],
+   "parts": [
+    {
+     "type": "gaps",
+     "label": "",
+     "ru": "Выберите правильный вариант.",
+     "en": "Choose the correct option.",
+     "items": [
+      "If it {{is|were}} sunny tomorrow, we'll go to the park.",
+      "If I {{were|am}} a bird, I would fly to Africa.",
+      "If you heat ice, it {{melts|would melt}}.",
+      "I {{would buy|will buy}} a castle if I won the lottery.",
+      "If you {{study|studied}} hard, you'll pass the exam.",
+      "If I {{knew|know}} his address, I would send him a postcard.",
+      "We'll be late if we {{don't leave|didn't leave}} now.",
+      "If I lived in Paris, I {{would visit|will visit}} the Louvre every week.",
+      "If I {{were|am}} you, I'd tell the truth.",
+      "If you {{mix|mixed}} blue and yellow, you get green."
+     ]
+    }
+   ]
   },
   {
-    n: 7, title: "Spot the Mistake", ru: "Найди и исправь ошибку",
-    tip: ["В каждом предложении <b>не больше одной</b> ошибки. Два предложения правильные.",
-          "После if — не will и не would!"],
-    parts: [
-      { type: "errors", label: "", ru: "Нажмите на неправильное слово и впишите правильный вариант. Если ошибки нет, нажмите «Ошибки нет».", en: "Find and correct the mistake. Two sentences are correct.",
-        items: ["If it *will|—* rain, we'll stay at home.",
-                "If I *have|had* more money, I would buy a car.",
-                "If I *was|were* you, I would apologise.",
-                "If you *will|—* see Tom, tell him to call me.",
-                "If she studied more, she *will|would* get better marks.",
-                "If you heat ice, it *will|—* melts.",
-                "I'll be happy if you come to my party.",
-                "What would you do if you *meet|met* a famous actor?",
-                "If we *don't|didn't* hurry, we'll be late.",
-                "If I had a dog, I *will|would* walk it every day.",
-                "If I were you, I wouldn't do that.",
-                "Unless you *don't|—* hurry, you'll miss the train.",
-                "If he *know|knew* the answer, he would tell us.",
-                "We *would|will* go to the beach if it's sunny tomorrow."] }
-    ]
+   "n": 7,
+   "title": "Spot the Mistake",
+   "ru": "Найди и исправь ошибку",
+   "tip": [
+    "В каждом предложении <b>не больше одной</b> ошибки. Два предложения правильные.",
+    "После if — не will и не would!"
+   ],
+   "parts": [
+    {
+     "type": "errors",
+     "label": "",
+     "ru": "Нажмите на неправильное слово и впишите правильный вариант. Если ошибки нет, нажмите «Ошибки нет».",
+     "en": "Find and correct the mistake. Two sentences are correct.",
+     "items": [
+      "If it *will|—* rain, we'll stay at home.",
+      "If I *have|had* more money, I would buy a car.",
+      "If I *was|were* you, I would apologise.",
+      "If you *will|—* see Tom, tell him to call me.",
+      "If she studied more, she *will|would* get better marks.",
+      "If you heat ice, it *will|—* melts.",
+      "I'll be happy if you come to my party.",
+      "What would you do if you *meet|met* a famous actor?",
+      "If we *don't|didn't* hurry, we'll be late.",
+      "If I had a dog, I *will|would* walk it every day.",
+      "If I were you, I wouldn't do that.",
+      "Unless you *don't|—* hurry, you'll miss the train.",
+      "If he *know|knew* the answer, he would tell us.",
+      "We *would|will* go to the beach if it's sunny tomorrow."
+     ]
+    }
+   ]
   },
   {
-    n: 8, title: "Lost in Translation", ru: "Перевод",
-    tip: ["«Если завтра будет дождь…» → If it <b>rains</b> tomorrow… (без will!)",
-          "«Если бы я был тобой…» → If I <b>were</b> you, I <b>would</b>…"],
-    parts: [
-      { type: "translate", label: "", ru: "Переведите на английский язык.", en: "Translate into English.",
-        items: [
-          { p: "Если завтра будет дождь, мы останемся дома.", a: ["If it rains tomorrow(,|) we will stay (at |)home.", "We will stay (at |)home if it rains tomorrow."] },
-          { p: "Если ты нагреешь лёд, он тает. (общая истина)", a: ["If you heat ice(,|) it melts."] },
-          { p: "Если бы я был тобой, я бы ей позвонил.", a: ["If I were you(,|) I would (call|phone|ring) her."] },
-          { p: "Если бы у меня было больше времени, я бы читал больше книг.", a: ["If I had more time(,|) I would read more books."] },
-          { p: "Я помогу тебе, если ты попросишь.", a: ["I will help you if you ask (me|)."] },
-          { p: "Что бы ты сделал, если бы выиграл миллион?", a: ["What would you do if you won a million?", "What would you do if you won a million (dollars|roubles|rubles)?"] },
-          { p: "Если ты не поторопишься, ты опоздаешь на поезд.", a: ["If you don't hurry(,|) you will miss the train.", "Unless you hurry(,|) you will miss the train.", "If you don't hurry(,|) you will be late for the train."] },
-          { p: "Если бы я умел рисовать, я бы стал художником.", a: ["If I could (draw|paint)(,|) I would become an artist.", "If I could (draw|paint)(,|) I would be an artist."] }
-        ] }
-    ]
+   "n": 8,
+   "title": "Lost in Translation",
+   "ru": "Перевод",
+   "tip": [
+    "«Если завтра будет дождь…» → If it <b>rains</b> tomorrow… (без will!)",
+    "«Если бы я был тобой…» → If I <b>were</b> you, I <b>would</b>…"
+   ],
+   "parts": [
+    {
+     "type": "translate",
+     "label": "",
+     "ru": "Переведите на английский язык.",
+     "en": "Translate into English.",
+     "items": [
+      {
+       "p": "Если завтра будет дождь, мы останемся дома.",
+       "a": [
+        "If it rains tomorrow(,|) we will stay (at |)home.",
+        "We will stay (at |)home if it rains tomorrow."
+       ]
+      },
+      {
+       "p": "Если ты нагреешь лёд, он тает. (общая истина)",
+       "a": [
+        "If you heat ice(,|) it melts."
+       ]
+      },
+      {
+       "p": "Если бы я был тобой, я бы ей позвонил.",
+       "a": [
+        "If I were you(,|) I would (call|phone|ring) her."
+       ]
+      },
+      {
+       "p": "Если бы у меня было больше времени, я бы читал больше книг.",
+       "a": [
+        "If I had more time(,|) I would read more books."
+       ]
+      },
+      {
+       "p": "Я помогу тебе, если ты попросишь.",
+       "a": [
+        "I will help you if you ask (me|)."
+       ]
+      },
+      {
+       "p": "Что бы ты сделал, если бы выиграл миллион?",
+       "a": [
+        "What would you do if you won a million?",
+        "What would you do if you won a million (dollars|roubles|rubles)?"
+       ]
+      },
+      {
+       "p": "Если ты не поторопишься, ты опоздаешь на поезд.",
+       "a": [
+        "If you don't hurry(,|) you will miss the train.",
+        "Unless you hurry(,|) you will miss the train.",
+        "If you don't hurry(,|) you will be late for the train."
+       ]
+      },
+      {
+       "p": "Если бы я умел рисовать, я бы стал художником.",
+       "a": [
+        "If I could (draw|paint)(,|) I would become an artist.",
+        "If I could (draw|paint)(,|) I would be an artist."
+       ]
+      },
+      {
+       "p": "Если пойдёт снег, мы будем кататься на лыжах.",
+       "a": [
+        "If it snows(,|) we will (go skiing|ski).",
+        "We will (go skiing|ski) if it snows."
+       ]
+      },
+      {
+       "p": "Если бы я жил у моря, я бы плавал каждый день.",
+       "a": [
+        "If I lived (by|near|at) the sea(,|) I would swim every day.",
+        "I would swim every day if I lived (by|near|at) the sea."
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
-    n: 9, title: "ОГЭ-формат: If I Were an Astronaut", ru: "Текст с пропусками в формате ОГЭ",
-    tip: ["Нереальная мечта → if + Past Simple, would + V; be → were.",
-          "Не все слова — глаголы: STAR → stars, FAR → farther / further."],
-    parts: [
-      { type: "oge", label: "", ru: "Преобразуйте слова справа так, чтобы они грамматически соответствовали содержанию текста.", en: "Use the words on the right to complete the text.",
-        items: [
-          { t: "When I was little, I dreamed of becoming an astronaut. If I [[were]] an astronaut now, I would fly to Mars.", w: "BE" },
-          { t: "I [[would take]] lots of photos of the Earth from space.", w: "TAKE" },
-          { t: "If I had a telescope on my spaceship, I would look at the [[stars]] every night.", w: "STAR" },
-          { t: "My mum says that if I [[studied]] physics harder, I could really become one.", w: "STUDY" },
-          { t: "Last year I [[visited]] the space museum in Moscow.", w: "VISIT" },
-          { t: "It was the [[most interesting]] museum I have ever seen.", w: "INTERESTING" },
-          { t: "Our guide told [[us]] about Yuri Gagarin, the first man in space.", w: "WE" },
-          { t: "If I [[get]] good marks this year, my parents will take me to Baikonur next summer.", w: "GET" },
-          { t: "I'm sure it [[will be]] an amazing trip!", w: "BE" }
-        ] }
-    ]
+   "n": 9,
+   "title": "ОГЭ-формат: If I Were an Astronaut",
+   "ru": "Текст с пропусками в формате ОГЭ",
+   "tip": [
+    "Нереальная мечта → if + Past Simple, would + V; be → were.",
+    "Не все слова — глаголы: STAR → stars, FAR → farther / further."
+   ],
+   "parts": [
+    {
+     "type": "oge",
+     "label": "",
+     "ru": "Преобразуйте слова справа так, чтобы они грамматически соответствовали содержанию текста.",
+     "en": "Use the words on the right to complete the text.",
+     "items": [
+      {
+       "t": "When I was little, I dreamed of becoming an astronaut. If I [[were]] an astronaut now, I would fly to Mars.",
+       "w": "BE"
+      },
+      {
+       "t": "I [[would take]] lots of photos of the Earth from space.",
+       "w": "TAKE"
+      },
+      {
+       "t": "If I had a telescope on my spaceship, I would look at the [[stars]] every night.",
+       "w": "STAR"
+      },
+      {
+       "t": "My mum says that if I [[studied]] physics harder, I could really become one.",
+       "w": "STUDY"
+      },
+      {
+       "t": "Last year I [[visited]] the space museum in Moscow.",
+       "w": "VISIT"
+      },
+      {
+       "t": "It was the [[most interesting]] museum I have ever seen.",
+       "w": "INTERESTING"
+      },
+      {
+       "t": "Our guide told [[us]] about Yuri Gagarin, the first man in space.",
+       "w": "WE"
+      },
+      {
+       "t": "If I [[get]] good marks this year, my parents will take me to Baikonur next summer.",
+       "w": "GET"
+      },
+      {
+       "t": "I'm sure it [[will be]] an amazing trip!",
+       "w": "BE"
+      }
+     ]
+    }
+   ]
   },
   {
-    n: 10, title: "ОГЭ-формат: Save Energy at Home", ru: "Текст с пропусками в формате ОГЭ",
-    tip: ["Реальные советы → If + Present Simple, will / Present Simple.",
-          "Сравнение: MUCH → more; CHEAP → cheaper."],
-    parts: [
-      { type: "oge", label: "", ru: "Преобразуйте слова справа так, чтобы они грамматически соответствовали содержанию текста.", en: "Use the words on the right to complete the text.",
-        items: [
-          { t: "Saving energy is easy. If you [[turn]] off the lights when you leave a room, you will save a lot.", w: "TURN" },
-          { t: "If you take a shower instead of a bath, you [[will use]] less water.", w: "USE" },
-          { t: "Many families [[don't know]] how much energy they waste.", w: "NOT KNOW" },
-          { t: "Our family [[started]] saving energy last year.", w: "START" },
-          { t: "Since then our bills [[have become]] much smaller.", w: "BECOME" },
-          { t: "Now we use [[less]] electricity than before.", w: "LITTLE" },
-          { t: "If everybody [[did]] the same, our planet would be much cleaner.", w: "DO" },
-          { t: "My little brother has made posters for all the [[rooms]] in our house.", w: "ROOM" },
-          { t: "They remind [[us]] to switch off our computers at night.", w: "WE" }
-        ] }
-    ]
+   "n": 10,
+   "title": "ОГЭ-формат: Save Energy at Home",
+   "ru": "Текст с пропусками в формате ОГЭ",
+   "tip": [
+    "Реальные советы → If + Present Simple, will / Present Simple.",
+    "Сравнение: MUCH → more; CHEAP → cheaper."
+   ],
+   "parts": [
+    {
+     "type": "oge",
+     "label": "",
+     "ru": "Преобразуйте слова справа так, чтобы они грамматически соответствовали содержанию текста.",
+     "en": "Use the words on the right to complete the text.",
+     "items": [
+      {
+       "t": "Saving energy is easy. If you [[turn]] off the lights when you leave a room, you will save a lot.",
+       "w": "TURN"
+      },
+      {
+       "t": "If you take a shower instead of a bath, you [[will use]] less water.",
+       "w": "USE"
+      },
+      {
+       "t": "Many families [[don't know]] how much energy they waste.",
+       "w": "NOT KNOW"
+      },
+      {
+       "t": "Our family [[started]] saving energy last year.",
+       "w": "START"
+      },
+      {
+       "t": "Since then our bills [[have become]] much smaller.",
+       "w": "BECOME"
+      },
+      {
+       "t": "Now we use [[less]] electricity than before.",
+       "w": "LITTLE"
+      },
+      {
+       "t": "If everybody [[did]] the same, our planet would be much cleaner.",
+       "w": "DO"
+      },
+      {
+       "t": "My little brother has made posters for all the [[rooms]] in our house.",
+       "w": "ROOM"
+      },
+      {
+       "t": "They remind [[us]] to switch off our computers at night.",
+       "w": "WE"
+      }
+     ]
+    }
+   ]
   }
-  ]
+ ]
 };
 
 // Rules ("Правила") and marker games ("Волшебные слова") for every topic.

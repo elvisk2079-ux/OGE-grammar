@@ -233,189 +233,515 @@ nav.tabs button.spec[aria-current="true"] .num{background:var(--green);color:var
 </style>
 <div class="wrap backbar" style="padding-block:14px 0"><a href="index.html" style="color:var(--deep);font-family:var(--display);font-weight:800;text-decoration:none">← Все темы</a> &nbsp;·&nbsp; <a href="pdf/28-numerals.pdf" style="color:var(--deep);font-family:var(--display);font-weight:800;text-decoration:none">PDF для печати</a></div><div class="wrap" id="app"></div>
 <script>window.PS_DATA = {
-  title: "Numerals",
-  subtitle: "10 страниц практики · уровень B1–B1+ · подготовка к ОГЭ",
-  pages: [
+ "title": "Numerals",
+ "subtitle": "10 страниц практики · уровень B1–B1+ · подготовка к ОГЭ",
+ "pages": [
   {
-    n: 1, title: "Cardinal Numbers", ru: "Количественные числительные",
-    tip: ["13–19: <b>-teen</b> · десятки: <b>-ty</b> · forty — без u!",
-          "21 — twenty-one · 135 — one hundred <b>and</b> thirty-five",
-          "two hundred (не hundreds) · three thousand"],
-    parts: [
-      { type: "gaps", label: "", ru: "Напишите числа словами.", en: "Write the numbers in words.", cols: 4,
-        items: ["13 → [[thirteen]]","15 → [[fifteen]]","40 → [[forty]]","50 → [[fifty]]",
-                "18 → [[eighteen]]","80 → [[eighty]]","90 → [[ninety]]","12 → [[twelve]]",
-                "21 → [[twenty-one / twenty one]]","34 → [[thirty-four / thirty four]]","99 → [[ninety-nine / ninety nine]]","100 → [[a hundred / one hundred]]"] },
-      { type: "gaps", label: "B", ru: "Напишите словами.", en: "Write in words.",
-        items: ["250 → [[two hundred and fifty]]",
-                "1,000 → [[a thousand / one thousand]]",
-                "3,500 → [[three thousand five hundred / three thousand, five hundred]]",
-                "105 → [[one hundred and five / a hundred and five]]"] }
-    ]
+   "n": 1,
+   "title": "Cardinal Numbers",
+   "ru": "Количественные числительные",
+   "tip": [
+    "13–19: <b>-teen</b> · десятки: <b>-ty</b> · forty — без u!",
+    "21 — twenty-one · 135 — one hundred <b>and</b> thirty-five",
+    "two hundred (не hundreds) · three thousand"
+   ],
+   "parts": [
+    {
+     "type": "gaps",
+     "label": "",
+     "ru": "Напишите числа словами.",
+     "en": "Write the numbers in words.",
+     "cols": 4,
+     "items": [
+      "13 → [[thirteen]]",
+      "15 → [[fifteen]]",
+      "40 → [[forty]]",
+      "50 → [[fifty]]",
+      "18 → [[eighteen]]",
+      "80 → [[eighty]]",
+      "90 → [[ninety]]",
+      "12 → [[twelve]]",
+      "21 → [[twenty-one / twenty one]]",
+      "34 → [[thirty-four / thirty four]]",
+      "99 → [[ninety-nine / ninety nine]]",
+      "100 → [[a hundred / one hundred]]"
+     ]
+    },
+    {
+     "type": "gaps",
+     "label": "B",
+     "ru": "Напишите словами.",
+     "en": "Write in words.",
+     "items": [
+      "250 → [[two hundred and fifty]]",
+      "1,000 → [[a thousand / one thousand]]",
+      "3,500 → [[three thousand five hundred / three thousand, five hundred]]",
+      "105 → [[one hundred and five / a hundred and five]]",
+      "40 → [[forty]]",
+      "14 → [[fourteen]]",
+      "99 → [[ninety-nine / ninety nine]]",
+      "312 → [[three hundred and twelve]]",
+      "2,000 → [[two thousand]]",
+      "1,000,000 → [[a million / one million]]"
+     ]
+    }
+   ]
   },
   {
-    n: 2, title: "Ordinal Numbers", ru: "Порядковые числительные",
-    tip: ["first, second, third — особые · остальные + <b>-th</b>",
-          "five → <b>fifth</b> · twelve → <b>twelfth</b> · eight → <b>eighth</b> · nine → <b>ninth</b>",
-          "twenty → <b>twentieth</b> · twenty-one → <b>twenty-first</b>"],
-    parts: [
-      { type: "gaps", label: "", ru: "Напишите порядковое числительное.", en: "Write the ordinal number.", cols: 4,
-        items: ["one → [[first]]","two → [[second]]","three → [[third]]","four → [[fourth]]",
-                "five → [[fifth]]","eight → [[eighth]]","nine → [[ninth]]","twelve → [[twelfth]]",
-                "twenty → [[twentieth]]","twenty-one → [[twenty-first]]","forty → [[fortieth]]","hundred → [[hundredth]]",
-                "thirteen → [[thirteenth]]","thirty → [[thirtieth]]","eleven → [[eleventh]]","twenty-two → [[twenty-second]]"] }
-    ]
+   "n": 2,
+   "title": "Ordinal Numbers",
+   "ru": "Порядковые числительные",
+   "tip": [
+    "first, second, third — особые · остальные + <b>-th</b>",
+    "five → <b>fifth</b> · twelve → <b>twelfth</b> · eight → <b>eighth</b> · nine → <b>ninth</b>",
+    "twenty → <b>twentieth</b> · twenty-one → <b>twenty-first</b>"
+   ],
+   "parts": [
+    {
+     "type": "gaps",
+     "label": "",
+     "ru": "Напишите порядковое числительное.",
+     "en": "Write the ordinal number.",
+     "cols": 4,
+     "items": [
+      "one → [[first]]",
+      "two → [[second]]",
+      "three → [[third]]",
+      "four → [[fourth]]",
+      "five → [[fifth]]",
+      "eight → [[eighth]]",
+      "nine → [[ninth]]",
+      "twelve → [[twelfth]]",
+      "twenty → [[twentieth]]",
+      "twenty-one → [[twenty-first]]",
+      "forty → [[fortieth]]",
+      "hundred → [[hundredth]]",
+      "thirteen → [[thirteenth]]",
+      "thirty → [[thirtieth]]",
+      "eleven → [[eleventh]]",
+      "twenty-two → [[twenty-second]]"
+     ]
+    }
+   ]
   },
   {
-    n: 3, title: "First, Second, Third…", ru: "Порядковые в предложениях",
-    tip: ["Когда нужно порядковое: <b>the</b> … floor / day / time / place / birthday / century",
-          "It was his <b>fifth</b> birthday. We live on the <b>third</b> floor."],
-    parts: [
-      { type: "gaps", label: "", ru: "Раскройте скобки: нужно количественное или порядковое?", en: "Cardinal or ordinal?",
-        items: ["We live on the [[third::three]] floor.",
-                "My sister is [[twelve::twelve]] years old.",
-                "Today is my brother's [[ninth::nine]] birthday.",
-                "This is the [[first::one]] time I have been to Kazan.",
-                "She came [[second::two]] in the race.",
-                "There are [[five::five]] people in my family.",
-                "Pushkin lived in the [[nineteenth::nineteen]] century.",
-                "December is the [[twelfth::twelve]] month of the year.",
-                "My grandma is [[eighty::eight]] years old!",
-                "Our team scored a goal in the [[fifth::five]] minute."] }
-    ]
+   "n": 3,
+   "title": "First, Second, Third…",
+   "ru": "Порядковые в предложениях",
+   "tip": [
+    "Когда нужно порядковое: <b>the</b> … floor / day / time / place / birthday / century",
+    "It was his <b>fifth</b> birthday. We live on the <b>third</b> floor."
+   ],
+   "parts": [
+    {
+     "type": "gaps",
+     "label": "",
+     "ru": "Раскройте скобки: нужно количественное или порядковое?",
+     "en": "Cardinal or ordinal?",
+     "items": [
+      "We live on the [[third::three]] floor.",
+      "My sister is [[twelve::twelve]] years old.",
+      "Today is my brother's [[ninth::nine]] birthday.",
+      "This is the [[first::one]] time I have been to Kazan.",
+      "She came [[second::two]] in the race.",
+      "There are [[five::five]] people in my family.",
+      "Pushkin lived in the [[nineteenth::nineteen]] century.",
+      "December is the [[twelfth::twelve]] month of the year.",
+      "My grandma is [[eighty::eight]] years old!",
+      "Our team scored a goal in the [[fifth::five]] minute."
+     ]
+    }
+   ]
   },
   {
-    n: 4, title: "Dates and Years", ru: "Даты и годы",
-    tip: ["on 5 May → on the <b>fifth</b> of May",
-          "1998 → nineteen ninety-eight · 2007 → two thousand and seven · 2025 → twenty twenty-five",
-          "the 21st century → the twenty-first century · the 1990s → the nineties"],
-    parts: [
-      { type: "gaps", label: "", ru: "Как читать? Напишите словами.", en: "Write in words.",
-        items: ["1 September → the [[first]] of September",
-                "23 February → the [[twenty-third / twenty third]] of February",
-                "12 April → the [[twelfth]] of April",
-                "1998 → [[nineteen ninety-eight / nineteen ninety eight]]",
-                "2025 → [[twenty twenty-five / twenty twenty five / two thousand and twenty-five]]",
-                "the 20th century → the [[twentieth]] century",
-                "the 1980s → the [[eighties]]"] },
-      { type: "full", label: "B", ru: "Ответьте полным предложением, записав дату словами.", en: "Answer the questions.",
-        items: [
-          { p: "When is New Year's Day? (1 January)", a: ["It is on the first of January.", "New Year's Day is on the first of January.", "It is on January the first."] },
-          { p: "When did Gagarin fly into space? (12 April 1961)", a: ["He flew into space on the twelfth of April(,|) nineteen sixty-one.", "Gagarin flew into space on the twelfth of April(,|) nineteen sixty-one.", "He flew into space on the twelfth of April(,|) nineteen sixty one."] }
-        ] }
-    ]
+   "n": 4,
+   "title": "Dates and Years",
+   "ru": "Даты и годы",
+   "tip": [
+    "on 5 May → on the <b>fifth</b> of May",
+    "1998 → nineteen ninety-eight · 2007 → two thousand and seven · 2025 → twenty twenty-five",
+    "the 21st century → the twenty-first century · the 1990s → the nineties"
+   ],
+   "parts": [
+    {
+     "type": "gaps",
+     "label": "",
+     "ru": "Как читать? Напишите словами.",
+     "en": "Write in words.",
+     "items": [
+      "1 September → the [[first]] of September",
+      "23 February → the [[twenty-third / twenty third]] of February",
+      "12 April → the [[twelfth]] of April",
+      "1998 → [[nineteen ninety-eight / nineteen ninety eight]]",
+      "2025 → [[twenty twenty-five / twenty twenty five / two thousand and twenty-five]]",
+      "the 20th century → the [[twentieth]] century",
+      "the 1980s → the [[eighties]]",
+      "8 March → the [[eighth]] of March",
+      "2007 → [[two thousand and seven]]",
+      "the 21st century → the [[twenty-first / twenty first]] century"
+     ]
+    },
+    {
+     "type": "full",
+     "label": "B",
+     "ru": "Ответьте полным предложением, записав дату словами.",
+     "en": "Answer the questions.",
+     "items": [
+      {
+       "p": "When is New Year's Day? (1 January)",
+       "a": [
+        "It is on the first of January.",
+        "New Year's Day is on the first of January.",
+        "It is on January the first."
+       ]
+      },
+      {
+       "p": "When did Gagarin fly into space? (12 April 1961)",
+       "a": [
+        "He flew into space on the twelfth of April(,|) nineteen sixty-one.",
+        "Gagarin flew into space on the twelfth of April(,|) nineteen sixty-one.",
+        "He flew into space on the twelfth of April(,|) nineteen sixty one."
+       ]
+      },
+      {
+       "p": "When is Women's Day? (8 March)",
+       "a": [
+        "(It is|Women's Day is) on (the eighth of March|March the eighth)."
+       ]
+      },
+      {
+       "p": "When is your birthday? (3 May)",
+       "a": [
+        "(It is|My birthday is) on (the third of May|May the third)."
+       ]
+      },
+      {
+       "p": "When does the school year start? (1 September)",
+       "a": [
+        "(It starts|The school year starts) on (the first of September|September the first)."
+       ]
+      },
+      {
+       "p": "When is Christmas in Russia? (7 January)",
+       "a": [
+        "(It is|Christmas is|Christmas in Russia is) on (the seventh of January|January the seventh)."
+       ]
+      },
+      {
+       "p": "When was Pushkin born? (6 June 1799)",
+       "a": [
+        "(He was|Pushkin was) born on (the sixth of June|June the sixth)(,|) seventeen (ninety-nine|ninety nine)."
+       ]
+      },
+      {
+       "p": "When did the Second World War end? (1945)",
+       "a": [
+        "(It|The Second World War) ended in nineteen (forty-five|forty five)."
+       ]
+      },
+      {
+       "p": "When is Victory Day? (9 May)",
+       "a": [
+        "(It is|Victory Day is) on (the ninth of May|May the ninth)."
+       ]
+      },
+      {
+       "p": "When did you start school? (2016)",
+       "a": [
+        "I started school in (twenty sixteen|two thousand and sixteen)."
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
-    n: 5, title: "Telling the Time", ru: "Время",
-    tip: ["7:15 — a quarter <b>past</b> seven · 7:30 — half <b>past</b> seven · 7:45 — a quarter <b>to</b> eight",
-          "7:10 — ten past seven · 7:50 — ten to eight · 7:00 — seven o'clock"],
-    parts: [
-      { type: "gaps", label: "", ru: "Напишите время словами.", en: "Write the time.",
-        items: ["8:00 → [[eight o'clock / eight]]",
-                "8:15 → [[a quarter past eight / quarter past eight]]",
-                "8:30 → [[half past eight]]",
-                "8:45 → [[a quarter to nine / quarter to nine]]",
-                "8:10 → [[ten past eight]]",
-                "8:50 → [[ten to nine]]",
-                "8:20 → [[twenty past eight]]",
-                "8:35 → [[twenty-five to nine / twenty five to nine]]"] }
-    ]
+   "n": 5,
+   "title": "Telling the Time",
+   "ru": "Время",
+   "tip": [
+    "7:15 — a quarter <b>past</b> seven · 7:30 — half <b>past</b> seven · 7:45 — a quarter <b>to</b> eight",
+    "7:10 — ten past seven · 7:50 — ten to eight · 7:00 — seven o'clock"
+   ],
+   "parts": [
+    {
+     "type": "gaps",
+     "label": "",
+     "ru": "Напишите время словами.",
+     "en": "Write the time.",
+     "items": [
+      "8:00 → [[eight o'clock / eight]]",
+      "8:15 → [[a quarter past eight / quarter past eight]]",
+      "8:30 → [[half past eight]]",
+      "8:45 → [[a quarter to nine / quarter to nine]]",
+      "8:10 → [[ten past eight]]",
+      "8:50 → [[ten to nine]]",
+      "8:20 → [[twenty past eight]]",
+      "8:35 → [[twenty-five to nine / twenty five to nine]]",
+      "8:05 → [[five past eight]]",
+      "8:40 → [[twenty to nine]]"
+     ]
+    }
+   ]
   },
   {
-    n: 6, title: "Numbers in Life", ru: "Числа в речи",
-    tip: ["3.5 — three <b>point</b> five · 50% — fifty <b>percent</b> · ½ — a half · ¼ — a quarter",
-          "hundreds of / thousands of / millions of + сущ.: <b>thousands of</b> people",
-          "Но: two hundred people (без -s)"],
-    parts: [
-      { type: "gaps", label: "", ru: "Выберите правильный вариант.", en: "Choose the correct option.",
-        items: ["There were {{hundreds of|hundred of}} people at the concert.",
-                "The town has about five {{thousand|thousands}} people.",
-                "{{Millions of|Million of}} tourists visit Paris every year.",
-                "This phone costs three {{hundred|hundreds}} dollars.",
-                "The ticket costs {{two hundred|two hundreds}} roubles.",
-                "I've told you {{a hundred|hundred}} times!",
-                "It's 2.5 km — two {{point|comma}} five kilometres.",
-                "About 70 {{percent|percents}} of the Earth is covered by water."] }
-    ]
+   "n": 6,
+   "title": "Numbers in Life",
+   "ru": "Числа в речи",
+   "tip": [
+    "3.5 — three <b>point</b> five · 50% — fifty <b>percent</b> · ½ — a half · ¼ — a quarter",
+    "hundreds of / thousands of / millions of + сущ.: <b>thousands of</b> people",
+    "Но: two hundred people (без -s)"
+   ],
+   "parts": [
+    {
+     "type": "gaps",
+     "label": "",
+     "ru": "Выберите правильный вариант.",
+     "en": "Choose the correct option.",
+     "items": [
+      "There were {{hundreds of|hundred of}} people at the concert.",
+      "The town has about five {{thousand|thousands}} people.",
+      "{{Millions of|Million of}} tourists visit Paris every year.",
+      "This phone costs three {{hundred|hundreds}} dollars.",
+      "The ticket costs {{two hundred|two hundreds}} roubles.",
+      "I've told you {{a hundred|hundred}} times!",
+      "It's 2.5 km — two {{point|comma}} five kilometres.",
+      "About 70 {{percent|percents}} of the Earth is covered by water.",
+      "The trip took {{two and a half|two and half}} hours.",
+      "My grandma is {{eighty-two|eighty-second}} years old."
+     ]
+    }
+   ]
   },
   {
-    n: 7, title: "Spot the Mistake", ru: "Найди и исправь ошибку",
-    tip: ["В каждом предложении <b>не больше одной</b> ошибки. Два предложения правильные."],
-    parts: [
-      { type: "errors", label: "", ru: "Нажмите на неправильное слово и впишите правильный вариант. Если ошибки нет, нажмите «Ошибки нет».", en: "Find and correct the mistake. Two sentences are correct.",
-        items: ["My grandma is *fourty|forty* years old.",
-                "It's his *fiveth|fifth* birthday.",
-                "We live on the *nineth|ninth* floor.",
-                "December is the *twelveth|twelfth* month.",
-                "There were two *hundreds|hundred* people there.",
-                "Today is the *one|first* of September.",
-                "She came third in the competition.",
-                "My birthday is on the *twenty|twentieth* of May.",
-                "The *twenty|twentieth* century was full of changes.",
-                "Thousands of birds fly south in autumn.",
-                "It's the *three|third* time I've called you!",
-                "We met on the *eight|eighth* of March.",
-                "He was born in two *thousands|thousand* and ten.",
-                "This is our *two|second* visit to Paris."] }
-    ]
+   "n": 7,
+   "title": "Spot the Mistake",
+   "ru": "Найди и исправь ошибку",
+   "tip": [
+    "В каждом предложении <b>не больше одной</b> ошибки. Два предложения правильные."
+   ],
+   "parts": [
+    {
+     "type": "errors",
+     "label": "",
+     "ru": "Нажмите на неправильное слово и впишите правильный вариант. Если ошибки нет, нажмите «Ошибки нет».",
+     "en": "Find and correct the mistake. Two sentences are correct.",
+     "items": [
+      "My grandma is *fourty|forty* years old.",
+      "It's his *fiveth|fifth* birthday.",
+      "We live on the *nineth|ninth* floor.",
+      "December is the *twelveth|twelfth* month.",
+      "There were two *hundreds|hundred* people there.",
+      "Today is the *one|first* of September.",
+      "She came third in the competition.",
+      "My birthday is on the *twenty|twentieth* of May.",
+      "The *twenty|twentieth* century was full of changes.",
+      "Thousands of birds fly south in autumn.",
+      "It's the *three|third* time I've called you!",
+      "We met on the *eight|eighth* of March.",
+      "He was born in two *thousands|thousand* and ten.",
+      "This is our *two|second* visit to Paris."
+     ]
+    }
+   ]
   },
   {
-    n: 8, title: "Lost in Translation", ru: "Перевод",
-    tip: ["«на третьем этаже» → on the <b>third</b> floor",
-          "«в двадцатом веке» → in the <b>twentieth</b> century",
-          "«тысячи людей» → <b>thousands of</b> people"],
-    parts: [
-      { type: "translate", label: "", ru: "Переведите на английский язык. Числа пишите словами.", en: "Translate. Write numbers in words.",
-        items: [
-          { p: "Мы живём на пятом этаже.", a: ["We live on the fifth floor."] },
-          { p: "Это мой первый урок английского.", a: ["This is my first English lesson.", "It is my first English lesson."] },
-          { p: "Моему брату двадцать один год.", a: ["My brother is twenty-one (years old|).", "My brother is twenty one (years old|)."] },
-          { p: "Он занял второе место.", a: ["He (came|took|got|won) second place.", "He came second."] },
-          { p: "Тысячи людей пришли на праздник.", a: ["Thousands of people came to the (holiday|festival|celebration|party)."] },
-          { p: "Пушкин жил в девятнадцатом веке.", a: ["Pushkin lived in the nineteenth century."] },
-          { p: "Урок начинается в половине девятого.", a: ["The lesson (starts|begins) at half past eight."] },
-          { p: "Сегодня двенадцатое апреля.", a: ["Today is the twelfth of April.", "It is the twelfth of April today.", "Today is April the twelfth."] }
-        ] }
-    ]
+   "n": 8,
+   "title": "Lost in Translation",
+   "ru": "Перевод",
+   "tip": [
+    "«на третьем этаже» → on the <b>third</b> floor",
+    "«в двадцатом веке» → in the <b>twentieth</b> century",
+    "«тысячи людей» → <b>thousands of</b> people"
+   ],
+   "parts": [
+    {
+     "type": "translate",
+     "label": "",
+     "ru": "Переведите на английский язык. Числа пишите словами.",
+     "en": "Translate. Write numbers in words.",
+     "items": [
+      {
+       "p": "Мы живём на пятом этаже.",
+       "a": [
+        "We live on the fifth floor."
+       ]
+      },
+      {
+       "p": "Это мой первый урок английского.",
+       "a": [
+        "This is my first English lesson.",
+        "It is my first English lesson."
+       ]
+      },
+      {
+       "p": "Моему брату двадцать один год.",
+       "a": [
+        "My brother is twenty-one (years old|).",
+        "My brother is twenty one (years old|)."
+       ]
+      },
+      {
+       "p": "Он занял второе место.",
+       "a": [
+        "He (came|took|got|won) second place.",
+        "He came second."
+       ]
+      },
+      {
+       "p": "Тысячи людей пришли на праздник.",
+       "a": [
+        "Thousands of people came to the (holiday|festival|celebration|party)."
+       ]
+      },
+      {
+       "p": "Пушкин жил в девятнадцатом веке.",
+       "a": [
+        "Pushkin lived in the nineteenth century."
+       ]
+      },
+      {
+       "p": "Урок начинается в половине девятого.",
+       "a": [
+        "The lesson (starts|begins) at half past eight."
+       ]
+      },
+      {
+       "p": "Сегодня двенадцатое апреля.",
+       "a": [
+        "Today is the twelfth of April.",
+        "It is the twelfth of April today.",
+        "Today is April the twelfth."
+       ]
+      },
+      {
+       "p": "В нашем городе живут сто тысяч человек.",
+       "a": [
+        "(A|One) hundred thousand people live in our (town|city).",
+        "There are (a|one) hundred thousand people in our (town|city)."
+       ]
+      },
+      {
+       "p": "Это наша третья поездка в Сочи.",
+       "a": [
+        "(This|It) is our third (trip|journey) to Sochi."
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
-    n: 9, title: "ОГЭ-формат: The Olympic Games", ru: "Текст с пропусками в формате ОГЭ",
-    tip: ["Числительное справа → часто нужно порядковое: ONE → first.",
-          "Также времена, мн. ч. и степени сравнения."],
-    parts: [
-      { type: "oge", label: "", ru: "Преобразуйте слова справа так, чтобы они грамматически соответствовали содержанию текста.", en: "Use the words on the right to complete the text.",
-        items: [
-          { t: "The [[first]] modern Olympic Games took place in Athens in 1896.", w: "ONE" },
-          { t: "Only about 240 [[athletes]] from 14 countries took part.", w: "ATHLETE" },
-          { t: "Women [[didn't take]] part in those Games.", w: "NOT TAKE" },
-          { t: "They competed for the first time at the [[second]] Olympics, in Paris in 1900.", w: "TWO" },
-          { t: "Today the Olympics are much [[bigger]].", w: "BIG" },
-          { t: "More than ten thousand sportsmen and [[women]] compete.", w: "WOMAN" },
-          { t: "The Games [[are watched]] by billions of people on TV.", w: "WATCH" },
-          { t: "Moscow hosted the Summer Olympics in 1980 — it was the [[twenty-second / twenty second]] Olympiad.", w: "TWENTY-TWO" },
-          { t: "For many athletes, an Olympic medal is the [[greatest]] dream of their life.", w: "GREAT" }
-        ] }
-    ]
+   "n": 9,
+   "title": "ОГЭ-формат: The Olympic Games",
+   "ru": "Текст с пропусками в формате ОГЭ",
+   "tip": [
+    "Числительное справа → часто нужно порядковое: ONE → first.",
+    "Также времена, мн. ч. и степени сравнения."
+   ],
+   "parts": [
+    {
+     "type": "oge",
+     "label": "",
+     "ru": "Преобразуйте слова справа так, чтобы они грамматически соответствовали содержанию текста.",
+     "en": "Use the words on the right to complete the text.",
+     "items": [
+      {
+       "t": "The [[first]] modern Olympic Games took place in Athens in 1896.",
+       "w": "ONE"
+      },
+      {
+       "t": "Only about 240 [[athletes]] from 14 countries took part.",
+       "w": "ATHLETE"
+      },
+      {
+       "t": "Women [[didn't take]] part in those Games.",
+       "w": "NOT TAKE"
+      },
+      {
+       "t": "They competed for the first time at the [[second]] Olympics, in Paris in 1900.",
+       "w": "TWO"
+      },
+      {
+       "t": "Today the Olympics are much [[bigger]].",
+       "w": "BIG"
+      },
+      {
+       "t": "More than ten thousand sportsmen and [[women]] compete.",
+       "w": "WOMAN"
+      },
+      {
+       "t": "The Games [[are watched]] by billions of people on TV.",
+       "w": "WATCH"
+      },
+      {
+       "t": "Moscow hosted the Summer Olympics in 1980 — it was the [[twenty-second / twenty second]] Olympiad.",
+       "w": "TWENTY-TWO"
+      },
+      {
+       "t": "For many athletes, an Olympic medal is the [[greatest]] dream of their life.",
+       "w": "GREAT"
+      }
+     ]
+    }
+   ]
   },
   {
-    n: 10, title: "ОГЭ-формат: My Grandad's Birthday", ru: "Текст с пропусками в формате ОГЭ",
-    tip: ["Возраст — количественное: he is seventy; юбилей, этаж, место — порядковое: his seventieth birthday."],
-    parts: [
-      { type: "oge", label: "", ru: "Преобразуйте слова справа так, чтобы они грамматически соответствовали содержанию текста.", en: "Use the words on the right to complete the text.",
-        items: [
-          { t: "Last Saturday we celebrated my grandad's [[seventieth]] birthday.", w: "SEVENTY" },
-          { t: "All his children and grandchildren [[came]] to the party.", w: "COME" },
-          { t: "Grandad was born in 1956. He was the [[third]] child in a big family.", w: "THREE" },
-          { t: "He [[has worked]] as a doctor for almost fifty years.", w: "WORK" },
-          { t: "We gave him a book with [[photos]] of the whole family.", w: "PHOTO" },
-          { t: "He said it was the [[best]] present he had ever got.", w: "GOOD" },
-          { t: "My little cousin wrote a poem for [[him]].", w: "HE" },
-          { t: "At the end of the evening we [[were]] all tired but happy.", w: "BE" },
-          { t: "Next year Grandad and Grandma will celebrate their [[fiftieth]] wedding anniversary.", w: "FIFTY" }
-        ] }
-    ]
+   "n": 10,
+   "title": "ОГЭ-формат: My Grandad's Birthday",
+   "ru": "Текст с пропусками в формате ОГЭ",
+   "tip": [
+    "Возраст — количественное: he is seventy; юбилей, этаж, место — порядковое: his seventieth birthday."
+   ],
+   "parts": [
+    {
+     "type": "oge",
+     "label": "",
+     "ru": "Преобразуйте слова справа так, чтобы они грамматически соответствовали содержанию текста.",
+     "en": "Use the words on the right to complete the text.",
+     "items": [
+      {
+       "t": "Last Saturday we celebrated my grandad's [[seventieth]] birthday.",
+       "w": "SEVENTY"
+      },
+      {
+       "t": "All his children and grandchildren [[came]] to the party.",
+       "w": "COME"
+      },
+      {
+       "t": "Grandad was born in 1956. He was the [[third]] child in a big family.",
+       "w": "THREE"
+      },
+      {
+       "t": "He [[has worked]] as a doctor for almost fifty years.",
+       "w": "WORK"
+      },
+      {
+       "t": "We gave him a book with [[photos]] of the whole family.",
+       "w": "PHOTO"
+      },
+      {
+       "t": "He said it was the [[best]] present he had ever got.",
+       "w": "GOOD"
+      },
+      {
+       "t": "My little cousin wrote a poem for [[him]].",
+       "w": "HE"
+      },
+      {
+       "t": "At the end of the evening we [[were]] all tired but happy.",
+       "w": "BE"
+      },
+      {
+       "t": "Next year Grandad and Grandma will celebrate their [[fiftieth]] wedding anniversary.",
+       "w": "FIFTY"
+      }
+     ]
+    }
+   ]
   }
-  ]
+ ]
 };
 
 // Rules ("Правила") and marker games ("Волшебные слова") for every topic.
